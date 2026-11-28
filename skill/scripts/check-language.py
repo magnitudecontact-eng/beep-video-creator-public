@@ -5,6 +5,7 @@ import json,re,hashlib
 R=Path(__file__).resolve().parents[1];B=R/'assets/bundles/motion-prompt';catalog=json.loads((B/'api/v1/catalog.json').read_text(encoding='utf-8'));assert catalog['count']==264 and len(catalog['packs'])==11
 assert {e['id'] for e in catalog['elements']}=={f'{n:03}' for n in range(1,265)}
 main=json.loads((R/'assets/gallery-ui/catalogue.json').read_text(encoding='utf-8'));assert {r['uid'] for r in main if r['source']=='motion-prompt'}=={'move/'+e['id'] for e in catalog['elements']}
+assert all(not r.get('media') or r['media'].startswith('https://') for r in main),'Packaged previews must use public media URLs'
 translated=json.loads((R/'references/integrated-catalogue.json').read_text(encoding='utf-8'));assert len(translated['entries'])==777 and len(translated['archived_entries'])==66
 cjk=re.compile('[\u3400-\u9fff\u3040-\u30ff]')
 for row in translated['entries']:
