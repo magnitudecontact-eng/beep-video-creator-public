@@ -23,7 +23,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/assemble-then-type-flyin.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Assemble then type flyin"
     },
     {
       "id": "shotcraft:aurora-bloom-bg-flip",
@@ -47,7 +48,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/aurora-bloom-bg-flip.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Aurora bloom bg flip"
     },
     {
       "id": "shotcraft:autolayout-gap-dial",
@@ -71,7 +73,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/autolayout-gap-dial.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Autolayout gap dial"
     },
     {
       "id": "shotcraft:avatar-bracket-carousel",
@@ -95,7 +98,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/avatar-bracket-carousel.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Avatar bracket carousel"
     },
     {
       "id": "shotcraft:basic-3d-scene",
@@ -119,7 +123,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/basic-3d-scene.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Basic 3d scene"
     },
     {
       "id": "shotcraft:paparazzi-flash",
@@ -143,7 +148,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/paparazzi-flash.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Paparazzi flash"
     },
     {
       "id": "shotcraft:beat-step-list-theme-cycle",
@@ -167,7 +173,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/beat-step-list-theme-cycle.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Beat step list theme cycle"
     },
     {
       "id": "shotcraft:before-after-slider-scrub",
@@ -191,7 +198,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/before-after-slider-scrub.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Before after slider scrub"
     },
     {
       "id": "shotcraft:bezier-source-converge-merge",
@@ -215,7 +223,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/bezier-source-converge-merge.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Bezier source converge merge"
     },
     {
       "id": "shotcraft:blur-slide",
@@ -239,7 +248,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/blur-slide.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Blur slide"
     },
     {
       "id": "shotcraft:bottom-push-stack-wipe",
@@ -263,7 +273,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/bottom-push-stack-wipe.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Bottom push stack wipe"
     },
     {
       "id": "shotcraft:brace-expand",
@@ -287,7 +298,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/brace-expand.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Brace expand"
     },
     {
       "id": "shotcraft:brand-frame-snap",
@@ -311,7 +323,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/brand-frame-snap.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Brand frame snap"
     },
     {
       "id": "shotcraft:brand-ink-open",
@@ -335,7 +348,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/brand-ink-open.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Brand ink open"
     },
     {
       "id": "shotcraft:panel-to-canvas",
@@ -359,7 +373,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/panel-to-canvas.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Panel to canvas"
     },
     {
       "id": "shotcraft:diagram-cascade",
@@ -383,7 +398,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/diagram-cascade.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Diagram cascade"
     },
     {
       "id": "shotcraft:card-flip-reveal",
@@ -407,7 +423,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/card-flip-reveal.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Card flip reveal"
     },
     {
       "id": "shotcraft:card-flock-tumble",
@@ -431,7 +448,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/card-flock-tumble.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Card flock tumble"
     },
     {
       "id": "shotcraft:card-stack",
@@ -455,7 +473,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/card-stack.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Card stack"
     },
     {
       "id": "shotcraft:carousel-3d",
@@ -479,7 +498,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/carousel-3d.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Carousel 3d"
     },
     {
       "id": "shotcraft:oscilloscope-stream",
@@ -503,7 +523,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/oscilloscope-stream.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Oscilloscope stream"
     },
     {
       "id": "shotcraft:unit-dot-swarm-regroup",
@@ -527,7 +548,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/unit-dot-swarm-regroup.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Unit dot swarm regroup"
     },
     {
       "id": "shotcraft:axis-rescale-shock",
@@ -551,7 +573,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/axis-rescale-shock.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Axis rescale shock"
     },
     {
       "id": "shotcraft:chip-grid-single-select-blackout",
@@ -575,7 +598,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/chip-grid-single-select-blackout.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Chip grid single select blackout"
     },
     {
       "id": "shotcraft:circle-match-iris",
@@ -599,7 +623,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/circle-match-iris.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Circle match iris"
     },
     {
       "id": "shotcraft:cloner-depth-echo",
@@ -623,7 +648,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/cloner-depth-echo.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Cloner depth echo"
     },
     {
       "id": "shotcraft:cast-ensemble",
@@ -647,7 +673,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/cast-ensemble.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Cast ensemble"
     },
     {
       "id": "shotcraft:countdown-arc-scatter",
@@ -671,7 +698,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/countdown-arc-scatter.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Countdown arc scatter"
     },
     {
       "id": "shotcraft:crane-rise-reveal",
@@ -695,7 +723,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/crane-rise-reveal.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Crane rise reveal"
     },
     {
       "id": "shotcraft:crash-zoom-punch",
@@ -719,7 +748,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/crash-zoom-punch.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Crash zoom punch"
     },
     {
       "id": "shotcraft:cursor-flyover",
@@ -743,7 +773,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/cursor-flyover.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Cursor flyover"
     },
     {
       "id": "shotcraft:dataviz-landscape-open",
@@ -767,7 +798,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/dataviz-landscape-open.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Dataviz landscape open"
     },
     {
       "id": "shotcraft:deck-deal-flyin",
@@ -791,7 +823,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/deck-deal-flyin.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Deck deal flyin"
     },
     {
       "id": "shotcraft:multiplane",
@@ -815,7 +848,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/multiplane.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Multiplane"
     },
     {
       "id": "shotcraft:doc-park-left-pill-deal",
@@ -839,7 +873,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/doc-park-left-pill-deal.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Doc park left pill deal"
     },
     {
       "id": "shotcraft:document-typewriter-reveal",
@@ -863,7 +898,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/document-typewriter-reveal.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Document typewriter reveal"
     },
     {
       "id": "shotcraft:draw-svg-trace",
@@ -887,7 +923,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/draw-svg-trace.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Draw svg trace"
     },
     {
       "id": "shotcraft:contact-shadow-lift",
@@ -911,7 +948,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/contact-shadow-lift.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Contact shadow lift"
     },
     {
       "id": "shotcraft:flying-words",
@@ -935,7 +973,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/flying-words.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Flying words"
     },
     {
       "id": "shotcraft:fracture",
@@ -959,7 +998,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/fracture.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Fracture"
     },
     {
       "id": "shotcraft:reticle-lock-on",
@@ -983,7 +1023,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/reticle-lock-on.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Reticle lock on"
     },
     {
       "id": "shotcraft:needle-sweep-selftest",
@@ -1007,7 +1048,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/needle-sweep-selftest.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Needle sweep selftest"
     },
     {
       "id": "shotcraft:tape-scroll-fixed-pointer",
@@ -1031,7 +1073,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/tape-scroll-fixed-pointer.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Tape scroll fixed pointer"
     },
     {
       "id": "shotcraft:glass-pill-dictation-typing",
@@ -1055,7 +1098,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/glass-pill-dictation-typing.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Glass pill dictation typing"
     },
     {
       "id": "shotcraft:glitch-cycle",
@@ -1079,7 +1123,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/glitch-cycle.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Glitch cycle"
     },
     {
       "id": "shotcraft:glow-orb-ambient",
@@ -1103,7 +1148,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/glow-orb-ambient.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Glow orb ambient"
     },
     {
       "id": "shotcraft:flyline-arc",
@@ -1127,7 +1173,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/flyline-arc.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Flyline arc"
     },
     {
       "id": "shotcraft:orb-flyline-relay",
@@ -1151,7 +1198,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/orb-flyline-relay.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Orb flyline relay"
     },
     {
       "id": "shotcraft:gradient-transition",
@@ -1175,7 +1223,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/gradient-transition.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Gradient transition"
     },
     {
       "id": "shotcraft:gradient-word-sweep",
@@ -1199,7 +1248,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/gradient-word-sweep.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Gradient word sweep"
     },
     {
       "id": "shotcraft:grain-dissolve",
@@ -1223,7 +1273,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/grain-dissolve.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Grain dissolve"
     },
     {
       "id": "shotcraft:graze-face-tour",
@@ -1247,7 +1298,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/graze-face-tour.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Graze face tour"
     },
     {
       "id": "shotcraft:hashtag-to-pill-materialize",
@@ -1271,7 +1323,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/hashtag-to-pill-materialize.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Hashtag to pill materialize"
     },
     {
       "id": "shotcraft:icon-field-colorize",
@@ -1295,7 +1348,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/icon-field-colorize.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Icon field colorize"
     },
     {
       "id": "shotcraft:attention-bounce",
@@ -1319,7 +1373,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/attention-bounce.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Attention bounce"
     },
     {
       "id": "shotcraft:hit-counter",
@@ -1343,7 +1398,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/hit-counter.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Hit counter"
     },
     {
       "id": "shotcraft:anime-impact",
@@ -1367,7 +1423,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/anime-impact.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Anime impact"
     },
     {
       "id": "shotcraft:integration-hub-map",
@@ -1391,7 +1448,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/integration-hub-map.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Integration hub map"
     },
     {
       "id": "shotcraft:lead-word-zoom-assemble",
@@ -1415,7 +1473,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/lead-word-zoom-assemble.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Lead word zoom assemble"
     },
     {
       "id": "shotcraft:letterspace-materialize",
@@ -1439,7 +1498,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/letterspace-materialize.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Letterspace materialize"
     },
     {
       "id": "shotcraft:spotlight-sweep",
@@ -1463,7 +1523,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/spotlight-sweep.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Spotlight sweep"
     },
     {
       "id": "shotcraft:sheen-sweep",
@@ -1487,7 +1548,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/sheen-sweep.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Sheen sweep"
     },
     {
       "id": "shotcraft:line-carry-transition",
@@ -1511,7 +1573,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/line-carry-transition.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Line carry transition"
     },
     {
       "id": "shotcraft:list-reveal",
@@ -1535,7 +1598,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/list-reveal.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "List reveal"
     },
     {
       "id": "shotcraft:list-stack-press",
@@ -1559,7 +1623,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/list-stack-press.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "List stack press"
     },
     {
       "id": "shotcraft:logo-shrink-wordmark-lockup",
@@ -1583,7 +1648,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/logo-shrink-wordmark-lockup.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Logo shrink wordmark lockup"
     },
     {
       "id": "shotcraft:magician-card-flourish",
@@ -1607,7 +1673,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/magician-card-flourish.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Magician card flourish"
     },
     {
       "id": "shotcraft:marker-underline-title",
@@ -1631,7 +1698,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/marker-underline-title.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Marker underline title"
     },
     {
       "id": "shotcraft:mosaic-reframe",
@@ -1655,7 +1723,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/mosaic-reframe.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Mosaic reframe"
     },
     {
       "id": "shotcraft:neon-frame-forerun",
@@ -1679,7 +1748,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/neon-frame-forerun.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Neon frame forerun"
     },
     {
       "id": "shotcraft:neon-frame-orbit-drop",
@@ -1703,7 +1773,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/neon-frame-orbit-drop.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Neon frame orbit drop"
     },
     {
       "id": "shotcraft:neon-triple-marquee",
@@ -1727,7 +1798,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/neon-triple-marquee.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Neon triple marquee"
     },
     {
       "id": "shotcraft:orbit-ring-title-open",
@@ -1751,7 +1823,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/orbit-ring-title-open.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Orbit ring title open"
     },
     {
       "id": "shotcraft:outline-word-fill",
@@ -1775,7 +1848,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/outline-word-fill.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Outline word fill"
     },
     {
       "id": "shotcraft:outro-group-photo-launch",
@@ -1799,7 +1873,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/outro-group-photo-launch.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Outro group photo launch"
     },
     {
       "id": "shotcraft:tilt-reveal",
@@ -1823,7 +1898,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/tilt-reveal.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Tilt reveal"
     },
     {
       "id": "shotcraft:overhead-tabletop-drop",
@@ -1847,7 +1923,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/overhead-tabletop-drop.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Overhead tabletop drop"
     },
     {
       "id": "shotcraft:barn-door-split",
@@ -1871,7 +1948,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/barn-door-split.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Barn door split"
     },
     {
       "id": "shotcraft:page-waterfall-wall",
@@ -1895,7 +1973,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/page-waterfall-wall.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Page waterfall wall"
     },
     {
       "id": "shotcraft:comic-panel-split",
@@ -1919,7 +1998,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/comic-panel-split.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Comic panel split"
     },
     {
       "id": "shotcraft:paper-title-card",
@@ -1943,7 +2023,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/paper-title-card.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Paper title card"
     },
     {
       "id": "shotcraft:picker-carousel-feature-cycle",
@@ -1967,7 +2048,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/picker-carousel-feature-cycle.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Picker carousel feature cycle"
     },
     {
       "id": "shotcraft:pill-chip-slot-cycle-handled",
@@ -1991,7 +2073,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/pill-chip-slot-cycle-handled.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Pill chip slot cycle handled"
     },
     {
       "id": "shotcraft:pill-slot-cycle",
@@ -2015,7 +2098,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/pill-slot-cycle.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Pill slot cycle"
     },
     {
       "id": "shotcraft:ink-bleed-reveal",
@@ -2039,7 +2123,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/ink-bleed-reveal.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Ink bleed reveal"
     },
     {
       "id": "shotcraft:product-card-progressive-assemble",
@@ -2063,7 +2148,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/product-card-progressive-assemble.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Product card progressive assemble"
     },
     {
       "id": "shotcraft:quad-split-parallel-scenes",
@@ -2087,7 +2173,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/quad-split-parallel-scenes.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Quad split parallel scenes"
     },
     {
       "id": "shotcraft:radial-ripple-phone-chips",
@@ -2111,7 +2198,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/radial-ripple-phone-chips.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Radial ripple phone chips"
     },
     {
       "id": "shotcraft:radial-wave",
@@ -2135,7 +2223,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/radial-wave.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Radial wave"
     },
     {
       "id": "shotcraft:research-card-stack-scroll",
@@ -2159,7 +2248,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/research-card-stack-scroll.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Research card stack scroll"
     },
     {
       "id": "shotcraft:jump-cut-punch-in",
@@ -2183,7 +2273,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/jump-cut-punch-in.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Jump cut punch in"
     },
     {
       "id": "shotcraft:misregistration-hit",
@@ -2207,7 +2298,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/misregistration-hit.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Misregistration hit"
     },
     {
       "id": "shotcraft:row-embed",
@@ -2231,7 +2323,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/row-embed.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Row embed"
     },
     {
       "id": "shotcraft:sakuga-timing-shift",
@@ -2255,7 +2348,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/sakuga-timing-shift.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Sakuga timing shift"
     },
     {
       "id": "shotcraft:scan-bracket-sweep",
@@ -2279,7 +2373,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/scan-bracket-sweep.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Scan bracket sweep"
     },
     {
       "id": "shotcraft:scanline-annotate-focus",
@@ -2303,7 +2398,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/scanline-annotate-focus.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Scanline annotate focus"
     },
     {
       "id": "shotcraft:scanline-assemble-flyin",
@@ -2327,7 +2423,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/scanline-assemble-flyin.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Scanline assemble flyin"
     },
     {
       "id": "shotcraft:changelog-scroll-brake",
@@ -2351,7 +2448,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/changelog-scroll-brake.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Changelog scroll brake"
     },
     {
       "id": "shotcraft:brake-reticle-lock",
@@ -2375,7 +2473,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/brake-reticle-lock.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Brake reticle lock"
     },
     {
       "id": "shotcraft:segmented-thumb-hero",
@@ -2399,7 +2498,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/segmented-thumb-hero.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Segmented thumb hero"
     },
     {
       "id": "shotcraft:flash-cut",
@@ -2423,7 +2523,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/flash-cut.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Flash cut"
     },
     {
       "id": "shotcraft:whip-pan",
@@ -2447,7 +2548,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/whip-pan.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Whip pan"
     },
     {
       "id": "shotcraft:mask-wipe",
@@ -2471,7 +2573,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/mask-wipe.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Mask wipe"
     },
     {
       "id": "shotcraft:kanada-perspective-snap",
@@ -2495,7 +2598,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/kanada-perspective-snap.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Kanada perspective snap"
     },
     {
       "id": "shotcraft:score-slam",
@@ -2519,7 +2623,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/score-slam.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Score slam"
     },
     {
       "id": "shotcraft:impact-burst-kit",
@@ -2543,7 +2648,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/impact-burst-kit.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Impact burst kit"
     },
     {
       "id": "shotcraft:exploded-view",
@@ -2567,7 +2673,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/exploded-view.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Exploded view"
     },
     {
       "id": "shotcraft:drone-dive-landing",
@@ -2591,7 +2698,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/drone-dive-landing.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Drone dive landing"
     },
     {
       "id": "shotcraft:freeze-annotate",
@@ -2615,7 +2723,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/freeze-annotate.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Freeze annotate"
     },
     {
       "id": "shotcraft:spotlight-hero-card",
@@ -2639,7 +2748,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/spotlight-hero-card.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Spotlight hero card"
     },
     {
       "id": "shotcraft:glow-wake-sleep-panel",
@@ -2663,7 +2773,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/glow-wake-sleep-panel.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Glow wake sleep panel"
     },
     {
       "id": "shotcraft:slide-spotlight-pan",
@@ -2687,7 +2798,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/slide-spotlight-pan.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Slide spotlight pan"
     },
     {
       "id": "shotcraft:corner-spotlight-reveal",
@@ -2711,7 +2823,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/corner-spotlight-reveal.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Corner spotlight reveal"
     },
     {
       "id": "shotcraft:steep-tilt-glide",
@@ -2735,7 +2848,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/steep-tilt-glide.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Steep tilt glide"
     },
     {
       "id": "shotcraft:stroke-segment-build",
@@ -2759,7 +2873,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/stroke-segment-build.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Stroke segment build"
     },
     {
       "id": "shotcraft:glitch-displace",
@@ -2783,7 +2898,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/glitch-displace.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Glitch displace"
     },
     {
       "id": "shotcraft:bullet-time-freeze-orbit",
@@ -2807,7 +2923,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/bullet-time-freeze-orbit.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Bullet time freeze orbit"
     },
     {
       "id": "shotcraft:pull-back-isolation",
@@ -2831,7 +2948,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/pull-back-isolation.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Pull back isolation"
     },
     {
       "id": "shotcraft:terminal-3d",
@@ -2855,7 +2973,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/terminal-3d.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Terminal 3d"
     },
     {
       "id": "shotcraft:text-as-mask",
@@ -2879,7 +2998,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/text-as-mask.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Text as mask"
     },
     {
       "id": "shotcraft:text-column-converge",
@@ -2903,7 +3023,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/text-column-converge.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Text column converge"
     },
     {
       "id": "shotcraft:theme-sweep-toggle",
@@ -2927,7 +3048,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/theme-sweep-toggle.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Theme sweep toggle"
     },
     {
       "id": "shotcraft:palette-theme-ripple",
@@ -2951,7 +3073,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/palette-theme-ripple.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Palette theme ripple"
     },
     {
       "id": "shotcraft:timeline-travel",
@@ -2975,7 +3098,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/timeline-travel.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Timeline travel"
     },
     {
       "id": "shotcraft:title-demote-to-label",
@@ -2999,7 +3123,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/title-demote-to-label.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Title demote to label"
     },
     {
       "id": "shotcraft:trailer-bumper",
@@ -3023,7 +3148,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/trailer-bumper.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Trailer bumper"
     },
     {
       "id": "shotcraft:invisible-cut",
@@ -3047,7 +3173,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/invisible-cut.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Invisible cut"
     },
     {
       "id": "shotcraft:versus-slam",
@@ -3071,7 +3198,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/versus-slam.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Versus slam"
     },
     {
       "id": "shotcraft:light-leak-burn",
@@ -3095,7 +3223,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/light-leak-burn.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Light leak burn"
     },
     {
       "id": "shotcraft:letterform-zoom",
@@ -3119,7 +3248,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/letterform-zoom.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Letterform zoom"
     },
     {
       "id": "shotcraft:type-and-filter",
@@ -3143,7 +3273,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/type-and-filter.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Type and filter"
     },
     {
       "id": "shotcraft:split-text-stagger",
@@ -3167,7 +3298,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/split-text-stagger.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Split text stagger"
     },
     {
       "id": "shotcraft:drift-assembly",
@@ -3191,7 +3323,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/drift-assembly.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Drift assembly"
     },
     {
       "id": "shotcraft:text-on-path",
@@ -3215,7 +3348,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/text-on-path.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Text on path"
     },
     {
       "id": "shotcraft:letter-drop-physics",
@@ -3239,7 +3373,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/letter-drop-physics.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Letter drop physics"
     },
     {
       "id": "shotcraft:font-weight-pump",
@@ -3263,7 +3398,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/font-weight-pump.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Font weight pump"
     },
     {
       "id": "shotcraft:karaoke-fill-sync",
@@ -3287,7 +3423,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/karaoke-fill-sync.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Karaoke fill sync"
     },
     {
       "id": "shotcraft:error-retype",
@@ -3311,7 +3448,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/error-retype.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Error retype"
     },
     {
       "id": "shotcraft:ui-strip-away-outro",
@@ -3335,7 +3473,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/ui-strip-away-outro.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Ui strip away outro"
     },
     {
       "id": "shotcraft:icon-flip-bloom",
@@ -3359,7 +3498,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/icon-flip-bloom.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Icon flip bloom"
     },
     {
       "id": "shotcraft:input-morph-assemble",
@@ -3383,7 +3523,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/input-morph-assemble.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Input morph assemble"
     },
     {
       "id": "shotcraft:value-stagger-gradient",
@@ -3407,7 +3548,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/value-stagger-gradient.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Value stagger gradient"
     },
     {
       "id": "shotcraft:vertical-word-roll-blur-cycle",
@@ -3431,7 +3573,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/vertical-word-roll-blur-cycle.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Vertical word roll blur cycle"
     },
     {
       "id": "shotcraft:voice-waveform-live",
@@ -3455,7 +3598,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/voice-waveform-live.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Voice waveform live"
     },
     {
       "id": "shotcraft:bento-light-up",
@@ -3479,7 +3623,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/bento-light-up.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Bento light up"
     },
     {
       "id": "shotcraft:wireframe-draw-on",
@@ -3503,7 +3648,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/wireframe-draw-on.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Wireframe draw on"
     },
     {
       "id": "shotcraft:white-flash-logo-simplify-cut",
@@ -3527,7 +3673,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/white-flash-logo-simplify-cut.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "White flash logo simplify cut"
     },
     {
       "id": "shotcraft:blinds-slice",
@@ -3551,7 +3698,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/blinds-slice.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Blinds slice"
     },
     {
       "id": "shotcraft:word-relay-filmstrip",
@@ -3575,7 +3723,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/word-relay-filmstrip.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Word relay filmstrip"
     },
     {
       "id": "shotcraft:word-relay-geometry",
@@ -3599,7 +3748,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/shotcraft/word-relay-geometry.mp4",
       "native_guide": "assets/upstream/video-shotcraft/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing."
+      "note": "Fresh full-duration native Shotcraft recipe render, retaining its original source component and tuned timing.",
+      "name": "Word relay geometry"
     },
     {
       "id": "stickman:A1",
@@ -3623,7 +3773,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A1.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Classic Black & White"
     },
     {
       "id": "stickman:A2",
@@ -3647,7 +3798,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A2.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Modern Pop"
     },
     {
       "id": "stickman:A3",
@@ -3671,7 +3823,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A3.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Prehistoric Cave"
     },
     {
       "id": "stickman:A4",
@@ -3695,7 +3848,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A4.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Cozy Storytelling"
     },
     {
       "id": "stickman:A5",
@@ -3719,7 +3873,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A5.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Historical Cartoon"
     },
     {
       "id": "stickman:A6",
@@ -3743,7 +3898,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A6.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Amber Noir"
     },
     {
       "id": "stickman:A7",
@@ -3767,7 +3923,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A7.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Rubber Hose Animation"
     },
     {
       "id": "stickman:A8",
@@ -3791,7 +3948,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A8.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Studio Ghibli"
     },
     {
       "id": "stickman:A9",
@@ -3815,7 +3973,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A9.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Voxel Sandbox"
     },
     {
       "id": "stickman:B1",
@@ -3839,7 +3998,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/B1.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Native B1 code example with additional story-led illustration reveals."
+      "note": "Native B1 code example with additional story-led illustration reveals.",
+      "name": "Minimal Line Art"
     },
     {
       "id": "stickman:B2",
@@ -3863,7 +4023,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/B2.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "New illustrated scene art, coded acting and native compositor study; full production gates remain separate."
+      "note": "New illustrated scene art, coded acting and native compositor study; full production gates remain separate.",
+      "name": "Colorful Hand-Drawn"
     },
     {
       "id": "stickman:B3",
@@ -3887,7 +4048,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/B3.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Coded acting and native CRT compositor study; full production gates remain separate."
+      "note": "Coded acting and native CRT compositor study; full production gates remain separate.",
+      "name": "Retro TV"
     },
     {
       "id": "stickman:B4",
@@ -3911,7 +4073,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/B4.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "New white-glove scene study with coded contact and native compositor; full production gates remain separate."
+      "note": "New white-glove scene study with coded contact and native compositor; full production gates remain separate.",
+      "name": "Survival Thriller"
     },
     {
       "id": "stickman:B5",
@@ -3935,7 +4098,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/B5.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Native B5 silent stage-only mechanism test; presenter and narration omitted."
+      "note": "Native B5 silent stage-only mechanism test; presenter and narration omitted.",
+      "name": "Avatar Explainer"
     },
     {
       "id": "stickman:B6",
@@ -3959,7 +4123,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/B6.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Native B6 7.5-second example replay with compatible numeric dependencies and scoped cache-probe adapter."
+      "note": "Native B6 7.5-second example replay with compatible numeric dependencies and scoped cache-probe adapter.",
+      "name": "Meme Story Animation"
     },
     {
       "id": "stickman:B7",
@@ -3983,7 +4148,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/B7.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Native pixel primitives with project-specific scenery, contact, timing and bitmap type."
+      "note": "Native pixel primitives with project-specific scenery, contact, timing and bitmap type.",
+      "name": "Pixel Theater"
     },
     {
       "id": "stickman:B8",
@@ -4007,7 +4173,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/B8.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Python 3.11, Node 22, FFmpeg and selected native dependencies; supplied through the public Docker route.",
-      "note": "Native painted-cel example replay, source interval 4.65–12.65 seconds; not a new story."
+      "note": "Native painted-cel example replay, source interval 4.65\u201312.65 seconds; not a new story.",
+      "name": "Greek Mythology"
     },
     {
       "id": "stickman:A1-light",
@@ -4031,7 +4198,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A1-light.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Classic Light"
     },
     {
       "id": "stickman:A1-dark",
@@ -4055,7 +4223,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A1-dark.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Classic Dark"
     },
     {
       "id": "stickman:A2A",
@@ -4079,7 +4248,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A2A.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Modern Studio Tech"
     },
     {
       "id": "stickman:A2B",
@@ -4103,7 +4273,8 @@
       "preview": "https://magnitudecontact-eng.github.io/beep-video-styles/extensions/tests/media/stickman/A2B.mp4",
       "native_guide": "assets/upstream/stickman-video-director/skills/directing-stickman-videos/SKILL.md",
       "requirements": "Your own connected video-provider account for new model generation.",
-      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film."
+      "note": "Fresh model-generated style reference; source drawing and character rules still govern a new film.",
+      "name": "Cinematic Story"
     }
   ]
 }

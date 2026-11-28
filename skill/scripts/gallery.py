@@ -23,6 +23,8 @@ if opts.ids and not opts.extensions:
   if bad:a.error('Unknown style IDs: '+', '.join(sorted(bad)))
  if cat.exists():
   known={x['uid'] for x in json.loads(cat.read_text())}
+  ids_file=root/'references/style-ids.json'
+  if ids_file.exists():known.update(json.loads(ids_file.read_text()))
   tests=root/'references/fresh-video-tests.json'
   if tests.exists():known.update(x['uid'] for x in json.loads(tests.read_text()))
   bad=set(opts.ids)-known

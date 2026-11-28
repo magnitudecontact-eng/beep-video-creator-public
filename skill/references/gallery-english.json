@@ -1,0 +1,1110 @@
+{
+  "version": "4.7.1",
+  "language": "en",
+  "entries": {
+    "shotcraft:assemble-then-type-flyin": {
+      "name": "Assemble then type flyin",
+      "summary": "Interface components fly together on a dark grid, then individual letters rotate in from 3D space to complete the layout.",
+      "use": "Show a page building itself, from structure to finished typography."
+    },
+    "shotcraft:aurora-bloom-bg-flip": {
+      "name": "Aurora bloom bg flip",
+      "summary": "Soft purple and orange light rises on pale grey. The background darkens rapidly while one blurred phrase exits and the next enters after a brief gap.",
+      "use": "Mark a narrative turning point or switch between light and dark chapters."
+    },
+    "shotcraft:autolayout-gap-dial": {
+      "name": "Autolayout gap dial",
+      "summary": "A spacing dial changes the gaps between selected blocks. Numeric badges update with the movement, then the blocks spring back into position.",
+      "use": "Demonstrate parameter-driven layouts in design tools and low-code products."
+    },
+    "shotcraft:avatar-bracket-carousel": {
+      "name": "Avatar bracket carousel",
+      "summary": "Avatars spring vertically through a fixed focus frame within a sentence. The active avatar sharpens and enlarges while its role label changes.",
+      "use": "Introduce multiple roles, team members, presets or agent personalities."
+    },
+    "shotcraft:basic-3d-scene": {
+      "name": "Basic 3d scene",
+      "summary": "Cards occupy different positions and angles in 3D space. The camera flies to each card, then pulls out to an overview.",
+      "use": "Explain a roadmap or multi-step concept through spatial presentation."
+    },
+    "shotcraft:paparazzi-flash": {
+      "name": "Paparazzi flash",
+      "summary": "Three white flashes cut between wide, medium and close crops of the same scene, ending on a sustained close-up.",
+      "use": "Give an achievement, award or important number a ceremonial reveal."
+    },
+    "shotcraft:beat-step-list-theme-cycle": {
+      "name": "Beat step list theme cycle",
+      "summary": "A vertical adjective list advances on each beat. A fixed centre capsule catches the next word while the capsule and background change colour together.",
+      "use": "Show multiple product themes or qualities in a beat-synchronised sequence."
+    },
+    "shotcraft:before-after-slider-scrub": {
+      "name": "Before after slider scrub",
+      "summary": "A divider first flicks across and then slowly scans two overlaid versions, revealing the improved result behind it.",
+      "use": "Compare a product's before-and-after enhancement or redesign."
+    },
+    "shotcraft:bezier-source-converge-merge": {
+      "name": "Bezier source converge merge",
+      "summary": "Four source nodes connect to one hub with staggered curved lines. Data packets travel along the paths, then the nodes shrink into the hub and the lines retract.",
+      "use": "Explain integrations, aggregation or a single access point."
+    },
+    "shotcraft:blur-slide": {
+      "name": "Blur slide",
+      "summary": "Title words rise by 0.38 em while blur falls from 18 px to zero and opacity increases. The subtitle begins before the title finishes.",
+      "use": "A restrained default reveal for product headlines and section titles."
+    },
+    "shotcraft:bottom-push-stack-wipe": {
+      "name": "Bottom push stack wipe",
+      "summary": "A new full-colour chapter pushes upward from the bottom, physically displacing the previous chapter. Content moves with its own background.",
+      "use": "Give a multi-chapter product film a consistent page-turn rhythm."
+    },
+    "shotcraft:brace-expand": {
+      "name": "Brace expand",
+      "summary": "Small central braces expand outward with one overshoot. Text is revealed between their inner edges, then letter spacing relaxes slightly.",
+      "use": "Open a developer-product chapter with a minimal symbol-led reveal."
+    },
+    "shotcraft:brand-frame-snap": {
+      "name": "Brand frame snap",
+      "summary": "A thick brand-colour frame surrounds a screen recording. The frame colour and interface layout switch on the same frame.",
+      "use": "Brand real product recordings and distinguish modes or chapters through colour."
+    },
+    "shotcraft:brand-ink-open": {
+      "name": "Brand ink open",
+      "summary": "Ink crosshairs draw on, the wordmark stamps in letter by letter, and a typewriter subtitle follows before the composition drifts away.",
+      "use": "Establish the brand before entering the product story."
+    },
+    "shotcraft:panel-to-canvas": {
+      "name": "Panel to canvas",
+      "summary": "Checkboxes select themselves, a button is pressed, and list rows arc outward into tilted cards. Their original slots collapse into dashed spaces.",
+      "use": "Show bulk import or a one-click move from a list into a spatial canvas."
+    },
+    "shotcraft:diagram-cascade": {
+      "name": "Diagram cascade",
+      "summary": "A typed prompt is confirmed, then a root, two children and four grandchildren appear in stages. Connector lines lead the nodes by eight frames.",
+      "use": "Demonstrate AI-generated diagrams, mind maps or structured trees."
+    },
+    "shotcraft:card-flip-reveal": {
+      "name": "Card flip reveal",
+      "summary": "Feature cards flip 180 degrees around the vertical axis. A moving highlight crosses the thin edge, then the reverse reveals a large result metric.",
+      "use": "Pair each product feature with its outcome."
+    },
+    "shotcraft:card-flock-tumble": {
+      "name": "Card flock tumble",
+      "summary": "Three interface cards tumble into a stepped arrangement, keep rotating gently, then collapse into the centre and release a smoke ring and oversized words.",
+      "use": "Build a high-energy transition from several product pages to one brand message."
+    },
+    "shotcraft:card-stack": {
+      "name": "Card stack",
+      "summary": "Template cards spring upward into a stack with increasing speed. The completed stack fans out, then the centre card is pulled forward.",
+      "use": "Establish a collection of templates, options or product assets."
+    },
+    "shotcraft:carousel-3d": {
+      "name": "Carousel 3d",
+      "summary": "Eight upright cards orbit in a 3D ring, pausing at regular intervals. The front card lights up and its caption changes.",
+      "use": "Loop through a portfolio, template library or integration list."
+    },
+    "shotcraft:oscilloscope-stream": {
+      "name": "Oscilloscope stream",
+      "summary": "A moving sampling window creates a live signal trace with shaped spikes, then brakes to a genuine stop.",
+      "use": "Make monitoring or real-time data feel active."
+    },
+    "shotcraft:unit-dot-swarm-regroup": {
+      "name": "Unit dot swarm regroup",
+      "summary": "Dots migrate in three staggered spring-driven acts, ending as a dot-matrix number.",
+      "use": "Tell a population or composition story where each dot represents a person."
+    },
+    "shotcraft:axis-rescale-shock": {
+      "name": "Axis rescale shock",
+      "summary": "A growth line breaks out of its chart. Labels, grid density and the previous line rescale together, followed by a brief shake.",
+      "use": "Make an exceptional growth result literally go off the chart."
+    },
+    "shotcraft:chip-grid-single-select-blackout": {
+      "name": "Chip grid single select blackout",
+      "summary": "Five option chips appear in a centred grid. One presses, turns black and rebounds subtly as the others fade; the selected chip moves upward to reveal a price.",
+      "use": "Demonstrate a plan, tier or option selection and its resulting price."
+    },
+    "shotcraft:circle-match-iris": {
+      "name": "Circle match iris",
+      "summary": "An iris expands from a circular element in the first page and matches a circular chart in the next page.",
+      "use": "Connect scenes with related circular shapes through a meaningful match cut."
+    },
+    "shotcraft:cloner-depth-echo": {
+      "name": "Cloner depth echo",
+      "summary": "A card instantly produces seven translucent copies in a diagonal depth queue. After a pause, every copy accelerates back into the original with a bounce.",
+      "use": "Express duplication, scale, multi-tenancy or batch processing."
+    },
+    "shotcraft:cast-ensemble": {
+      "name": "Cast ensemble",
+      "summary": "Five collaboration cursors enter at different times, drift gently, type briefly and gather around the main content.",
+      "use": "Give a whiteboard or shared canvas the feeling of an active team."
+    },
+    "shotcraft:countdown-arc-scatter": {
+      "name": "Countdown arc scatter",
+      "summary": "Nine numbers sweep around a large arc and brake abruptly. One number becomes the first character of a title as the others blur away.",
+      "use": "Reveal a countdown, installation-time promise or important numeric claim."
+    },
+    "shotcraft:crane-rise-reveal": {
+      "name": "Crane rise reveal",
+      "summary": "The camera begins on a close-up data row, rises and pulls back until the whole dashboard fills the frame.",
+      "use": "Move from a small detail to the complete product view."
+    },
+    "shotcraft:crash-zoom-punch": {
+      "name": "Crash zoom punch",
+      "summary": "The camera rushes from a wide view to a target in six frames, settling with either an elastic rebound or a heavy shake.",
+      "use": "Direct attention sharply to one feature or metric."
+    },
+    "shotcraft:cursor-flyover": {
+      "name": "Cursor flyover",
+      "summary": "The camera tours four areas of a page. A cursor arrives first, points and clicks with visible ripples and interface responses, then the camera returns to an overview.",
+      "use": "Guide viewers through the features of a single-page product."
+    },
+    "shotcraft:dataviz-landscape-open": {
+      "name": "Dataviz landscape open",
+      "summary": "Flowing tributary lines converge into a main stream in a dark abstract landscape. Floating identifiers and a shallow-focus camera create depth.",
+      "use": "Open a brand film with a data-universe metaphor."
+    },
+    "shotcraft:deck-deal-flyin": {
+      "name": "Deck deal flyin",
+      "summary": "A camera circles a physical card stack on a dark tabletop. Cards accelerate into a grid as the camera rises to an overhead view.",
+      "use": "Establish a large, continuously growing content library."
+    },
+    "shotcraft:multiplane": {
+      "name": "Multiplane",
+      "summary": "Three layers move horizontally at different speeds, creating depth. The main subject lifts when the camera slide settles.",
+      "use": "Add dimensional movement to flat screenshots, lists or card groups."
+    },
+    "shotcraft:doc-park-left-pill-deal": {
+      "name": "Doc park left pill deal",
+      "summary": "A document slides left and remains partly visible while three outlined pills arrive on the right. Captions follow the narration and the document scrolls slowly.",
+      "use": "Present analysis findings, review comments or recommendation reasons."
+    },
+    "shotcraft:document-typewriter-reveal": {
+      "name": "Document typewriter reveal",
+      "summary": "A fully typeset document writes itself behind the cursor. A sidebar and history items arrive as the camera retreats from a title close-up to the whole window.",
+      "use": "Demonstrate document, report or note creation with readable information density."
+    },
+    "shotcraft:draw-svg-trace": {
+      "name": "Draw svg trace",
+      "summary": "An ink stroke with a visible pen tip follows an element's outline. A brief dark flash hands over to the content; the same technique can underline a heading.",
+      "use": "Draw attention to one card, chart or title."
+    },
+    "shotcraft:contact-shadow-lift": {
+      "name": "Contact shadow lift",
+      "summary": "A card rises from its surface while its contact shadow grows softer and larger, making the lift physically legible.",
+      "use": "Introduce a subtle 2.5D lift or emphasise a selected card."
+    },
+    "shotcraft:flying-words": {
+      "name": "Flying words",
+      "summary": "Twenty-two keywords fly from deep space past the camera on a golden-angle arrangement, fading through a defined lifetime and looping seamlessly.",
+      "use": "Create a moving keyword field or a transition with depth."
+    },
+    "shotcraft:fracture": {
+      "name": "Fracture",
+      "summary": "A five-by-five tile field assembles from rotating 3D fragments into a poster, pauses, then scatters outward.",
+      "use": "Reveal a brand or poster from visual chaos, or use the exit as a transition."
+    },
+    "shotcraft:reticle-lock-on": {
+      "name": "Reticle lock on",
+      "summary": "Four L-shaped corner marks fly in from outside the frame, overshoot and lock around a target.",
+      "use": "Identify a target with a strong sound-synchronised accent."
+    },
+    "shotcraft:needle-sweep-selftest": {
+      "name": "Needle sweep selftest",
+      "summary": "Gauge needles sweep to their limits, return with a small overshoot and settle on the real reading. Values appear as the needles stop.",
+      "use": "Give a dashboard a system-ready or self-test sequence."
+    },
+    "shotcraft:tape-scroll-fixed-pointer": {
+      "name": "Tape scroll fixed pointer",
+      "summary": "A long measurement strip moves behind a fixed pointer: slow travel, a fast sprint, then spring braking onto the final value.",
+      "use": "Highlight a large change in performance, capacity or quota."
+    },
+    "shotcraft:glass-pill-dictation-typing": {
+      "name": "Glass pill dictation typing",
+      "summary": "A glass input capsule settles from a slightly enlarged entrance. Dictated text types behind a cursor while warm accent lighting gradually fades to neutral frosted glass.",
+      "use": "Introduce voice input or an AI text field with a quiet, polished beat."
+    },
+    "shotcraft:glitch-cycle": {
+      "name": "Glitch cycle",
+      "summary": "Four status phrases cycle through fixed-width slots with brief scrambled characters, RGB separation and line shifts. The final phrase settles cleanly.",
+      "use": "Show loading, building or deployment progress in a machine-like voice."
+    },
+    "shotcraft:glow-orb-ambient": {
+      "name": "Glow orb ambient",
+      "summary": "Three large blurred radial lights drift on paired sine waves. Card-edge glow responds to the distance from each light.",
+      "use": "Provide a subtle animated foundation for dark scenes."
+    },
+    "shotcraft:flyline-arc": {
+      "name": "Flyline arc",
+      "summary": "A sampled Bezier path grows toward its destination with a bright moving head, fading tail and arrival pulse.",
+      "use": "Explain data flow or connections between dashboard metrics."
+    },
+    "shotcraft:orb-flyline-relay": {
+      "name": "Orb flyline relay",
+      "summary": "A light surge and card pulse share the same arrival frame, joining ambient orbs and travelling connection lines into one relay.",
+      "use": "Build a coordinated dark-scene highlight across several cards."
+    },
+    "shotcraft:gradient-transition": {
+      "name": "Gradient transition",
+      "summary": "Linear, radial and conic backgrounds flow through changing angles, stops, centres and radii, with crossfades between gradient types.",
+      "use": "Give chapter backgrounds continuous, restrained variation."
+    },
+    "shotcraft:gradient-word-sweep": {
+      "name": "Gradient word sweep",
+      "summary": "A coloured light wave charges a keyword from left to right, followed by fine lightning links and a steady glow.",
+      "use": "Emphasise one powerful word in a dark brand slogan."
+    },
+    "shotcraft:grain-dissolve": {
+      "name": "Grain dissolve",
+      "summary": "A sentence breaks into noisy particles, then condenses into a larger glowing short wordmark and settles completely.",
+      "use": "Compress a final message into a launch announcement or brand sign-off."
+    },
+    "shotcraft:graze-face-tour": {
+      "name": "Graze face tour",
+      "summary": "The camera flies close along an interface surface. Floating labels and components settle back onto the page as it passes.",
+      "use": "Tour product features as if the interface were a landscape."
+    },
+    "shotcraft:hashtag-to-pill-materialize": {
+      "name": "Hashtag to pill materialize",
+      "summary": "A hashtag types in, hard-cuts into a large pill, then shrinks and slides into its final page position before the completed page is revealed.",
+      "use": "Show input becoming a real tag, category or interface object."
+    },
+    "shotcraft:icon-field-colorize": {
+      "name": "Icon field colorize",
+      "summary": "A staggered field of grey icons fills the screen. Fast brand-colour waves then sweep through the field and light it up.",
+      "use": "Establish the breadth of features or integrations before a brand reveal."
+    },
+    "shotcraft:attention-bounce": {
+      "name": "Attention bounce",
+      "summary": "An icon performs increasingly strong hops with landing squash, drawing the camera's attention before opening its panel.",
+      "use": "Introduce a new feature through playful character-like motion."
+    },
+    "shotcraft:hit-counter": {
+      "name": "Hit counter",
+      "summary": "Three cards land in succession. Each hit adds a two-frame pause, a floating damage number and a growing combo count.",
+      "use": "Present several features using game-like combo language."
+    },
+    "shotcraft:anime-impact": {
+      "name": "Anime impact",
+      "summary": "A crash zoom ends with three frames of negative colour, radial speed lines and red-cyan separation, all removed on the fourth frame.",
+      "use": "Reserve for the single strongest impact in a sequence."
+    },
+    "shotcraft:integration-hub-map": {
+      "name": "Integration hub map",
+      "summary": "A page flips rapidly into a new hub. Five app icons appear together, followed by coloured connecting tubes with travelling pulses.",
+      "use": "Reveal a connected integration ecosystem or a major product update."
+    },
+    "shotcraft:lead-word-zoom-assemble": {
+      "name": "Lead word zoom assemble",
+      "summary": "One oversized lead word slowly advances, then shrinks and slides into its final sentence. Following words enter their slots, a second line appears and the whole scene zooms out through blur.",
+      "use": "Introduce a product name or complete a one-line proposition around a hero word."
+    },
+    "shotcraft:letterspace-materialize": {
+      "name": "Letterspace materialize",
+      "summary": "Widely spaced letters draw themselves simultaneously, with every stroke growing continuously until the wordmark is complete.",
+      "use": "Create a quiet, ceremonial brand or chapter reveal."
+    },
+    "shotcraft:spotlight-sweep": {
+      "name": "Spotlight sweep",
+      "summary": "A bright radial mask sweeps over a dim duplicate of the same text, moving twice before revealing the full title.",
+      "use": "Reveal a large headline against a dark background."
+    },
+    "shotcraft:sheen-sweep": {
+      "name": "Sheen sweep",
+      "summary": "A single diagonal highlight passes across a dark card, clipped to its rounded edges.",
+      "use": "Give a stationary hero card one restrained finishing accent."
+    },
+    "shotcraft:line-carry-transition": {
+      "name": "Line carry transition",
+      "summary": "A progress line extends beyond the first scene. The camera follows it sideways as the line bends into the next scene's card frame without a cut.",
+      "use": "Connect scenes that share a graphic element such as a line, border or chart axis."
+    },
+    "shotcraft:list-reveal": {
+      "name": "List reveal",
+      "summary": "Six menu items enter at ten-frame intervals with small scale overshoots while the entire list drifts upward independently.",
+      "use": "Build a menu, sidebar or settings panel at a calm pace."
+    },
+    "shotcraft:list-stack-press": {
+      "name": "List stack press",
+      "summary": "Cards fly upward into a stack. Each landing compresses and rebounds the whole stack while a counter increments.",
+      "use": "Show a growing feed, inbox or accumulated collection."
+    },
+    "shotcraft:logo-shrink-wordmark-lockup": {
+      "name": "Logo shrink wordmark lockup",
+      "summary": "A large neon ring contracts into a small central logo. The icon shifts left, letters join it and an accent-colour tagline completes the lockup.",
+      "use": "Resolve a graphic sequence into a clean brand ending."
+    },
+    "shotcraft:magician-card-flourish": {
+      "name": "Magician card flourish",
+      "summary": "A blue starburst launches a rapidly spinning card along an arc toward the camera. It freezes large in frame, receives a light sweep, then supporting copy appears.",
+      "use": "Give a product card, poster or cover a magical hero reveal."
+    },
+    "shotcraft:marker-underline-title": {
+      "name": "Marker underline title",
+      "summary": "After the title settles, a rough-edged marker stroke quickly underlines one keyword, following its baseline and italic direction.",
+      "use": "Add a human, handwritten accent to one important word."
+    },
+    "shotcraft:mosaic-reframe": {
+      "name": "Mosaic reframe",
+      "summary": "Twelve tiles flow between a regular grid, a feature mosaic and a diagonal cascade, with slight staggering and reading pauses.",
+      "use": "Show several ways to organise the same portfolio, gallery or template collection."
+    },
+    "shotcraft:neon-frame-forerun": {
+      "name": "Neon frame forerun",
+      "summary": "A neon frame draws ahead of a dark product page. Components settle from above as the page lights up; background frame echoes then fade.",
+      "use": "Stage the first appearance of an interface in a dark neon sequence."
+    },
+    "shotcraft:neon-frame-orbit-drop": {
+      "name": "Neon frame orbit drop",
+      "summary": "After a neon border draws on, the camera arcs around a page while every component and its soft shadow lands together.",
+      "use": "Give a complete interface one coordinated, dimensional reveal."
+    },
+    "shotcraft:neon-triple-marquee": {
+      "name": "Neon triple marquee",
+      "summary": "Three rows of oversized neon words scroll in alternating directions across an angled brick wall. The rows light up in sequence and power down at the end.",
+      "use": "Repeat a three-part slogan in an energetic closing sequence."
+    },
+    "shotcraft:orbit-ring-title-open": {
+      "name": "Orbit ring title open",
+      "summary": "Eight upright video cards orbit an ellipse. A central title resolves from blur, a highlighter sweeps across its keyword and a small subtitle appears.",
+      "use": "Open a film by showing the breadth of a real moving product library."
+    },
+    "shotcraft:outline-word-fill": {
+      "name": "Outline word fill",
+      "summary": "An oversized outlined word contracts into position as dashed circular guides settle around it. The word then switches to solid white with one brief glow.",
+      "use": "Deliver a short, emphatic benefit or slogan."
+    },
+    "shotcraft:outro-group-photo-launch": {
+      "name": "Outro group photo launch",
+      "summary": "Elements from the whole film fly in around the wordmark. A descending crane view, stage light and gold dust complete a launch-event finale.",
+      "use": "End a multi-feature product film with an ensemble brand shot."
+    },
+    "shotcraft:tilt-reveal": {
+      "name": "Tilt reveal",
+      "summary": "A page begins nearly flat in perspective, then rises upright as its scale and vertical position settle together.",
+      "use": "Establish one main product surface at the start of a scene."
+    },
+    "shotcraft:overhead-tabletop-drop": {
+      "name": "Overhead tabletop drop",
+      "summary": "The camera slides over a tilted card array, then angle, scale and position change together to land on the selected page.",
+      "use": "Survey several pages before choosing one to enter."
+    },
+    "shotcraft:barn-door-split": {
+      "name": "Barn door split",
+      "summary": "The old page splits into two large halves that slide apart while the new page moves forward.",
+      "use": "Switch between versions, alternatives or before-and-after scenes."
+    },
+    "shotcraft:page-waterfall-wall": {
+      "name": "Page waterfall wall",
+      "summary": "Real page screenshots form columns on a tilted 3D wall, scrolling in opposite directions at different speeds while the camera moves closer.",
+      "use": "Convey the scale of a product's pages, features or templates."
+    },
+    "shotcraft:comic-panel-split": {
+      "name": "Comic panel split",
+      "summary": "Three diagonal comic panels reveal different views of one subject in sharp cuts. The final panel expands into a full poster.",
+      "use": "Present multiple angles with comic-book rhythm."
+    },
+    "shotcraft:paper-title-card": {
+      "name": "Paper title card",
+      "summary": "A sentence stamps onto paper word by word, with one italic accent-colour word and a short closing rule.",
+      "use": "Create a calm chapter break or value-proposition card."
+    },
+    "shotcraft:picker-carousel-feature-cycle": {
+      "name": "Picker carousel feature cycle",
+      "summary": "Items move through a fixed selection capsule, decelerating into complete stops. Size, tone and opacity depend on distance from the centre.",
+      "use": "Read out feature names or demonstrate a mobile picker control."
+    },
+    "shotcraft:pill-chip-slot-cycle-handled": {
+      "name": "Pill chip slot cycle handled",
+      "summary": "A sentence contains a dark capsule whose word rolls vertically. The capsule smoothly changes width and pushes the surrounding words apart or together.",
+      "use": "List what a service handles within one concise product claim."
+    },
+    "shotcraft:pill-slot-cycle": {
+      "name": "Pill slot cycle",
+      "summary": "The sentence stays fixed while its final pill cycles through feature phrases, then resolves into a complete closing sentence.",
+      "use": "Enumerate capabilities without introducing a full list."
+    },
+    "shotcraft:ink-bleed-reveal": {
+      "name": "Ink bleed reveal",
+      "summary": "An irregular, fibrous ink edge spreads across the frame and replaces the previous scene.",
+      "use": "Use a printed or handwritten transition in a narrative sequence."
+    },
+    "shotcraft:product-card-progressive-assemble": {
+      "name": "Product card progressive assemble",
+      "summary": "A leading fill cursor builds a product card field by field: image, title, tags, revised price, highlighted text, swatches and button.",
+      "use": "Demonstrate structured extraction, auto-fill or product-detail generation."
+    },
+    "shotcraft:quad-split-parallel-scenes": {
+      "name": "Quad split parallel scenes",
+      "summary": "A hard cut reveals four simultaneous mini-scenes in a two-by-two grid, with key actions offset by a few frames.",
+      "use": "Create a short, high-density feature montage."
+    },
+    "shotcraft:radial-ripple-phone-chips": {
+      "name": "Radial ripple phone chips",
+      "summary": "Soft concentric rings pulse behind a central phone. Its feed scrolls gently while white feature chips spring into place on both sides.",
+      "use": "Present a mobile product with a quiet, breathing hero composition."
+    },
+    "shotcraft:radial-wave": {
+      "name": "Radial wave",
+      "summary": "A seventeen-by-nine dot grid lights in an outward wave with small scale overshoots, then a blue pulse travels back toward the centre.",
+      "use": "Suggest a system powering up, network coverage or a connected grid."
+    },
+    "shotcraft:research-card-stack-scroll": {
+      "name": "Research card stack scroll",
+      "summary": "Paper cards arrive every twelve frames and stack centrally. The top card stays readable while deeper cards darken and blur.",
+      "use": "Show the volume of research, search results or batch-processed documents."
+    },
+    "shotcraft:jump-cut-punch-in": {
+      "name": "Jump cut punch in",
+      "summary": "Three hard cuts progressively enlarge the same composition without tweening.",
+      "use": "Move closer to an important metric with documentary-like insistence."
+    },
+    "shotcraft:misregistration-hit": {
+      "name": "Misregistration hit",
+      "summary": "A title's arrival splits it into two offset risograph ink plates, which shake briefly and snap into registration.",
+      "use": "Give a title one stamped, print-like impact."
+    },
+    "shotcraft:row-embed": {
+      "name": "Row embed",
+      "summary": "Content rows descend as cards, flatten their perspective and flash a narrow accent seam as they slot into the page.",
+      "use": "Show structured data becoming part of a real interface."
+    },
+    "shotcraft:sakuga-timing-shift": {
+      "name": "Sakuga timing shift",
+      "summary": "An element first moves in held three-frame steps, then switches to smooth every-frame motion for its climactic sprint.",
+      "use": "Contrast handmade restraint with a sudden fluent burst."
+    },
+    "shotcraft:scan-bracket-sweep": {
+      "name": "Scan bracket sweep",
+      "summary": "A document settles centrally inside corner brackets while a glowing scan band travels over it five times.",
+      "use": "Show a document being analysed or checked."
+    },
+    "shotcraft:scanline-annotate-focus": {
+      "name": "Scanline annotate focus",
+      "summary": "A scan line travels down a page. Each completed region gains a spring-settled focus frame, a typed machine label and an updated progress count.",
+      "use": "Explain AI page analysis or the breakdown of a design system."
+    },
+    "shotcraft:scanline-assemble-flyin": {
+      "name": "Scanline assemble flyin",
+      "summary": "A scan line moves down a blueprint of empty slots. Each component flies in and locks into place when the line reaches its slot.",
+      "use": "Show a website or layout being generated from an empty canvas."
+    },
+    "shotcraft:changelog-scroll-brake": {
+      "name": "Changelog scroll brake",
+      "summary": "A long list scrolls quickly and decelerates into a stop. Motion blur follows speed; the selected row rises and sharpens while other rows fade.",
+      "use": "Reveal a chosen changelog entry or release highlight."
+    },
+    "shotcraft:brake-reticle-lock": {
+      "name": "Brake reticle lock",
+      "summary": "A list accelerates, overshoots its stop and rebounds. Focus corners lock around the selected row and a label appears.",
+      "use": "Make a scrolling highlight land with a stronger impact."
+    },
+    "shotcraft:segmented-thumb-hero": {
+      "name": "Segmented thumb hero",
+      "summary": "An oversized segmented control appears. A cursor clicks it, the white thumb slides to the other segment and its new icon springs into place.",
+      "use": "Turn a mode switch or binary choice into a full hero shot."
+    },
+    "shotcraft:flash-cut": {
+      "name": "Flash cut",
+      "summary": "A moving camera push crosses a brief white flash that hides the page change.",
+      "use": "Connect related product scenes without losing forward energy."
+    },
+    "shotcraft:whip-pan": {
+      "name": "Whip pan",
+      "summary": "The camera whips sideways; the scene changes inside the unreadable motion-blurred frames.",
+      "use": "Join fast-paced feature scenes with a short transition."
+    },
+    "shotcraft:mask-wipe": {
+      "name": "Mask wipe",
+      "summary": "A real interface card expands into a full-screen window and the next scene grows inside it.",
+      "use": "Move from a feature overview into that feature's details."
+    },
+    "shotcraft:kanada-perspective-snap": {
+      "name": "Kanada perspective snap",
+      "summary": "A heavily angled card snaps into a flatter view through perspective, rotation and scale changes, finishing with a small rebound.",
+      "use": "Give a single card an expressive, anime-influenced entrance."
+    },
+    "shotcraft:score-slam": {
+      "name": "Score slam",
+      "summary": "A large tilted card slams into position in six frames, releasing a ring, scattered dust and a screen shake on impact.",
+      "use": "Introduce a major KPI, score or result."
+    },
+    "shotcraft:impact-burst-kit": {
+      "name": "Impact burst kit",
+      "summary": "A landing impact sends out a shockwave that pushes nearby cards away before they spring back.",
+      "use": "Make one card's arrival affect its surrounding interface."
+    },
+    "shotcraft:exploded-view": {
+      "name": "Exploded view",
+      "summary": "A tilted page separates into layers along the depth axis, holds, then reassembles in reverse order.",
+      "use": "Explain product architecture, modules or composition."
+    },
+    "shotcraft:drone-dive-landing": {
+      "name": "Drone dive landing",
+      "summary": "The camera hovers near vertically overhead, dives rapidly and brakes softly onto a close-up hero card.",
+      "use": "Move from a global overview to one specific product feature."
+    },
+    "shotcraft:freeze-annotate": {
+      "name": "Freeze annotate",
+      "summary": "Moving footage freezes for clear annotations, then resumes through nonlinear time remapping.",
+      "use": "Pause a flowing sequence to explain a particular detail."
+    },
+    "shotcraft:spotlight-hero-card": {
+      "name": "Spotlight hero card",
+      "summary": "A warm spotlight searches a dark page and locks onto one card. The camera approaches, the card lifts and light traces its edges before it returns.",
+      "use": "Establish one core product object as the film's hero."
+    },
+    "shotcraft:text-column-converge": {
+      "name": "Text column converge",
+      "summary": "A fixed lead word and alternating feature words occupy opposite sides of the frame. Only the final pair slides together into a centred phrase.",
+      "use": "Resolve a feature list into the product name or final claim."
+    },
+    "shotcraft:theme-sweep-toggle": {
+      "name": "Theme sweep toggle",
+      "summary": "A diagonal boundary sweeps across a page, replacing its light design with a dark theme and a brief glowing edge.",
+      "use": "Demonstrate an interface theme switch directly."
+    },
+    "shotcraft:palette-theme-ripple": {
+      "name": "Palette theme ripple",
+      "summary": "A command panel opens, receives typed input and collapses on confirmation. A circular colour ripple spreads from the command's position.",
+      "use": "Connect a command-panel action to a complete theme change."
+    },
+    "shotcraft:timeline-travel": {
+      "name": "Timeline travel",
+      "summary": "The camera travels along a horizontal timeline. Cards rise at milestones before the camera brakes and approaches the final version.",
+      "use": "Present release history, milestones or product progress."
+    },
+    "shotcraft:title-demote-to-label": {
+      "name": "Title demote to label",
+      "summary": "A large chapter title first commands the frame, then shrinks and moves to the top-left as the content develops beneath it.",
+      "use": "Hand a scene from its chapter title to its actual content."
+    },
+    "shotcraft:trailer-bumper": {
+      "name": "Trailer bumper",
+      "summary": "Three nine-frame shots create a fast opening hook, followed by a silent black pause and the main title.",
+      "use": "Add a short trailer-style cold open before the film begins."
+    },
+    "shotcraft:invisible-cut": {
+      "name": "Invisible cut",
+      "summary": "A large blurred foreground card sweeps across the lens. The background changes while the card covers the frame.",
+      "use": "Hide a scene change inside an apparently continuous take."
+    },
+    "shotcraft:versus-slam": {
+      "name": "Versus slam",
+      "summary": "Two diagonal half-screen panels accelerate toward each other. Their collision produces a white flash, shake and VS stamp.",
+      "use": "Open a comparison between products, versions or alternatives."
+    },
+    "shotcraft:light-leak-burn": {
+      "name": "Light leak burn",
+      "summary": "Three soft amber lights sweep diagonally across the frame. The scene cuts while the light obscures most of the image.",
+      "use": "Create a warm, film-like chapter transition."
+    },
+    "shotcraft:letterform-zoom": {
+      "name": "Letterform zoom",
+      "summary": "An oversized title becomes a window and the camera travels through its letterform into the next scene.",
+      "use": "Move energetically from a chapter heading into its content."
+    },
+    "shotcraft:type-and-filter": {
+      "name": "Type and filter",
+      "summary": "A cursor types in a real search field, the grid narrows to one result and a click enters its detail page.",
+      "use": "Explain a search, filter and detail-view interaction."
+    },
+    "shotcraft:split-text-stagger": {
+      "name": "Split text stagger",
+      "summary": "Letters rise from individually clipped boxes with two-frame staggering, a small overshoot and a growing baseline.",
+      "use": "Use a crisp, rational default title reveal."
+    },
+    "shotcraft:drift-assembly": {
+      "name": "Drift assembly",
+      "summary": "Characters drift in from seeded directions with blur, lock into place in sequence, then breathe once as a complete word.",
+      "use": "Reveal a brand or film title with dispersed-to-unified motion."
+    },
+    "shotcraft:text-on-path": {
+      "name": "Text on path",
+      "summary": "Characters follow a Bezier curve, rotate with its tangent and straighten after arrival.",
+      "use": "Link typography to a meaningful growth curve or process path."
+    },
+    "shotcraft:letter-drop-physics": {
+      "name": "Letter drop physics",
+      "summary": "Letters fall under gravity, bounce, stand at different angles and finally straighten together.",
+      "use": "Create a playful, physically animated title entrance."
+    },
+    "shotcraft:font-weight-pump": {
+      "name": "Font weight pump",
+      "summary": "Letter strokes thicken on each beat and relax over roughly ten frames, with extra width on strong accents.",
+      "use": "Make typography respond like a bass instrument to music."
+    },
+    "shotcraft:karaoke-fill-sync": {
+      "name": "Karaoke fill sync",
+      "summary": "Each word fills from left to right in time with speech. Completed words stay lit and an underline guides the active word.",
+      "use": "Synchronise emphasis with narration or a spoken slogan."
+    },
+    "shotcraft:error-retype": {
+      "name": "Error retype",
+      "summary": "A typewriter writes an ordinary word, hesitates, deletes it and types a stronger product claim faster.",
+      "use": "Build a slogan around a visible change of mind."
+    },
+    "shotcraft:ui-strip-away-outro": {
+      "name": "Ui strip away outro",
+      "summary": "After Publish is clicked, the editor interface evaporates from outside inward. The remaining button centres and enlarges before handing over to the wordmark.",
+      "use": "End with the idea that one action removes the surrounding complexity."
+    },
+    "shotcraft:icon-flip-bloom": {
+      "name": "Icon flip bloom",
+      "summary": "An icon anticipates, turns edge-on and changes into the brand mark. An amber accent completes it before the wordmark assembles.",
+      "use": "Transform a product icon into the final brand lockup."
+    },
+    "shotcraft:input-morph-assemble": {
+      "name": "Input morph assemble",
+      "summary": "After Send is clicked, text exits and the input field morphs into the logo's rectangular geometry. The remaining logo pieces and wordmark join it.",
+      "use": "Build a closing logo transformation from a rectangular input field or card."
+    },
+    "shotcraft:value-stagger-gradient": {
+      "name": "Value stagger gradient",
+      "summary": "Sixteen bars enter with staggered timing and gradients in height, colour, position and blur. A second pulse expands outward from the centre.",
+      "use": "Demonstrate parameterised motion or introduce an equaliser-like data display."
+    },
+    "shotcraft:vertical-word-roll-blur-cycle": {
+      "name": "Vertical word roll blur cycle",
+      "summary": "A sentence's final word rolls through three alternatives. Nearby words blur with distance, and the active word takes the accent colour as it settles.",
+      "use": "Enumerate audiences or use cases within one clean product sentence."
+    },
+    "shotcraft:voice-waveform-live": {
+      "name": "Voice waveform live",
+      "summary": "A recording capsule displays sixty-four waveform bars through speech, pause, speech and submission, then collapses to its final state.",
+      "use": "Show a voice interface actively listening and responding."
+    },
+    "shotcraft:bento-light-up": {
+      "name": "Bento light up",
+      "summary": "A dark three-by-two bento grid waits in shadow. Amber light traces each cell before its content brightens and rises.",
+      "use": "Present a measured, substantial overview of product features."
+    },
+    "shotcraft:wireframe-draw-on": {
+      "name": "Wireframe draw on",
+      "summary": "Thin SVG groups draw an interface blueprint. An amber vertical scan then turns the wireframe into the real interface.",
+      "use": "Show a design or idea becoming a finished product."
+    },
+    "shotcraft:white-flash-logo-simplify-cut": {
+      "name": "White flash logo simplify cut",
+      "summary": "Light moves across a colourful liquid-metal wordmark. A white overexposure pulse resolves into the flat wordmark at the same position.",
+      "use": "Resolve a decorative brand treatment into a clean formal identity."
+    },
+    "shotcraft:blinds-slice": {
+      "name": "Blinds slice",
+      "summary": "Twelve staggered 3D slats flip in a travelling wave, changing the full page from one scene to the next.",
+      "use": "Use a geometric page-turn transition with a horizontal reading flow."
+    },
+    "shotcraft:word-relay-filmstrip": {
+      "name": "Word relay filmstrip",
+      "summary": "A vertical filmstrip of alternating page cards steps in sync with changing large words. The active word aligns precisely with the selected card.",
+      "use": "Pair one product with several capabilities or use cases."
+    },
+    "shotcraft:word-relay-geometry": {
+      "name": "Word relay geometry",
+      "summary": "Three benefit words each bring a distinct geometric sequence: orbiting arcs, tightening circles and a metallic sheen resolving to white.",
+      "use": "Give each of three product benefits its own visual world."
+    },
+    "shotcraft:glow-wake-sleep-panel": {
+      "name": "Glow wake sleep panel",
+      "summary": "A travelling radial light reveals a dark panel from left to right. A purple edge light follows, traces the logo and leaves a vertical afterglow before the panel darkens again.",
+      "use": "Introduce and retire one interface panel through a complete lighting performance."
+    },
+    "shotcraft:slide-spotlight-pan": {
+      "name": "Slide spotlight pan",
+      "summary": "A purple light travels around a panel corner and along its top edge. The light moves right while the panel slides left, suggesting a camera pan.",
+      "use": "Tour a wide panel or multi-column board by lighting each feature area in turn."
+    },
+    "shotcraft:corner-spotlight-reveal": {
+      "name": "Corner spotlight reveal",
+      "summary": "A radial spotlight expands linearly from the upper-left corner, revealing only the illuminated regions until the whole interface is visible.",
+      "use": "Bring an interface out of darkness or transition between chapters through light."
+    },
+    "shotcraft:steep-tilt-glide": {
+      "name": "Steep tilt glide",
+      "summary": "A strongly angled page slides through a fixed camera view. Motion echoes, floating components and changing illumination make its surface readable in depth.",
+      "use": "Tour a long interface from a dramatic side-on perspective."
+    },
+    "shotcraft:stroke-segment-build": {
+      "name": "Stroke segment build",
+      "summary": "Disconnected letter strokes illuminate in an irregular order. The title remains unreadable until its final strokes suddenly complete the meaning.",
+      "use": "Create suspense before revealing a product name or important number."
+    },
+    "shotcraft:glitch-displace": {
+      "name": "Glitch displace",
+      "summary": "Sixteen horizontal image strips jitter out of alignment and hide a hard cut inside the distortion.",
+      "use": "Use a forceful transition with a digital fault or rupture motif."
+    },
+    "shotcraft:bullet-time-freeze-orbit": {
+      "name": "Bullet time freeze orbit",
+      "summary": "A chart freezes halfway through its growth while the camera rotates around the suspended interface, then time resumes and the chart finishes.",
+      "use": "Make an important chart result feel worth stopping time to inspect."
+    },
+    "shotcraft:pull-back-isolation": {
+      "name": "Pull back isolation",
+      "summary": "The camera retreats from a glowing hero card while neighbouring cards extinguish in staggered order, leaving the main card alone in darkness.",
+      "use": "End a sequence by isolating its one essential number or message."
+    },
+    "shotcraft:terminal-3d": {
+      "name": "Terminal 3d",
+      "summary": "Three terminal windows occupy different positions in 3D space. The camera flies between them as commands type in and results appear line by line.",
+      "use": "Turn a three-command developer workflow into a spatial journey."
+    },
+    "shotcraft:text-as-mask": {
+      "name": "Text as mask",
+      "summary": "An oversized heavy title cuts through a pale stage, revealing moving product footage inside its letters. The letters then enlarge rapidly until that footage fills the screen.",
+      "use": "Combine a brand slogan with the product world it introduces."
+    },
+    "community:NarratorAI-Studio/narrator-ai-cli-skill": {
+      "summary": "Agent wrapper for narrator-ai-cli, supporting narration workflows in Claude, Codex and other assistants."
+    },
+    "community:actionow-ai/vvv": {
+      "summary": "Reusable, editable wedding-video templates and a skill for more than twenty-five coding agents."
+    },
+    "community:mileson/chaojifeng-video-design": {
+      "summary": "Video direction methodology covering the central story, storyboards, audiovisual rhythm, production and delivery review."
+    },
+    "community:JuneYaooo/capsule-cinema": {
+      "summary": "Turn videos into reusable templates: one production recipe can generate many videos."
+    },
+    "community:kangarooking/director-skills": {
+      "summary": "Open-source directing skills for AI video creation."
+    },
+    "community:8533502-dev/deepseek-opus-motion-skill": {
+      "summary": "A Remotion motion-design workflow intended to help DeepSeek follow prompts originally used with Claude Opus."
+    },
+    "community:autoip/dreamfab": {
+      "summary": "An AI-agent audiovisual framework using AutoIP and FFmpeg for short dramas, music videos and explainers."
+    },
+    "community:Johnson-Jia/video-clipforge": {
+      "summary": "An idea-to-video workflow for scripts, narration, visuals and rendering, using a nine-stage pipeline with scoring and scheduled execution."
+    },
+    "community:OrenFang/orencut": {
+      "summary": "Thirty-three editable silent Remotion motion components with visual previews and an agent skill."
+    },
+    "community:ZLHad/OpenVideoHarness": {
+      "summary": "A code-driven video workflow with a visual studio for directing, inspecting, editing and rerendering each stage."
+    },
+    "community:STARDUSTLC666/dsh-remotion": {
+      "summary": "A DeepSeek Harness React video workbench with multitrack controls, live monitoring, templates, asset ordering, thirteen styles and eight font sets."
+    },
+    "community:bbylw/hyperframes-cn": {
+      "summary": "A HyperFrames distribution for deterministic MP4 rendering from HTML, CSS, media and seekable animation, usable through a CLI or agent skills."
+    },
+    "community:GordenSun/react-bits-video": {
+      "summary": "A video skill combining React Bits, Remotion and HyperFrames."
+    },
+    "community:AIPMAndy/Andy-Video-Skill": {
+      "summary": "A curated directory of twelve video-generation skills, including Manim, React Video and screen-recording workflows."
+    },
+    "community:crawfordxx/xiaoma-studio": {
+      "summary": "A code-driven motion-video and HTML-slide skill with workflows, aesthetic rules and deterministic rendering informed by thirty analysed videos."
+    },
+    "community:chenyuxiaojin/cyxj-remotion-starter": {
+      "summary": "A Remotion workbench starter with three architectural layers, workflow skills and supporting hooks."
+    },
+    "community:chrisopal/narrated-video-studio": {
+      "summary": "A narrated-video production toolbox with topic templates, style packs, checks and template iteration."
+    },
+    "community:vibe-motion/remotion-starter": {
+      "summary": "A Remotion workbench starter with layered architecture, hooks and skill-based orchestration."
+    },
+    "community:daiyixiang666/hat9-motion": {
+      "summary": "A HyperFrames workflow turning spoken content into motion-graphics videos in landscape and portrait formats."
+    },
+    "community:liaojianquan9-source/ljq-broll-video-generator": {
+      "summary": "A Codex skill for analysing reference footage, marking beats, extracting frames and creating editable Remotion B-roll."
+    },
+    "community:op7418/guizang-product-video-skill": {
+      "summary": "Software-update films using real product components, storyboards, original music, action sound effects and code-based rendering."
+    },
+    "community:Kianzzz/xilo-opus-video": {
+      "summary": "A code-video workflow that offers three directions and previews before frame-by-frame rendering with Canvas, WebGL, Three.js, Remotion or HyperFrames."
+    },
+    "community:Finderchangchang/promo-video-skill": {
+      "summary": "BrewReel turns a product brief into a vertical promo using three recipes, six industry routes and advertising-copy checks."
+    },
+    "community:kingselyjoe/video-shotcraft-dsh": {
+      "summary": "A cinematic product-video skill for DeepSeek Harness with 152 shot cards, Remotion templates, components and audio assets."
+    },
+    "community:kangarooking/promo-creator-skills": {
+      "summary": "A product-promo workflow connecting product analysis, storyboarding, assets, HyperFrames editing and music design."
+    },
+    "community:Zane-0x5a/remotion-director": {
+      "summary": "A Claude Code plugin that develops a motion piece from a short brief through a critic loop reviewing actual rendered frames."
+    },
+    "community:kiki-lgtm-dot/cinematic-product-promo-skill": {
+      "summary": "A Remotion product-promo skill with more than 150 shot recipes, 200 motion previews, dimensional camera moves, editing and sound design."
+    },
+    "community:ChenShuo2004/cs-shotcraft-skill": {
+      "summary": "A product-promo workflow using real interfaces, camera plans, 152 shot cards and an Ink Press template, with optional music."
+    },
+    "community:10291124jcjc-dotcom/motion-reel": {
+      "summary": "A short-brief workflow for code-rendered motion graphics with beat-synchronised music in portrait, square or landscape formats."
+    },
+    "community:HeyChengC/wallstreet-explainer": {
+      "summary": "A finance and technology explainer toolkit covering visual language, footage research, screenshots, narration, rendering and mixing."
+    },
+    "community:hi-nikola/hand-drawn-explainer-video-nikola": {
+      "summary": "A Chinese-language hand-drawn knowledge-explainer workflow using staged drawing, character action and procedural animation."
+    },
+    "community:chuspeeism/dashi-animationstyle": {
+      "summary": "Seven visual treatments for Chinese-language educational narration, rendered frame by frame in HTML and Canvas without an image-generation model."
+    },
+    "community:shuyicc/MathLens": {
+      "summary": "A maths-explainer workflow taking a text or image problem through analysis, visual explanation, narration scripting and Manim animation."
+    },
+    "community:derek-zhuolin/motion-skill": {
+      "summary": "Script- or voice-driven motion graphics with Codex and Remotion, real footage, captions, editable projects and ninety-six motion studies."
+    },
+    "community:znyupup/knowledge-explainer-skill": {
+      "summary": "A Markdown-to-animated-explainer workflow using Remotion and an AI agent."
+    },
+    "community:threerocks/sweety-statechart-video": {
+      "summary": "A crayon-style animated statechart workflow with a portrait format, chapter posters and four synthetic narration options."
+    },
+    "community:howoneai/xiaolin-explainer-packaging": {
+      "summary": "An unofficial Xiaolin-inspired explainer package with Remotion layouts, keyword-timed storyboards, mixing, frame review and research."
+    },
+    "community:syydaniel/kazi": {
+      "summary": "Explainer animations timed to the important words in a voice-over."
+    },
+    "community:Agentchengfeng/chengfeng-video-styles": {
+      "summary": "Storyboard-driven explainer visuals synchronised to word timings, with narration mixing, subtitles and sixteen code-rendered styles."
+    },
+    "community:aijiduonadegou/Paper-Cut": {
+      "summary": "Editable paper-collage explainers using generated stills, separated image layers and HyperFrames animation, with narration, sound effects and review stages."
+    },
+    "community:liuliu-66-create/ll-video-edit": {
+      "summary": "A six-step Codex and Remotion editing workflow with a video-motion asset library."
+    },
+    "community:chenjun198711/book-video-generator": {
+      "summary": "A cross-platform agent workflow for short book-summary videos, adapted from a Coze workflow."
+    },
+    "community:syydaniel/juzu": {
+      "summary": "A one-person knowledge-video production workflow taking a script through to a finished 4K film."
+    },
+    "community:mathruffian-dot/claude-motion-explainer-images": {
+      "summary": "HyperFrames explainers combining animation, licensed photographs, generated diagrams and Chinese narration."
+    },
+    "community:gnipbao/vibe-zhishi": {
+      "summary": "Short knowledge videos with topic research, fact-checking, timed writing, HyperFrames rendering, sound, frame review and publishing materials."
+    },
+    "community:itwanger/one-minute-remotion": {
+      "summary": "One-to-two-minute Chinese-language science explainers with scripting, narration, Remotion animation and chapter review in warm geometric or Memphis styles."
+    },
+    "community:undsky/doudou-remotion-whiteboard-skill": {
+      "summary": "A Remotion engine for hand-drawn whiteboard, paper-media and sketch-style motion."
+    },
+    "community:mathruffian-dot/claude-motion-explainer-video": {
+      "summary": "HyperFrames explainers combining procedural explanation, photographic evidence and AI-generated video clips with Chinese narration."
+    },
+    "community:sukai213/bilibili-ai-video": {
+      "summary": "Technology-review video production with original scripts, Qwen3-TTS narration, animated slides, FFmpeg editing and optional Bilibili publication."
+    },
+    "community:Ali-Aria/aria-animator": {
+      "summary": "Editable Remotion explainers using Doubao narration and LXGW WenKai typography."
+    },
+    "community:coding-ax/docvideoer": {
+      "summary": "Converts documents, articles, Markdown or pasted text into narrated Remotion explainers with extraction, storyboarding, TTS and MP4 rendering."
+    },
+    "community:Nealsun1993/talk-workbench": {
+      "summary": "A voice-driven talking-head workflow with five styles in landscape and portrait Remotion projects."
+    },
+    "community:aliangSSS/aliang-knowledge-video": {
+      "summary": "A topic-to-Chinese-knowledge-short workflow with Remotion animation, timed motion and Foley effects."
+    },
+    "community:itwanger/vibe-science": {
+      "summary": "Chinese-language science-explainer skills with Remotion animation and runnable examples for coding agents."
+    },
+    "community:Agentchengfeng/chengfeng-videocut-skills": {
+      "summary": "A collection of Claude Code skills for agent-assisted video editing."
+    },
+    "community:zenstory-ai/video-recap-skills": {
+      "summary": "Narrated recap workflows with automatic shot detection, visual analysis, narration, mixing and editable CapCut drafts."
+    },
+    "community:Jaycheng1103/chatgpt-video-editing-skills": {
+      "summary": "An eight-stage workflow for setting up an AI editing environment and producing verifiable short-form edits."
+    },
+    "community:YeJe-cpu/SeeCut": {
+      "summary": "An AI editor for talking-head and avatar footage, with animated short-form edits and optional layered CapCut drafts."
+    },
+    "community:erduo1998-cell/erduo-broll-loop-engineering": {
+      "summary": "An SRT-driven B-roll workflow routing between HyperFrames and Remotion, with 152 Shotcraft cards."
+    },
+    "community:Cassette-Editor/oh-my-cassette": {
+      "summary": "A video-montage co-editor plugin and MCP server for coding assistants."
+    },
+    "community:RoverEva/eva-video-style": {
+      "summary": "An open-source talking-head editing skill with templates, cinematic effects, motion graphics and animated captions."
+    },
+    "community:zhouyuechuan2025-ui/aipacking": {
+      "summary": "Talking-head packaging from MP4 and SRT inputs, with chapter timelines, semantic motion graphics and final export."
+    },
+    "community:hahadu4520/vlog-cut": {
+      "summary": "A narration-driven editing pipeline for Claude Code."
+    },
+    "community:ops120/video-recap-skills-plus": {
+      "summary": "A narrated video-recap workflow with Chinese commentary and editable CapCut export."
+    },
+    "community:darrenli6/JJKoubo": {
+      "summary": "Local-first editing skills for talking-head, interview and knowledge-sharing videos centred on spoken content."
+    },
+    "community:jincheng2026/jc-remotion-skills": {
+      "summary": "A talking-head workflow taking a rough cut and subtitles through motion graphics, sound effects and mastering."
+    },
+    "community:PoetCoderJun/MotionTalk": {
+      "summary": "Turns a recording into a concise edited video while retaining the original voice."
+    },
+    "community:cocolayuan/videoclip-AI-skill": {
+      "summary": "An automated video-editing toolkit powered by Claude skills."
+    },
+    "community:Fagan1024/smart-video-editor": {
+      "summary": "An AI editor that analyses footage before cutting, scores usable takes, orders them by narrative and renders through FFmpeg."
+    },
+    "community:jackjls/jtxvideo-skill": {
+      "summary": "A Codex and HyperFrames workflow for finance talking-head videos with subtitle, structure, storyboard, design and render review."
+    },
+    "community:adunext/adu-motion-video": {
+      "summary": "Code-animation templates in the open MotionGit .motion format for talking-head and educational videos across assistants and platforms."
+    },
+    "community:Yuuhann1999/agent-storyboard": {
+      "summary": "A local-first storyboard workbench where agents use MCP to develop shots, generate media and narration, and return results to the project."
+    },
+    "community:SpaceZephyr/map-motion": {
+      "summary": "Twelve map-animation styles based on real Amap routes, boundaries and satellite imagery, including globe dives, journeys and highlighted regions."
+    },
+    "community:ymybxx/SoloMCN": {
+      "summary": "An agent-based short-video team workflow spanning trend research, writing, production and publication across social platforms."
+    },
+    "community:threeaus/creator-style-kit": {
+      "summary": "Eighteen portrait HyperFrames style kits covering typography, colour, movement, sound and composition."
+    },
+    "community:pyang5166/gbro-collage-info": {
+      "summary": "Halftone paper-collage information animations from voice-over scripts, using HyperFrames without image models."
+    },
+    "community:liangdabiao/story-handdrawn-video": {
+      "summary": "A portrait hand-drawn crayon storytelling workflow using Agnes Video and Edge TTS for Chinese or English stories."
+    },
+    "community:TryWorld2026/paper-algorithm": {
+      "summary": "A short-brief-to-narrated-video workflow covering topic selection, writing, rendering and publication planning."
+    },
+    "community:isaachang/motion-video-workflow": {
+      "summary": "A narration-to-code-rendered motion workflow with portrait and landscape formats, sixty-frame-per-second output and cover creation."
+    },
+    "community:beatra-ai/viral-video-remake-skill": {
+      "summary": "Analyses a reference video's hook, beats and call to action, then rebuilds its structure around a new subject with shot lists, narration and vertical output."
+    },
+    "community:zoglmk/codex-video-pipeline": {
+      "summary": "A video production pipeline covering topic selection, scripts, assets, final film, cover and publication materials."
+    },
+    "community:suiyang-meta/sui-motion-graphic-reel": {
+      "summary": "A code-driven animation-reel workflow linking a design system, storyboards, pre-render review and final rendering."
+    },
+    "community:liangdabiao/wechat-article-remotion": {
+      "summary": "Converts WeChat articles into Remotion videos with a warm-white canvas, perspective grids, chapter progress and retained source images."
+    },
+    "community:beatra-ai/talking-avatar-video-skill": {
+      "summary": "Turns a portrait and a script or voice track into an AI-presenter video for explainers, lessons and product communication."
+    },
+    "community:lemomo-ai/lemo-opuscar": {
+      "summary": "A code-made film-style toolbox. The upstream listing describes ninety-nine styles, each pairing a style prompt with a demo film."
+    },
+    "community:alchaincyf/huashu-art-motion": {
+      "summary": "A code-animation skill with thirty-five art styles and nine explanatory visual grammars."
+    },
+    "community:ffroliva/gflow-cli": {
+      "summary": "An independent MCP server and CLI for Google Flow image and video generation across coding assistants and terminals."
+    },
+    "community:tuzhechen2005/opus-video-skills": {
+      "summary": "Code-video skills organised by style, including hand-painted animation and kinetic-typography reels."
+    },
+    "community:Lanqiao-Luca/ai-video-marker": {
+      "summary": "An AI video, pixel-animation and comic-short workflow with storyboards, assets, music, templates, Python examples and layered Blender techniques."
+    },
+    "community:lemomo-ai/lemo-animi": {
+      "summary": "Stop-motion shorts in eight material styles, with image-generated puppets animated frame by frame in code."
+    },
+    "community:liangdabiao/story-handdrawn-remotion": {
+      "summary": "A hand-drawn diary-comic video workflow that reveals each story beat as text, monochrome drawing and colour illustration."
+    },
+    "community:AllenAI2014/remotion-guofeng-starter": {
+      "summary": "A Chinese paper-collage animation asset library and production workflow for poems and idioms, rendered entirely in Remotion."
+    },
+    "community:JimLiu/taohuayuan": {
+      "summary": "A 3D web interpretation of The Peach Blossom Spring."
+    },
+    "community:garycaogan/gary-pixel-diary": {
+      "summary": "Pixel-character and dialogue-box videos built from episodic JSON and rendered with HyperFrames, with an accompanying recreation workflow."
+    },
+    "community:LetMeHappyCode/auto-video-agent": {
+      "summary": "An agent-orchestrated pipeline for storyboard illustration prompts, generated images and assembled videos."
+    },
+    "community:WoYun520/gif-factory": {
+      "summary": "GIF workflows for pixel art, people, pets, clay mascots, raster cards and animated posters."
+    },
+    "community:pyang5166/gbro-collage-broll": {
+      "summary": "Editorial halftone paper-collage B-roll using reviewed first and last frames with Gemini Omni Flash animation."
+    },
+    "community:ythx-101/live-panel-skill": {
+      "summary": "Turns JSON or Excalidraw into animated architecture diagrams, as terminal-style panels, pastel infographics, MP4 files or looping web pages."
+    },
+    "community:YIAN6557/eian-riso-broll": {
+      "summary": "Risograph-style information animation from spoken transcripts, exported as portrait talking-head B-roll."
+    },
+    "community:HRuiCcc/RuiC-motion-reel": {
+      "summary": "A brief-to-motion-reel workflow using Remotion or custom engines, with music-timed duration and techniques including point clouds, print separations and physical colour models."
+    },
+    "community:fantuan-lab/animated-sticker-studio": {
+      "summary": "Turns a character image into an animated chat-sticker collection for major messaging platforms."
+    },
+    "community:liuhaisi2026212-maker/motion-palette-15": {
+      "summary": "A code-motion guide with sixteen reference style cards, mixing Canvas, Three.js and Remotion shots into music-backed MP4 output."
+    },
+    "community:toufuim/personal-ip-brand-intro-skill": {
+      "summary": "A personal-brand intro workflow using text, original illustrations or user images, with uploaded music or self-directed timing."
+    },
+    "community:eternityspring/reelbench-skills": {
+      "summary": "Learning notes and tooling skills for AI video production."
+    },
+    "community:gnipbao/minimax-h3-video-reverse-skill": {
+      "summary": "A MiniMax H3 reference-analysis workflow for real shots, first frames and motion prompts, with tutorials and validation tools."
+    },
+    "community:wyuzhi/qisi-video-remix": {
+      "summary": "A creative adaptation workflow from reference video to script, storyboard and segmented generation prompts."
+    },
+    "community:wocha-xiaoli/video-shot-analysis-feishu": {
+      "summary": "Extracts frames, analyses shots and reconstructs storyboards and generation prompts, with results sent to Feishu Base."
+    },
+    "community:liuliu-66-create/ll-video-decomposer": {
+      "summary": "A five-layer video-analysis skill supporting video links, local media and transcripts."
+    },
+    "community:chenmisss/laoxu-video-script": {
+      "summary": "A creator-writing methodology covering positioning, topics, structured arguments, diagnosis, repetition removal and a topic library."
+    },
+    "community:sharon-laicc/viral-video-decomposer": {
+      "summary": "Decomposes short videos into shot-level analysis, reusable production blueprints and AI-ready generation briefs."
+    },
+    "community:erduo1998-cell/video-script-builder": {
+      "summary": "Converts Chinese-language video transcripts into executable HyperFrames storyboard specifications."
+    },
+    "community:EGSECDA/vocaloid-style-mv-pipeline": {
+      "summary": "A hand-drawn lyric-video pipeline combining Canvas2D, WebGL2, lyric motion, generated illustration, Blender toon scenes and portrait or landscape rendering."
+    },
+    "community:10291124jcjc-dotcom/ancient-rap-battle": {
+      "summary": "A historical-character rap-battle video workflow combining Suno, Midjourney and MiniMax H3 lip-sync."
+    },
+    "community:Win-Hao/music-mv": {
+      "summary": "A code-rendered music-video workflow covering song analysis, art direction, characters, storyboards, draft review and revisions."
+    },
+    "community:archerzjp-dev/lyric-mv-kit": {
+      "summary": "A lyric-video starter kit combining Suno songs, HyperFrames word-timed motion, directing instructions, tools and tutorials."
+    },
+    "community:SyanChen7/dancing-notes": {
+      "summary": "A Remotion music-visualisation agent skill called Dancing Notes."
+    },
+    "community:022512db-netizen/rhythm-dancer-video": {
+      "summary": "Turns a character image into green-screen dance footage with a code-built beat-synchronised stage, music and MP4 rendering."
+    },
+    "community:chenqianshinian/music-mv-studio": {
+      "summary": "A music-video production workflow taking a song and lyrics into a portrait film, with direction methods, a generation pipeline and detailed quality checks."
+    }
+  }
+}

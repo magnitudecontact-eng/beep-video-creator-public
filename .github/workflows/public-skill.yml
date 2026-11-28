@@ -13,6 +13,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: python skill/scripts/check-public.py
+      - run: python skill/scripts/check-language.py
       - run: python skill/scripts/discover.py --inventory
       - run: python skill/scripts/upstream.py list
       - run: python skill/scripts/style-test.py list

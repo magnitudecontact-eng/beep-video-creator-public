@@ -1,0 +1,46 @@
+[
+  {
+    "pack": "artstyle",
+    "translated_literals": 0
+  },
+  {
+    "pack": "camera",
+    "translated_literals": 8
+  },
+  {
+    "pack": "camera2",
+    "translated_literals": 6
+  },
+  {
+    "pack": "diagram",
+    "translated_literals": 11
+  },
+  {
+    "pack": "lp",
+    "translated_literals": 53
+  },
+  {
+    "pack": "lp2",
+    "translated_literals": 69
+  },
+  {
+    "pack": "lp3",
+    "translated_literals": 32
+  },
+  {
+    "pack": "motion",
+    "translated_literals": 8
+  },
+  {
+    "pack": "motion2",
+    "translated_literals": 9
+  },
+  {
+    "pack": "photo",
+    "translated_literals": 0
+  },
+  {
+    "pack": "ui",
+    "translated_literals": 40
+  }
+]

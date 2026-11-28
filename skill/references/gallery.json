@@ -6,18 +6,19 @@
   "publication_status": "verified-live",
   "version": "4.4.0",
   "selection_parameter": "ids",
-  "indexed_records": 652,
+  "indexed_records": 676,
   "verified_at": "2026-11-19T09:24:58.622577+00:00",
   "hosting": "GitHub Pages",
   "source_visibility": "private",
   "preview_visibility": "public-approved",
-  "motion_prompt_records": 240,
+  "motion_prompt_records": 264,
   "fresh_test_videos": 40,
   "fresh_tests_url": "https://magnitudecontact-eng.github.io/beep-video-styles/?view=fresh",
   "repository_free_handoff": true,
   "animated_shorts_looks": 12,
-  "skill_version": "4.7.0",
+  "skill_version": "4.7.1",
   "ui_version": "4.5.0",
   "new_style_tests": 171,
-  "motion_references": 240
+  "motion_references": 264,
+  "display_language": "en"
 }

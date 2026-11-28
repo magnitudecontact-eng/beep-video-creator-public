@@ -2,3 +2,5 @@
 # Keep imported public-source bytes identical to their pinned manifests.
 skill/assets/upstream/** -text
 skill/assets/supplied-revisions/** -text
+
+skill/assets/bundles/motion-prompt/** -text

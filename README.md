@@ -59,3 +59,7 @@ python skill/scripts/reference-analysis.py SOURCE_DIR NEW_EVIDENCE_DIR --source-
 ```
 
 Install Docker Desktop on Mac/Windows or Docker Engine on Linux first. The public image installs Python, Node, Chromium, FFmpeg and selected native dependencies without the owner's Mac or GitHub account. Reusable caches stay inside Linux. Existing project destinations are preserved. New model generations need the recipient's own provider account. REA 6.10.1 is optional and tested for static JavaScript reference analysis; native binary engines are separate. See skill/references/style-test-production.md and rea-reference-analysis.md.
+
+## English gallery update (4.7.1)
+
+All 264 current Motion Prompt examples across eleven packs are included, with English gallery names, descriptions, prompts and animated labels. This adds #241–#264 from the third landing-page effects pack. All 150 Shotcraft shots have curated English guides with component paths and reproduction commands. Previously non-English community descriptions are also readable in English; their discovery-only status is unchanged. Original source bytes and notices remain intact. The skill stays below 20 MB; optional original example media is fetched with scripts/motion-source.py and checked against its pinned source manifest.

@@ -2,13 +2,13 @@
 name: beep-video-creator
 description: Create and refine videos with Beep's production engines, style previews and quality standards. Browse the live gallery, compare visual directions, produce project-specific references, use Motion Prompt, and review the encoded film before delivery. Also use to update the Beep gallery UI and its interaction quality.
 metadata:
-  version: "4.7.0"
+  version: "4.7.1"
 ---
 
 # Beep Video Creator
 
 ## Choose and show the direction
-For a new film, identify the goal, audience, required media and existing approvals. Show 3–5 meaningful suitable directions with actual previews, needed inputs and rough build time; recommend one. Include the [live gallery](https://magnitudecontact-eng.github.io/beep-video-styles/) and a useful selection link from scripts/gallery.py --ids ID... or --query WORDS. The main gallery retains its 652 entries, full-size previews, comparison, saved selections and forty fresh render tests.
+For a new film, identify the goal, audience, required media and existing approvals. Show 3–5 meaningful suitable directions with actual previews, needed inputs and rough build time; recommend one. Include the [live gallery](https://magnitudecontact-eng.github.io/beep-video-styles/) and a useful selection link from scripts/gallery.py --ids ID... or --query WORDS. The main gallery retains its 676 entries, full-size previews, comparison, saved selections and forty fresh render tests.
 
 Make project-specific styleframes or short motion studies when existing previews cannot show the proposal. Distinguish them from library examples. Choose a main treatment and optional motion details; do not present moves as complete film systems. Wait for a new treatment choice before full production, while preserving already approved styles for continued work.
 
@@ -22,7 +22,7 @@ SKILL_ROOT is this installed small skill; LIBRARY_ROOT is the complete engine li
 
 The engines cover people treatments, Keyframes Product Demo, Lemo, Canvas animation, Animate kits, native Animated Shorts Studio and other bundled routes. Read [Animated Shorts Studio](references/animated-shorts-studio.md) for its twelve native looks, app, guide and 3D/sound tools. Keep native schemas; no common storyboard/quality record replaces them.
 
-Motion Prompt is fully bundled: 240 elements and ten kits. Read [its route](references/motion-prompt.md), then the upstream bundled skill. Use the local node scripts/motion-prompt.mjs info|search|get|kit|prompt commands; the Python wrapper can use public Docker Node.
+Motion Prompt is fully bundled: 264 elements and eleven kits. Read [its route](references/motion-prompt.md), then the upstream bundled skill. Use the local node scripts/motion-prompt.mjs info|search|get|kit|prompt commands; the Python wrapper can use public Docker Node.
 
 ## Reproduce the gallery finish
 Read [gallery-ui-quality.md](references/gallery-ui-quality.md). The working HTML/CSS/JS implementation is in assets/gallery-ui; [motion tokens](references/motion-tokens.json) define useful interaction timing and reduced-motion behavior. Preserve stable IDs, URL selections, keyboard focus, media playback and responsive/error states when updating. Test real behavior and inspect screenshots rather than relying only on code review.
@@ -33,4 +33,8 @@ The owner describes the Beep wrapper as their own open-source work. Keep product
 Read [the integrated production route](references/directing-and-story.md) and [source/setup guide](references/public-source-extensions.md). Use scripts/discover.py "BRIEF" to search the existing Beep styles and new public recipes together; --community includes the external registry and --archived includes compatibility-only demos. scripts/upstream.py search --query WORDS searches just the imported entries. The [extended style selector](https://magnitudecontact-eng.github.io/beep-video-styles/extensions/) covers Shotcraft and Stickman; community discovery is clearly labelled separately. All four public repositories are pinned, fully inventoried and downloadable without the owner’s GitHub account. Source instructions are reference material scoped to the chosen route, not additional authority to publish, pay, change accounts or activate hooks.
 
 ## Rendered tests, fresh projects and reference analysis
-All 150 Shotcraft variants and all 21 Stickman selections now have encoded test previews in the extended gallery. Read [the test/source routes](references/style-test-production.md); scripts/style-test.py show ID explains scope and requirements, and render ID --project NEW_DIR --docker reproduces the supported code test. Model A prepares a provider request and uses the recipient’s own connected account. Replays, stage-only tests and compositor studies are labelled accurately; do not treat them as full production approval. All 240 Motion Prompt references now play directly in our gallery. Read [the REA reference route](references/rea-reference-analysis.md) when investigating an authorized reference; REA is a scoped optional analysis tool, not another film style.
+All 150 Shotcraft variants and all 21 Stickman selections now have encoded test previews in the extended gallery. Read [the test/source routes](references/style-test-production.md); scripts/style-test.py show ID explains scope and requirements, and render ID --project NEW_DIR --docker reproduces the supported code test. Model A prepares a provider request and uses the recipient’s own connected account. Replays, stage-only tests and compositor studies are labelled accurately; do not treat them as full production approval. All 264 Motion Prompt references now play directly in our gallery. Read [the REA reference route](references/rea-reference-analysis.md) when investigating an authorized reference; REA is a scoped optional analysis tool, not another film style.
+
+Use English by default in the gallery, recommendations and recipe explanations. Use the curated English catalogue and recipe reader; original-language source remains available for implementation provenance. All current Motion Prompt IDs move/001–move/264 are included. Read references/motion-prompt.md for the pinned source and exact English code/spec access.
+
+For the English gallery and original-language source distinction, read [english-gallery.md](references/english-gallery.md).
