@@ -1,6 +1,6 @@
 # Beep Video Creator
 
-Current release: **4.7.2**. The installer is about **6.2 MB compressed / 16.3 MB extracted**, below Claude’s 30 MB extracted-upload limit. Production source trees download once as a verified public runtime; every style, guide and source file remains available.
+Current release: **4.7.2**. The installer is about **1.2 MB compressed / 5.7 MB extracted, 73 files**, below Claude’s 30 MB extracted-upload limit. Production source trees download once as a verified public runtime; every style, guide and source file remains available.
 
 Browse, compare and choose a direction in the [live style gallery](https://magnitudecontact-eng.github.io/beep-video-styles/), then use the small skill to create and review the video.
 
@@ -68,4 +68,4 @@ All 264 current Motion Prompt examples across eleven packs are included, with En
 
 ## Upload-compatible runtime
 
-Run `python skill/scripts/beep_runtime.py prepare` to obtain the complete public production files in a writable cache. Both archive and file hashes are checked; existing complete installations are reused. The repository retains the deferred source trees in runtime-assets/. The uploaded skill contains no nested archives. All 264 Motion Prompt examples and eleven kits remain embedded.
+Run `python skill/scripts/beep_runtime.py prepare` to obtain the complete public production files in a writable cache. Both archive and file hashes are checked; existing complete installations are reused. The repository retains the deferred source trees in runtime-assets/. The uploaded skill contains no nested archives. All 264 Motion Prompt examples and eleven kits are available through automatic verified runtime setup.

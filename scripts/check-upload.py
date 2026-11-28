@@ -9,5 +9,6 @@ if a.archive:
  compressed=a.archive.stat().st_size;assert compressed<20000000
 else:
  items=[x for x in a.skill.rglob('*') if x.is_file() and not {'__pycache__','.DS_Store','node_modules'}.intersection(x.relative_to(a.skill).parts)];expanded=sum(x.stat().st_size for x in items);compressed=None;assert (a.skill/'SKILL.md').is_file();assert not (a.skill/'assets/upstream').exists(),'Production sources belong in the deferred runtime'
+assert len(items)<=180,len(items)
 assert expanded<25000000,expanded
-print(json.dumps({'passed':True,'compressed_bytes':compressed,'uncompressed_bytes':expanded,'platform_limit_bytes':30000000,'safety_budget_bytes':25000000},indent=2))
+print(json.dumps({'passed':True,'compressed_bytes':compressed,'file_count':len(items),'file_limit':200,'uncompressed_bytes':expanded,'platform_limit_bytes':30000000,'safety_budget_bytes':25000000},indent=2))

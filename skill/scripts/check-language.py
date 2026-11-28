@@ -2,7 +2,9 @@
 """Check English presentation, complete Motion Prompt coverage and unchanged native sources."""
 from pathlib import Path
 import json,re,hashlib
-R=Path(__file__).resolve().parents[1];B=R/'assets/bundles/motion-prompt';catalog=json.loads((B/'api/v1/catalog.json').read_text(encoding='utf-8'));assert catalog['count']==264 and len(catalog['packs'])==11
+R=Path(__file__).resolve().parents[1]
+from beep_runtime import resolve_runtime
+R=resolve_runtime(R);B=R/'assets/bundles/motion-prompt';catalog=json.loads((B/'api/v1/catalog.json').read_text(encoding='utf-8'));assert catalog['count']==264 and len(catalog['packs'])==11
 assert {e['id'] for e in catalog['elements']}=={f'{n:03}' for n in range(1,265)}
 main=json.loads((R/'assets/gallery-ui/catalogue.json').read_text(encoding='utf-8'));assert {r['uid'] for r in main if r['source']=='motion-prompt'}=={'move/'+e['id'] for e in catalog['elements']}
 assert all(not r.get('media') or r['media'].startswith('https://') for r in main),'Packaged previews must use public media URLs'

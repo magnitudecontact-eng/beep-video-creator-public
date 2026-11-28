@@ -5,7 +5,7 @@ from urllib.parse import urlencode
 import argparse,json,re
 ROOT=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('query',nargs='?',default='');p.add_argument('--community',action='store_true');p.add_argument('--archived',action='store_true');p.add_argument('--source');p.add_argument('--limit',type=int,default=12);p.add_argument('--inventory',action='store_true');a=p.parse_args()
-old=json.loads((ROOT/'assets/gallery-ui/catalogue.json').read_text(encoding='utf-8'));new=json.loads((ROOT/'references/integrated-catalogue.json').read_text(encoding='utf-8'))
+old=json.loads((ROOT/'references/gallery-catalogue.json').read_text(encoding='utf-8'));new=json.loads((ROOT/'references/integrated-catalogue.json').read_text(encoding='utf-8'))
 rows=[{**r,'id':r['uid'],'role':r.get('production_role','film-direction'),'selection_link':'https://magnitudecontact-eng.github.io/beep-video-styles/?'+urlencode({'view':'selected','ids':r['uid']})} for r in old]
 rows += [{**r,'selection_link':'https://magnitudecontact-eng.github.io/beep-video-styles/extensions/?'+urlencode({'view':'tools' if r['role']=='editing-tool' else 'community' if r['role']=='external-discovery' else 'styles','ids':r['id']})} for r in new['entries']]
 if a.archived:rows+=new.get('archived_entries',[])

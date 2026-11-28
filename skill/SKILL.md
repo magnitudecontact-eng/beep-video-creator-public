@@ -18,7 +18,7 @@ Read [production-quality.md](references/production-quality.md) before building, 
 The objective checker is scripts/quality-check.py; invoke it with --video FILE --width W --height H --fps FPS --audio required --report REPORT.json. Use the portable Docker environment when the host lacks FFmpeg. A passing measurement/decode check does not complete manual creative, factual or subjective audio review. Preserve editable source, style IDs, successful commands and concise evidence.
 
 ## Prepare the production files
-This upload contains the complete catalogue, English guides, all 264 Motion Prompt examples and the runtime installer. Large public production source files download separately. Run `python scripts/beep_runtime.py prepare`; use the returned directory as PUBLIC_RUNTIME_ROOT for native public-source guides and code. The downloader verifies the archive and every file, uses a writable cache, and never changes this installed skill folder. `prepare-public.py` and `check-public.py` resolve the runtime automatically. Existing complete installations are reused. No owner GitHub account is required.
+This upload contains the complete catalogue, English guides, all 264 Motion Prompt catalogue entries and the runtime installer. Large public production source files download separately. Run `python scripts/beep_runtime.py prepare`; use the returned directory as PUBLIC_RUNTIME_ROOT for native public-source guides and code. The downloader verifies the archive and every file, uses a writable cache, and never changes this installed skill folder. `prepare-public.py` and `check-public.py` resolve the runtime automatically. Existing complete installations are reused. No owner GitHub account is required.
 
 Read [runtime setup](references/runtime-installation.md) for offline setup, cache reuse and the upload size checks. Legacy engine resolution is separate and retains existing installations.
 
@@ -27,7 +27,7 @@ SKILL_ROOT is this installed small skill; LIBRARY_ROOT is the complete engine li
 
 The engines cover people treatments, Keyframes Product Demo, Lemo, Canvas animation, Animate kits, native Animated Shorts Studio and other bundled routes. Read [Animated Shorts Studio](references/animated-shorts-studio.md) for its twelve native looks, app, guide and 3D/sound tools. Keep native schemas; no common storyboard/quality record replaces them.
 
-Motion Prompt is fully bundled: 264 elements and eleven kits. Read [its route](references/motion-prompt.md), then the upstream bundled skill. Use the local node scripts/motion-prompt.mjs info|search|get|kit|prompt commands; the Python wrapper can use public Docker Node.
+Motion Prompt provides all 264 elements and eleven kits through the verified runtime. Its CLI prepares the runtime automatically; the complete catalogue and public previews are immediately available. Read [its route](references/motion-prompt.md), then the upstream bundled skill. Use the local node scripts/motion-prompt.mjs info|search|get|kit|prompt commands; the Python wrapper can use public Docker Node.
 
 ## Reproduce the gallery finish
 Read [gallery-ui-quality.md](references/gallery-ui-quality.md). The working HTML/CSS/JS implementation is in assets/gallery-ui; [motion tokens](references/motion-tokens.json) define useful interaction timing and reduced-motion behavior. Preserve stable IDs, URL selections, keyboard focus, media playback and responsive/error states when updating. Test real behavior and inspect screenshots rather than relying only on code review.
