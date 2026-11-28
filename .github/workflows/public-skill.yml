@@ -15,3 +15,5 @@ jobs:
       - run: python skill/scripts/check-public.py
       - run: python skill/scripts/discover.py --inventory
       - run: python skill/scripts/upstream.py list
+      - run: python skill/scripts/style-test.py list
+      - run: python skill/scripts/style-test.py show stickman:B7

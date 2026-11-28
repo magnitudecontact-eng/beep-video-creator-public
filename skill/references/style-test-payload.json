@@ -1,0 +1,1296 @@
+{
+  "url": "https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.7.0/beep-style-test-sources-v4.7.0.zip",
+  "bytes": 11072985,
+  "sha256": "0548a3fc4fb9493477bb7b419c712660689e41470b06c32f91930fe1a637c288",
+  "root": "beep-style-tests",
+  "source_files": 257,
+  "id": "beep-style-tests",
+  "commit": "4.7.0-0548a3fc4fb9",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1410,
+      "sha256": "a443aef261a6cbbf436919f02239d00b6a8c2e4c66e7cab7f6f0877459b831be"
+    },
+    {
+      "path": "shotcraft/UPSTREAM-NOTICE.txt",
+      "bytes": 11340,
+      "sha256": "b2ce9877a55547ada9b870150664d1468ff777e67cc9888806a73927d31c5771"
+    },
+    {
+      "path": "shotcraft/assets/lib/Caption.tsx",
+      "bytes": 1801,
+      "sha256": "e5be094d9c4321296da5078e51a83147aa39e4d95c95dccc2bf53b9f7d280d04"
+    },
+    {
+      "path": "shotcraft/assets/lib/ClipCard.tsx",
+      "bytes": 6815,
+      "sha256": "3532788285cfe52fef4e836979832054c41885b238f4055fd84b40c8de44670b"
+    },
+    {
+      "path": "shotcraft/assets/lib/DigitRoll.tsx",
+      "bytes": 1708,
+      "sha256": "aeb03c74d481a238dcd413af3054c264f9b4f91d5c745620e10a361fa4cbc20b"
+    },
+    {
+      "path": "shotcraft/assets/lib/FlashCut.tsx",
+      "bytes": 726,
+      "sha256": "2e8d9e6319f99970be839f05bc869467b3d580aaa40809efb04b5dc02dd84c7f"
+    },
+    {
+      "path": "shotcraft/assets/lib/FlatPanel.tsx",
+      "bytes": 2129,
+      "sha256": "e5dff9388d24376db383873ce8ce32e3264ab5ef35c959733fbc568efef6acdd"
+    },
+    {
+      "path": "shotcraft/assets/lib/PageCam.tsx",
+      "bytes": 6878,
+      "sha256": "1679bfc0c15973d5a51f6b600ae17d4d8c06c2fa3f8513e5110f9d0b9b3271de"
+    },
+    {
+      "path": "shotcraft/assets/lib/VerticalTicker.tsx",
+      "bytes": 4082,
+      "sha256": "e4f90b838559beae465c6bb08736c00097bb0107d6dd4a378f64308e2acf1bae"
+    },
+    {
+      "path": "shotcraft/assets/lib/helpers/__tests__/helpers.test.ts",
+      "bytes": 6276,
+      "sha256": "65617872abe7a728cd19f12707fb456225d27ca0bab30863277d3b47e0a834ee"
+    },
+    {
+      "path": "shotcraft/assets/lib/helpers/camera.tsx",
+      "bytes": 2080,
+      "sha256": "8e5fc4e0ccfaa258fcbcc362761803d2c3e548cbf2e461d157cb42a134caf22d"
+    },
+    {
+      "path": "shotcraft/assets/lib/helpers/motion.ts",
+      "bytes": 1708,
+      "sha256": "9123bacf8078982a903bb565923974902212f93ebe265e24d188e4362a8e251f"
+    },
+    {
+      "path": "shotcraft/assets/lib/helpers/rand.ts",
+      "bytes": 380,
+      "sha256": "0c64fcd062f1fcd7547e3da96cfa8430c2502eaf2e3f09fb2323392f8a5493ef"
+    },
+    {
+      "path": "shotcraft/assets/lib/helpers/shake.ts",
+      "bytes": 423,
+      "sha256": "bbee393468a944df5ae85261e9ffee3c78fd78de0087e057cf96ee36e569054e"
+    },
+    {
+      "path": "shotcraft/beep-tests.tsx",
+      "bytes": 41031,
+      "sha256": "ca572f7a9fbbb9c72be0dac18f91ab8ebd752ea8d140f094ce1e68e29fc90aed"
+    },
+    {
+      "path": "shotcraft/demos/README.md",
+      "bytes": 8413,
+      "sha256": "c658e80f55271316b05fb599ecaed282754e11b712ff77c07642304aebae3a0a"
+    },
+    {
+      "path": "shotcraft/demos/_fixtures/Brand.tsx",
+      "bytes": 6181,
+      "sha256": "7c2e412276a860605737952143050f2a316dfc95a5bd6ad4c517ebf52ee5adf4"
+    },
+    {
+      "path": "shotcraft/demos/_fixtures/Fixtures.tsx",
+      "bytes": 35948,
+      "sha256": "e35c3ca4acaa29f745d46661d6e65fee7159eae32a3481649811c9e09317ce87"
+    },
+    {
+      "path": "shotcraft/demos/_fixtures/Look.tsx",
+      "bytes": 18440,
+      "sha256": "88b97d49a5489126eaaaff2269d02fd491ccbd7f13f3e1d6df764a592635ae28"
+    },
+    {
+      "path": "shotcraft/demos/_fixtures/Motion.tsx",
+      "bytes": 3582,
+      "sha256": "961a9ce2401e38b5fe22fce7f44d84fc656d76aad0b178082e447feb01494421"
+    },
+    {
+      "path": "shotcraft/demos/_fixtures/PageCam2D.tsx",
+      "bytes": 3953,
+      "sha256": "36b3b90680df7e99f0ced02f135181d7037f74c33a4f425cc01f7a110d20f69a"
+    },
+    {
+      "path": "shotcraft/demos/_fixtures/Polish.tsx",
+      "bytes": 13719,
+      "sha256": "21dfe2f36325c07ccaa1a619007e24a2b5b3d6a82030d3c1772de902551c2842"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card1.png",
+      "bytes": 49799,
+      "sha256": "91e5ff3d3a786eea1ac42f2cb3c6083fae6c3ddf214b80dfa9a7e70d250948f9"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card10.png",
+      "bytes": 51587,
+      "sha256": "615736608714f4d4162fa2bd1abd557252c933bec5d32ca0975079bdac593f63"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card2.png",
+      "bytes": 52017,
+      "sha256": "ea6f1bc6b774bbd81be54ea63d8c15a0025f47adfeeedd8529b002832ff70e49"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card3.png",
+      "bytes": 58896,
+      "sha256": "e8e7331f7b7aaf592f4db54eb28d248ba17cd12fbfa237cd3a959b13b0da92fd"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card4-hires.png",
+      "bytes": 123105,
+      "sha256": "2d31a711702e7c4a4aea939717338141dbc81c490facea9691705f003e904b26"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card4.png",
+      "bytes": 59011,
+      "sha256": "26dff0fc4e4efe529c4002ef9703b827ba9d9a00d05cbcc9136bc88d385134ad"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card5.png",
+      "bytes": 59166,
+      "sha256": "7e548f79350cbc9a8a4f53db550401bacd85b2221112d175378bf46c5090feb1"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card6.png",
+      "bytes": 55584,
+      "sha256": "c7718be0c1238cd6b66d704e76cf403d92e11182faa6a56901b221066ed4c081"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card7.png",
+      "bytes": 62350,
+      "sha256": "a0820ad18551c1503a9c4bfb75c74b65381ba428e085b288856cd418f605a233"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card8.png",
+      "bytes": 54202,
+      "sha256": "fcec883f6fb03ff2313d91f7b647af20fa59451580af387a34d0a1f5088d1b45"
+    },
+    {
+      "path": "shotcraft/demos/_textures/card9.png",
+      "bytes": 59505,
+      "sha256": "bb508ce0058265fa7175cffe512c10e371121b4548eebdb69ba6ab2b83d6c613"
+    },
+    {
+      "path": "shotcraft/demos/_textures/detail-full.png",
+      "bytes": 382619,
+      "sha256": "e724db69c405d68a57c8649c102e297969c9fecad233b0896c9c18a13eadd0a5"
+    },
+    {
+      "path": "shotcraft/demos/_textures/float-search.png",
+      "bytes": 11667,
+      "sha256": "53839d02801f6bc2b2b6e7c801cd73ea0edb20b748d248f3ba845dfba835f222"
+    },
+    {
+      "path": "shotcraft/demos/_textures/float-stats.png",
+      "bytes": 11497,
+      "sha256": "8a100bd4419c3711dcd2e590a0e122d6c91930670d5bfef1e8c48b979a798cdd"
+    },
+    {
+      "path": "shotcraft/demos/_textures/live-layout.json",
+      "bytes": 5601,
+      "sha256": "dd99140e7806f0de58c91f98a4a5c2ef0b3e793817b46529e4f9e23b57186869"
+    },
+    {
+      "path": "shotcraft/demos/_textures/nav.png",
+      "bytes": 12239,
+      "sha256": "889d860e17886d18d7dfeccebabad14da01395e84e8a0bd3447c61249a0d511f"
+    },
+    {
+      "path": "shotcraft/demos/_textures/paper1.png",
+      "bytes": 98212,
+      "sha256": "50e288d82440174bae60d8ed1c4fbc5c87d24025e06b5c4061d6bb523eb1a906"
+    },
+    {
+      "path": "shotcraft/demos/_textures/paper2.png",
+      "bytes": 95517,
+      "sha256": "059a8b6b012ff449f935a50034171cd5298971eb90f6258156f602dcc51ed804"
+    },
+    {
+      "path": "shotcraft/demos/_textures/paper3.png",
+      "bytes": 95131,
+      "sha256": "2f410e9871033a16caeee984a1bacc250727a86c96fde39e9fcc0981e87a2a16"
+    },
+    {
+      "path": "shotcraft/demos/_textures/paper4.png",
+      "bytes": 87621,
+      "sha256": "5595f9d544467d220a6c9db5c1a28e430df4401976a1c261bc7633216fa326fb"
+    },
+    {
+      "path": "shotcraft/demos/_textures/paper5.png",
+      "bytes": 90661,
+      "sha256": "50f8797cc13871808c1105b46c9cbc81e7c08c6564d22cbde5255d9589593167"
+    },
+    {
+      "path": "shotcraft/demos/_textures/papers-full.png",
+      "bytes": 616296,
+      "sha256": "2cc5e7d30d0644859b3f52cb385bb61582eef802a17394ede2687a4b37ed0662"
+    },
+    {
+      "path": "shotcraft/demos/_textures/projects-empty.png",
+      "bytes": 102808,
+      "sha256": "41fcbff82eb394879a3f2483808b619d9530f05e33dbbb2bedc5d9e3ff3fe4c6"
+    },
+    {
+      "path": "shotcraft/demos/_textures/projects-full.png",
+      "bytes": 625940,
+      "sha256": "685466cebc1f2c08076e975c72003abda096c0bd0cd7b8880baba22e227f7d3d"
+    },
+    {
+      "path": "shotcraft/demos/_textures/wbr-full.png",
+      "bytes": 501836,
+      "sha256": "2c54aab8ce760e04ecf1ce5b759cf8ee70759b8f9f9e06865bd6413e66a7a8f4"
+    },
+    {
+      "path": "shotcraft/demos/camera/basic-3d-scene/Basic3DScene.tsx",
+      "bytes": 14284,
+      "sha256": "2d4ace04bb9762a2cb5e2145bee035b52b094684f1104bec00c0823c506f0d7a"
+    },
+    {
+      "path": "shotcraft/demos/camera/crash-zoom-punch/CrashImpactReal.tsx",
+      "bytes": 19557,
+      "sha256": "a25a66fa5b0ecefae0bbd9e12ec4251ef0193f05c25c67496b6465bf3257be94"
+    },
+    {
+      "path": "shotcraft/demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+      "bytes": 16994,
+      "sha256": "57c76c951193b8b741fbb08ac9035e63044eef0565b3bcfb8d8e27fa0df7f72f"
+    },
+    {
+      "path": "shotcraft/demos/camera/cursor-flyover/CursorFlyover.tsx",
+      "bytes": 21709,
+      "sha256": "5d26e3224fd1c822cdb863612ad137b344070c1cfc273e8dfd014c3700c777e5"
+    },
+    {
+      "path": "shotcraft/demos/camera/depth-layer-moves/MultiplaneReal.tsx",
+      "bytes": 8737,
+      "sha256": "e8e37c70be5ff62eaba0000b82886b7c0411a47d9a9fbb8c94e7fee5278017b3"
+    },
+    {
+      "path": "shotcraft/demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+      "bytes": 27956,
+      "sha256": "9b2848f27d04f8609fffa6fb9a19103feb3e53409399a7c5d32cb959f8a11cfd"
+    },
+    {
+      "path": "shotcraft/demos/camera/overhead-camera-moves/OverheadTabletopDrop.tsx",
+      "bytes": 18937,
+      "sha256": "c0c8be56ff994e021ca803e0f4277c1199740202bc8e88845cb56b0566f6c882"
+    },
+    {
+      "path": "shotcraft/demos/camera/overhead-camera-moves/TiltReveal.tsx",
+      "bytes": 17598,
+      "sha256": "5dce23480efe79fdf56a393e62322c4a4228d7e17a382b708a3d01eae2631d41"
+    },
+    {
+      "path": "shotcraft/demos/camera/space-camera-moves/DroneDiveLanding.tsx",
+      "bytes": 7651,
+      "sha256": "a363f81025bd7d008865198d1881d00e58ff7bbd5264006f79901d9d1d939a91"
+    },
+    {
+      "path": "shotcraft/demos/camera/space-camera-moves/ExplodedView.tsx",
+      "bytes": 20787,
+      "sha256": "1e33668457721ab90f8d99135dd5d44fd508a20ca0b573f195b790bf5f60706e"
+    },
+    {
+      "path": "shotcraft/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx",
+      "bytes": 20264,
+      "sha256": "fd217ff6e7a78ea885cd693ebdd550fbad68fcf6c8b54d440d845d8358b4b6ab"
+    },
+    {
+      "path": "shotcraft/demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+      "bytes": 15043,
+      "sha256": "dff8c86593812fcfb6a40806c4e5afc7e28bc96e797ea1766d8b0157469c2e74"
+    },
+    {
+      "path": "shotcraft/demos/camera/tension-camera-moves/PullBackIsolation.tsx",
+      "bytes": 7794,
+      "sha256": "21c63b3c6e8a74762cdff6682afb2cf0c4352b4fc02256c1cd987edbb056c7f8"
+    },
+    {
+      "path": "shotcraft/demos/camera/terminal-3d/Terminal3D.tsx",
+      "bytes": 20498,
+      "sha256": "d90f1e774980fd53e0d74669cf9506e4b13e3ca231ed8a10d6859e7461bfb196"
+    },
+    {
+      "path": "shotcraft/demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx",
+      "bytes": 6829,
+      "sha256": "ce1f3ada646c2649c2029a1fb1abbd9436667f328b40baf1ebcdc88d4a8b1f0d"
+    },
+    {
+      "path": "shotcraft/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+      "bytes": 16106,
+      "sha256": "30d6c0f033f23b8ba801107560c8af95d50e6affd19ef01652466bd2cd53e863"
+    },
+    {
+      "path": "shotcraft/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx",
+      "bytes": 16638,
+      "sha256": "e50a149f034ff84ba90828fc7297b37a6c1abc8cbb2bad7817ecc937dcd4bdec"
+    },
+    {
+      "path": "shotcraft/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx",
+      "bytes": 14003,
+      "sha256": "74a158876239314dbd9c633219b37b86a7a40a915ee12613b6d09d6fb08c9330"
+    },
+    {
+      "path": "shotcraft/demos/data/gauge-readout-moves/NeedleSweepSelftest.tsx",
+      "bytes": 12592,
+      "sha256": "203b9c4c11f6e1861e0f12134e63c17fbef013472f1c7833775f5c58746d097d"
+    },
+    {
+      "path": "shotcraft/demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx",
+      "bytes": 12677,
+      "sha256": "c7c9ed5f4ee77765efd470c56aff0095a948b0be9c0f994fe105b70efa3d38e4"
+    },
+    {
+      "path": "shotcraft/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+      "bytes": 13005,
+      "sha256": "37a1e44ef1ba452c0760561259500f9fe137bb21d0bd56d0cecde906d353c7b3"
+    },
+    {
+      "path": "shotcraft/demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx",
+      "bytes": 9529,
+      "sha256": "8a3bfe8a7fb53258e8c78f26e041f178b66ce246d50a24837d2016b09e08d7ab"
+    },
+    {
+      "path": "shotcraft/demos/data/timeline-travel/TimelineTravel.tsx",
+      "bytes": 12578,
+      "sha256": "2512f3702cafba6c6f10feee65639a78c612b67ef9d0253ca75c917b6bad0d73"
+    },
+    {
+      "path": "shotcraft/demos/effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx",
+      "bytes": 17747,
+      "sha256": "ada3917b46dd4d3aae63b8bd2c8188845daa6acb068169d4e999b252d7147f9b"
+    },
+    {
+      "path": "shotcraft/demos/effects/aurora-bloom-bg-flip/AuroraBloomBgFlip.tsx",
+      "bytes": 8095,
+      "sha256": "32c90797da8de592672d2803cdcf7613e7d2f79c3b87aabd9b02fe9ccc179c58"
+    },
+    {
+      "path": "shotcraft/demos/effects/brand-frame-snap/BrandFrameSnap.tsx",
+      "bytes": 29953,
+      "sha256": "7281d60b90c5bbdc59fe1de9f08750f8559aeb0679373e3ac062099a110ee8a7"
+    },
+    {
+      "path": "shotcraft/demos/effects/fui-hud-moves/ReticleLockOn.tsx",
+      "bytes": 9249,
+      "sha256": "e4909eaf38443051e4bfa132492e304f0f50bb1061e654c9ecbd06ba8ade0c2e"
+    },
+    {
+      "path": "shotcraft/demos/effects/glow-flyline-moves/FlylineArc.tsx",
+      "bytes": 8938,
+      "sha256": "c4f0aba3f9510093bff7327c49f5283ab9d1e0e33e015aa77fc21cf9bce3faff"
+    },
+    {
+      "path": "shotcraft/demos/effects/glow-flyline-moves/GlowOrbAmbient.tsx",
+      "bytes": 11718,
+      "sha256": "c94b4d32bf051bfb09a3c10249818ae7e2cb339aec5f51db933e391b33e05785"
+    },
+    {
+      "path": "shotcraft/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx",
+      "bytes": 13486,
+      "sha256": "3fc38b43e9a570645ff274fdf8072bee65a7be2e9ef563555dd0a9f495ede9c8"
+    },
+    {
+      "path": "shotcraft/demos/effects/icon-performance-moves/AttentionBounce.tsx",
+      "bytes": 15416,
+      "sha256": "ae0d36ce0b7276dba1637212d1b3eb43654727317fbc1ec4517453940926ef12"
+    },
+    {
+      "path": "shotcraft/demos/effects/impact-feedback/AnimeImpact.tsx",
+      "bytes": 10633,
+      "sha256": "7911197255683d326edc0ba4ca2478868da1b94a10dc7293fe97f86e217766f5"
+    },
+    {
+      "path": "shotcraft/demos/effects/impact-feedback/HitCounter.tsx",
+      "bytes": 16865,
+      "sha256": "898c2e48656673560ef49c253ad973a2e2c462b1e723c861afd729db54a126cf"
+    },
+    {
+      "path": "shotcraft/demos/effects/light-play-moves/SheenSweepRetry.tsx",
+      "bytes": 14454,
+      "sha256": "5e61c7d03210ae7c43c3e719b55cb94204b3bce9f87bd64260aaf9d09de993f7"
+    },
+    {
+      "path": "shotcraft/demos/effects/light-play-moves/SpotlightSweepReveal.tsx",
+      "bytes": 12070,
+      "sha256": "07b5e80a2f5fee59effa9afd079a894d810757a7569de94a3830fb2c8ff7355b"
+    },
+    {
+      "path": "shotcraft/demos/effects/radial-ripple-phone-chips/RadialRipplePhoneChips.tsx",
+      "bytes": 20321,
+      "sha256": "164094a21b3d59fe24ce8828138528095107b8eb865d2dbc7f8595c684134074"
+    },
+    {
+      "path": "shotcraft/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx",
+      "bytes": 11912,
+      "sha256": "9debd279e8ac4b959a4b0188fa486f22168d86c1f92c693d57008bb20d134720"
+    },
+    {
+      "path": "shotcraft/demos/effects/scan-bracket-sweep/ScanBracketSweep.tsx",
+      "bytes": 13421,
+      "sha256": "5924a0f19495714037003e6c2a2f4dd74d0c9bc118cfabc97b6338673c8869c9"
+    },
+    {
+      "path": "shotcraft/demos/effects/scanline-annotate-focus/ScanlineAnnotateFocus.tsx",
+      "bytes": 20341,
+      "sha256": "ef09c34e150c8a34ddb32e762f653ed245746f18d1ab12fa0681d5b6e9f1d0e2"
+    },
+    {
+      "path": "shotcraft/demos/effects/scanline-assemble-flyin/ScanlineAssembleFlyin.tsx",
+      "bytes": 20215,
+      "sha256": "cf128708cff35930a8e2e4f838659dee5dbfd944315439dc2c5931999721c2d6"
+    },
+    {
+      "path": "shotcraft/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx",
+      "bytes": 15085,
+      "sha256": "f1c8e291bfdea6b698948323b03449d33e91e3dbc12c05d76089141ed64b9242"
+    },
+    {
+      "path": "shotcraft/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+      "bytes": 15139,
+      "sha256": "aec84261b760287f99f7fc7e95fa17e5cf58e5bcb908ad2ab51dd8f3bee4589d"
+    },
+    {
+      "path": "shotcraft/demos/effects/slam-entrance-moves/ScoreSlam.tsx",
+      "bytes": 15990,
+      "sha256": "db9fd6c805c12a1aa86f8cf327dc710f5ded0b043fbef63c2268156e36c5b557"
+    },
+    {
+      "path": "shotcraft/demos/effects/spotlight-sweep-moves/CornerSpotlightReveal.tsx",
+      "bytes": 5068,
+      "sha256": "006911a189dbc3d3802fc6657c2880c7aae48475eea3f60fcefa3679f175d0a6"
+    },
+    {
+      "path": "shotcraft/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx",
+      "bytes": 10208,
+      "sha256": "6dde9902c9b005d1b458ed0073bbecaae840a1659fcd1b66869601f3aa58ce13"
+    },
+    {
+      "path": "shotcraft/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+      "bytes": 9019,
+      "sha256": "4e75559f03ef76b6971d64b6af40afb5c1c6d7469713c705fbbb5a6fa637d209"
+    },
+    {
+      "path": "shotcraft/demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx",
+      "bytes": 16598,
+      "sha256": "8afd9b942c790f91c4ae9d8a508419e817717d474244dcceafa997c1480cf313"
+    },
+    {
+      "path": "shotcraft/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx",
+      "bytes": 20169,
+      "sha256": "463078282639d24ee2a56c35cfa4ef857f27b0821d3128bb914de7680fb6ea42"
+    },
+    {
+      "path": "shotcraft/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+      "bytes": 20052,
+      "sha256": "1d13ae39162e472da6e115c9ecf50aac2b1b6aad0cae8b6b382df24a7c29ccf7"
+    },
+    {
+      "path": "shotcraft/demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx",
+      "bytes": 12831,
+      "sha256": "5c417c9dd0c9744c1266b4a4e49693c7403bbbbfe0897a3ff244d98c23ad1b34"
+    },
+    {
+      "path": "shotcraft/demos/interaction/collab-cursor-moves/CursorCastEnsemble.tsx",
+      "bytes": 18121,
+      "sha256": "dee8daf6e0c01cf7d4e281f3616166efecac25d681f48ee9d83cefd3915276a3"
+    },
+    {
+      "path": "shotcraft/demos/interaction/glass-pill-dictation-typing/GlassPillDictationTyping.tsx",
+      "bytes": 9593,
+      "sha256": "37a206635fb32c89f62123ad7fd42b543a0f005f7aed0d477026fbe8852ef2b6"
+    },
+    {
+      "path": "shotcraft/demos/interaction/hashtag-to-pill-materialize/HashtagToPillMaterialize.tsx",
+      "bytes": 10946,
+      "sha256": "dd82a94f8493744b0314e5d3e3274d67e4966eab5488495ca972b701da74e7e5"
+    },
+    {
+      "path": "shotcraft/demos/interaction/picker-carousel-feature-cycle/PickerCarouselFeatureCycle.tsx",
+      "bytes": 9422,
+      "sha256": "4cc0529e29cb45ec5fd74e40429f25fbb11f1b1afe497d0ac03511b300a02a9f"
+    },
+    {
+      "path": "shotcraft/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+      "bytes": 11164,
+      "sha256": "b9f4ed0a0ed3024e0d18f93615d9d46e9751a3a54b934771409b9d629325e727"
+    },
+    {
+      "path": "shotcraft/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx",
+      "bytes": 28797,
+      "sha256": "bfd6e5811bdd393b3a536d761ee6fcdd7370a76a198547cc57c24457153974c9"
+    },
+    {
+      "path": "shotcraft/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx",
+      "bytes": 26512,
+      "sha256": "2d71682b85d45aff9f00cb09c3847636381bd8ec109aaa62f2882ad75d0512b5"
+    },
+    {
+      "path": "shotcraft/demos/interaction/type-and-filter/TypeAndFilter.tsx",
+      "bytes": 12944,
+      "sha256": "94a5e9496b3dd877d8f6e3d2cc99fd7cb0fa31c9aca485665ac82522731486e7"
+    },
+    {
+      "path": "shotcraft/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx",
+      "bytes": 15190,
+      "sha256": "7b57e345cdb31968e7b686afb6fc65938b52dd315ed3ff0a5eaa95cfe7b5be05"
+    },
+    {
+      "path": "shotcraft/demos/opening/crane-rise-reveal/CraneRiseReveal.tsx",
+      "bytes": 19303,
+      "sha256": "c55ac11efab78af5625cf6a82a4e8556d4e76224b05d5300f65e6f587ade1648"
+    },
+    {
+      "path": "shotcraft/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+      "bytes": 19097,
+      "sha256": "745c27b41f0fec0a2439eda51fe380fc257749c836baf59d59e8ab37b5e29e25"
+    },
+    {
+      "path": "shotcraft/demos/opening/fracture/Fracture.tsx",
+      "bytes": 9454,
+      "sha256": "d5c843e6ab8d1a8044e1268f0353b01488fc214a23d8592bee6ed5e3e15044c9"
+    },
+    {
+      "path": "shotcraft/demos/opening/icon-field-colorize/IconFieldColorize.tsx",
+      "bytes": 12609,
+      "sha256": "3afa5339de7c967d94f8f3aedcb388210c8343a0fcc329fe0c71206c7953a9a9"
+    },
+    {
+      "path": "shotcraft/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+      "bytes": 10723,
+      "sha256": "37f9933fb756cd3cf1b1c0ae552d8fe883184bc69b10afa6814aba900d20fff7"
+    },
+    {
+      "path": "shotcraft/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx",
+      "bytes": 19761,
+      "sha256": "3fd16babdeb1e9500e22bb5e05f62918c9d5e91ff98ab69faa0faeea44bce625"
+    },
+    {
+      "path": "shotcraft/demos/opening/orbit-ring-title-open/OrbitRingTitleOpen.tsx",
+      "bytes": 22723,
+      "sha256": "5d209d0aa6b24e64cec0586a99067635deac0badb2b3ff7e15999cc90a1d5e8d"
+    },
+    {
+      "path": "shotcraft/demos/opening/spotlight-hero-card/SpotlightHeroCard.tsx",
+      "bytes": 20401,
+      "sha256": "9cbd6248c7bc104b8ed1687048a3e1356ce1ca055ebbdbb3d2bebcc5a95def27"
+    },
+    {
+      "path": "shotcraft/demos/opening/stroke-segment-build/StrokeSegmentBuild.tsx",
+      "bytes": 11134,
+      "sha256": "47064c23b6479922377c0c16fd13442e9a03ee3640c68e407e5c10d1ab65741b"
+    },
+    {
+      "path": "shotcraft/demos/opening/text-as-mask/TextAsMask.tsx",
+      "bytes": 15482,
+      "sha256": "0915a383f148c43792221c009df2b452a99478534486dde14162864ae6a209f9"
+    },
+    {
+      "path": "shotcraft/demos/outro/grain-dissolve/GrainDissolve.tsx",
+      "bytes": 10486,
+      "sha256": "bc683a13bf8ee34494dd836dec2feb1533e3d76f18b41f4a6f1891778b61fae7"
+    },
+    {
+      "path": "shotcraft/demos/outro/logo-shrink-wordmark-lockup/LogoShrinkWordmarkLockup.tsx",
+      "bytes": 10453,
+      "sha256": "2420827d399e0d72d88bdaa3d7ab1b7a79d506579bafdb1b962fbac0abfcb6a9"
+    },
+    {
+      "path": "shotcraft/demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx",
+      "bytes": 11990,
+      "sha256": "d505f3538591de2ba1679fdb114f2b8296909ab36aa21d0ba865cf8d40255174"
+    },
+    {
+      "path": "shotcraft/demos/outro/outro-group-photo-launch/OutroGroupPhotoLaunch.tsx",
+      "bytes": 16939,
+      "sha256": "bc14b09d049bc2e2e8d6ec0db83c141e8c83416950a56ae3114e7868559d507b"
+    },
+    {
+      "path": "shotcraft/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx",
+      "bytes": 18482,
+      "sha256": "984f9411801536808d20a713091f5cceed8aa8522996ca2e349f3290dcfa628f"
+    },
+    {
+      "path": "shotcraft/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+      "bytes": 7969,
+      "sha256": "3a8479b9092be522e22c3996186d246bf3b71b6f56db15fcbe54bca747587e6e"
+    },
+    {
+      "path": "shotcraft/demos/outro/ui-to-brand-morph/InputMorphsIntoLogo.tsx",
+      "bytes": 19706,
+      "sha256": "a394c1e4c1232e3d0c553fb0ca33b6967a0612c9004590f5289c04729135aeed"
+    },
+    {
+      "path": "shotcraft/demos/rhythm/beat-cut-moves/PaparazziFlash.tsx",
+      "bytes": 16468,
+      "sha256": "5b8c3fa1e0e8eb371ae08abd18cc9b8448e551b90bc72c2af4148f39b27c3b36"
+    },
+    {
+      "path": "shotcraft/demos/rhythm/beat-step-list-theme-cycle/BeatStepListThemeCycle.tsx",
+      "bytes": 16501,
+      "sha256": "b8e9b1f2f4f73847ebdfa488a8dd348f2de47f84d951717acfc85f7af885e8dd"
+    },
+    {
+      "path": "shotcraft/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx",
+      "bytes": 24328,
+      "sha256": "6ac154099690f69d7000c5952bba4bd75cc2b7c4e5498a31fb89df23c3358fbd"
+    },
+    {
+      "path": "shotcraft/demos/rhythm/quad-split-parallel-scenes/QuadSplitParallelScenes.tsx",
+      "bytes": 15490,
+      "sha256": "fc2b19301919ed7de6e93c678bf361ffe360c8b7c4e40515eb3a8a5fc72471a5"
+    },
+    {
+      "path": "shotcraft/demos/rhythm/rhythm-interrupt-moves/JumpCutPunchIn.tsx",
+      "bytes": 5009,
+      "sha256": "a193238c06a5bc111e7e5c80af6f43339aaa328c0714449e5b30bbf0858bbec8"
+    },
+    {
+      "path": "shotcraft/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx",
+      "bytes": 15668,
+      "sha256": "ba661838158885ec7914e7e2bb9b7f06f82c5a9b23bc2f628e1e936affed4055"
+    },
+    {
+      "path": "shotcraft/demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx",
+      "bytes": 15914,
+      "sha256": "418f0a71f80d2c42aa763ecab6ea3103c75279bffed03d0222afb9c6d11ee880"
+    },
+    {
+      "path": "shotcraft/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+      "bytes": 6359,
+      "sha256": "159d01a6ddbf73d925e1932f7403b6b5f05d504305c41672bd73baea5e77cd00"
+    },
+    {
+      "path": "shotcraft/demos/transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx",
+      "bytes": 18528,
+      "sha256": "3f4e2e20d972e436031a4ca05c93bb40e8bc907e854b15d4c534345f6fdb23e9"
+    },
+    {
+      "path": "shotcraft/demos/transition/card-flip-reveal/CardFlipReveal.tsx",
+      "bytes": 15257,
+      "sha256": "14b2c471993adb40100e41d3c817d9fc566e379ec88876b51e195682f44bca4e"
+    },
+    {
+      "path": "shotcraft/demos/transition/card-flock-tumble/CardFlockTumble.tsx",
+      "bytes": 26082,
+      "sha256": "6d1e16821b3d245d4fb7ecd735d3748bce120db744fb6b6053dc2842a6317502"
+    },
+    {
+      "path": "shotcraft/demos/transition/circle-match-iris/CircleMatchIris.tsx",
+      "bytes": 18600,
+      "sha256": "a9b0104f0fd70e310ea1e1cbccab54f665f240a7abbaa79ec0865b121562de25"
+    },
+    {
+      "path": "shotcraft/demos/transition/gradient-transition/GradientTransition.tsx",
+      "bytes": 9423,
+      "sha256": "be0fc8c9d9f8f3be775877e08db9e7ff7e0d8ed7e867acd8fe889689fe2daeb1"
+    },
+    {
+      "path": "shotcraft/demos/transition/line-carry-transition/LineCarryTransition.tsx",
+      "bytes": 13646,
+      "sha256": "34f5a0f1c78ba5f136f2dd04b9c05455fa5797bfaf1bc998ae3d87bb8d75a701"
+    },
+    {
+      "path": "shotcraft/demos/transition/mosaic-reframe/MosaicReframe.tsx",
+      "bytes": 20114,
+      "sha256": "b01d5e7040bce1afca3ecea4e85f3f710e8a3c7c44a583c5d4574851263570a8"
+    },
+    {
+      "path": "shotcraft/demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+      "bytes": 12730,
+      "sha256": "1daad8ddc411158a40cea430517125b9913576710080003bbc13a9121389b68c"
+    },
+    {
+      "path": "shotcraft/demos/transition/print-texture-transitions/InkBleedReveal.tsx",
+      "bytes": 9720,
+      "sha256": "dcf6ef855d5fe655fdf2649e25ed33053ec7076d8078c3afc08caab921724be1"
+    },
+    {
+      "path": "shotcraft/demos/transition/shot-transitions/PortalWipeV2.tsx",
+      "bytes": 17857,
+      "sha256": "9f7b738bc2c49d58f18cd8f877dd37c37b9d60cdfcd6702b9f243f99f6959908"
+    },
+    {
+      "path": "shotcraft/demos/transition/shot-transitions/WhipBrakeReal.tsx",
+      "bytes": 9978,
+      "sha256": "eef7e15e3a53e8fa69affa28b403985600f09b408eeb1149b6c4e6202f4c0ada"
+    },
+    {
+      "path": "shotcraft/demos/transition/tear-streak-transitions/GlitchDisplace.tsx",
+      "bytes": 19393,
+      "sha256": "39bd49f0a73785f01dcacb675a710f45be786f76be39fd9ef616e19d1d20a627"
+    },
+    {
+      "path": "shotcraft/demos/transition/transition-hidden-cut/InvisibleCut.tsx",
+      "bytes": 16949,
+      "sha256": "e1fc6742c3e185c01dd12e5d21d7ca39498b17c42b8d8be56e57076ff7e6de90"
+    },
+    {
+      "path": "shotcraft/demos/transition/transition-hidden-cut/LightLeakBurn.tsx",
+      "bytes": 14294,
+      "sha256": "112625b8ae8e38624dd00379aac4c4f5a63419b84d56f2bb8991853ee6fe71da"
+    },
+    {
+      "path": "shotcraft/demos/transition/transition-hidden-cut/VersusSlam.tsx",
+      "bytes": 12455,
+      "sha256": "9ed4fcc28efd3603e926627725832aab9588461daefe0389d643af1b2520b471"
+    },
+    {
+      "path": "shotcraft/demos/transition/transition-travel/LetterformZoom.tsx",
+      "bytes": 16292,
+      "sha256": "413a545a03a67066857e329298f0a3f70635512c9f91f0dbedf8404bd0a02891"
+    },
+    {
+      "path": "shotcraft/demos/transition/white-flash-logo-simplify-cut/WhiteFlashLogoSimplifyCut.tsx",
+      "bytes": 12218,
+      "sha256": "f02083cd8d78768f5434e9251519835b49b6d1f7f12226b11018b5e77332d46f"
+    },
+    {
+      "path": "shotcraft/demos/transition/wipe-transitions/BlindsSlice.tsx",
+      "bytes": 10278,
+      "sha256": "65a85647f8b86df7cad7c01af58a2cbc70bd6cceb118dc0b76dd7347856aa2cc"
+    },
+    {
+      "path": "shotcraft/demos/typography/blur-slide/BlurSlide.tsx",
+      "bytes": 8973,
+      "sha256": "4e7227b050b4f9fdd0c8762f308aaf2a152f8c476fa3e11efe84b3a23cc43a91"
+    },
+    {
+      "path": "shotcraft/demos/typography/brace-expand/BraceExpand.tsx",
+      "bytes": 8116,
+      "sha256": "63a252124f377ff5e7c700b27bffd981a1e5116144bfb406c6e80ffb964eba25"
+    },
+    {
+      "path": "shotcraft/demos/typography/brand-ink-open/BrandInkOpen.tsx",
+      "bytes": 6274,
+      "sha256": "54d4533d13e387edf577b7cd813e988222cd12d21f5f177280fb13c3a7dbf8fc"
+    },
+    {
+      "path": "shotcraft/demos/typography/countdown-arc-scatter/CountdownArcScatter.tsx",
+      "bytes": 11205,
+      "sha256": "f4a2c629833580bc1f7de241c5ef6f09c02c50636114dcdb2ae2f99fb46a5807"
+    },
+    {
+      "path": "shotcraft/demos/typography/flying-words/FlyingWords.tsx",
+      "bytes": 10326,
+      "sha256": "94d7327be1e42d2a4d76bcf7494272fe5564178112e9b2e7f76f3f99cfc00366"
+    },
+    {
+      "path": "shotcraft/demos/typography/glitch-cycle/GlitchCycle.tsx",
+      "bytes": 11617,
+      "sha256": "516aa8cad69d5220d8b81712d88a4030dcd4b1dcfe9edf462633009c81b47d14"
+    },
+    {
+      "path": "shotcraft/demos/typography/gradient-word-sweep/GradientWordSweep.tsx",
+      "bytes": 12661,
+      "sha256": "c06753c6d6ebc74be632607de648e0ed1edc0961334c0bf7903e780c05114691"
+    },
+    {
+      "path": "shotcraft/demos/typography/lead-word-zoom-assemble/LeadWordZoomAssemble.tsx",
+      "bytes": 10727,
+      "sha256": "7f344745da762ad9eb5f3073963adda41e16dffec707b46b397eaac6a9c4ab35"
+    },
+    {
+      "path": "shotcraft/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+      "bytes": 6162,
+      "sha256": "09d2e594365fcfe59afa937665a31b7702fd17b86d083756a9d0cff7e664c362"
+    },
+    {
+      "path": "shotcraft/demos/typography/outline-word-fill/OutlineWordFill.tsx",
+      "bytes": 9981,
+      "sha256": "111f2ce444f68bb7196adef9c10fca62c7f19a4add79abaaf69bd2ab3ab99786"
+    },
+    {
+      "path": "shotcraft/demos/typography/paper-title-card/PaperTitleCard.tsx",
+      "bytes": 6275,
+      "sha256": "2d0fb1fa6533e11e0ae2b86e1af0b5c406f177bdc0d9e078c6ca22c29b3e41fe"
+    },
+    {
+      "path": "shotcraft/demos/typography/pill-chip-slot-cycle-handled/PillChipSlotCycleHandled.tsx",
+      "bytes": 5233,
+      "sha256": "6bd53f3fda0de8b60e6476a23f02165137d3865dfd09f08d6eb805ae0734c472"
+    },
+    {
+      "path": "shotcraft/demos/typography/pill-slot-cycle/PillSlotCycle.tsx",
+      "bytes": 12326,
+      "sha256": "3b143d667c8e8013455da6a2689562e8122fc6c2112f919b67149a4bcb54b803"
+    },
+    {
+      "path": "shotcraft/demos/typography/text-column-converge/TextColumnConverge.tsx",
+      "bytes": 8446,
+      "sha256": "e7611863d8f195f5c3e0e16aa012bead142f7135b71df8d7a13eec3e88722feb"
+    },
+    {
+      "path": "shotcraft/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx",
+      "bytes": 17172,
+      "sha256": "5448cdf76c9eb57ebc4de46ae0f2e9bd399275e9600181afb26fe5dfbf0eeff5"
+    },
+    {
+      "path": "shotcraft/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx",
+      "bytes": 5704,
+      "sha256": "c49d3086cd6388e88da1e506c6281b67c57bdeaab2d174bb91fa6adae2877a89"
+    },
+    {
+      "path": "shotcraft/demos/typography/type-assembly-moves/SplitTextStagger.tsx",
+      "bytes": 5407,
+      "sha256": "fa9c7cbc572a39e8daf5b86c77b5a93a00721a514316439d219ffdfeed5e08c5"
+    },
+    {
+      "path": "shotcraft/demos/typography/type-assembly-moves/TextOnPath.tsx",
+      "bytes": 13714,
+      "sha256": "8d7e6c0ba0d3c78ed9d70a8a544b7b489b0fc8942036318ee45ea1272c5a8da8"
+    },
+    {
+      "path": "shotcraft/demos/typography/type-entrance-moves/LetterDropPhysics.tsx",
+      "bytes": 8611,
+      "sha256": "40e134562cd661e63db28c7025195e98da9a67daa303ac36ae239dc61d57f1b5"
+    },
+    {
+      "path": "shotcraft/demos/typography/type-rhythm-sync/FontWeightPump.tsx",
+      "bytes": 11814,
+      "sha256": "7f76be0ec955af36bc7c92fba68bab89503c84e5f179c578943bf4a80353633f"
+    },
+    {
+      "path": "shotcraft/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx",
+      "bytes": 6017,
+      "sha256": "1643902b3173494f4f488658febc91a83440692df09af62bd93fda9b9dafd6cf"
+    },
+    {
+      "path": "shotcraft/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+      "bytes": 6069,
+      "sha256": "aa999c3cddc314eb5770234876f67e048d15974303a193079f235912d8e3557a"
+    },
+    {
+      "path": "shotcraft/demos/typography/vertical-word-roll-blur-cycle/VerticalWordRollBlurCycle.tsx",
+      "bytes": 6148,
+      "sha256": "d22d85f29f3bcb2ea6fcb23a70a4525780a0a0a10abfdb0066cdae272c321f1f"
+    },
+    {
+      "path": "shotcraft/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx",
+      "bytes": 27244,
+      "sha256": "1ae56135370ff353b1d20c3fb62d0839da0f6aec68a91dbed1f74f0e38de5041"
+    },
+    {
+      "path": "shotcraft/demos/typography/word-relay-geometry/WordRelayGeometry.tsx",
+      "bytes": 15828,
+      "sha256": "3c756dc6cf83b96b674caeefede30b0beb8a131f971f8c2d40231af5aafeb3b4"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/avatar-bracket-carousel/AvatarBracketCarousel.tsx",
+      "bytes": 11078,
+      "sha256": "14ffbfe2d5b319b63f2cdc85196bb64a8465125b811aedf99520083ef8a7d0e3"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/bezier-source-converge-merge/BezierSourceConvergeMerge.tsx",
+      "bytes": 17432,
+      "sha256": "c35a9bebbb71eb73fb77db49cafba4a96a963b4a2749946a39ba5295d8bf130f"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/card-stack/CardStack.tsx",
+      "bytes": 17901,
+      "sha256": "c02e6c060cee3145384f151eaed89018a60275a1430bd34d31aecac9b33a5a7d"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/carousel-3d/Carousel3D.tsx",
+      "bytes": 16320,
+      "sha256": "668d302c60605cc156537635c2fb481a2006bf0b5877511324a25410220fc9d4"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/clipcard-looping/ClipCardLooping.tsx",
+      "bytes": 2967,
+      "sha256": "7cb55dade7c7d38b5678e7d84979c49a3ff3ca7a5a2683fdf49b13979477bc40"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx",
+      "bytes": 17157,
+      "sha256": "7f1358e6c96c7f99ef2b0aa559edcc41b9e61ea511bc8c79001b9c0aaf09a065"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/deck-deal-flyin/DeckDealFlyin.tsx",
+      "bytes": 18808,
+      "sha256": "c41d55b9287d6dc268540b535e495cf1857f0db220de69165fc6de9b0410cd04"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/doc-park-left-pill-deal/DocParkLeftPillDeal.tsx",
+      "bytes": 16821,
+      "sha256": "d56f8da45386fdfd2604f7739dc0d43ac378b7c27b8c2d1376f8b3529851006e"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx",
+      "bytes": 15524,
+      "sha256": "415032c2b4d58d42ba85b985e0fa9f988a07b6e802eba53cc13189c4514752dd"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+      "bytes": 14372,
+      "sha256": "86b936da678d13f99205c6df14f99161af70ccf0f19a5e67b67a39e1b959939f"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/element-body-moves/ContactShadowLift.tsx",
+      "bytes": 12746,
+      "sha256": "c7b2d04b3c34a35075687ba1ed6147e8728087f3d4bac79edf3bbfb459e8a24b"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/integration-hub-map/IntegrationHubMap.tsx",
+      "bytes": 31521,
+      "sha256": "92b0f4851905cd3b4af0c5e7db7f80f7f22d416c357026241b0bf937d988b779"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/list-reveal/ListReveal.tsx",
+      "bytes": 9074,
+      "sha256": "7cbaad7308ac39258458bc69c39211c1cab2665dc03d7eeb1475d21fcb4fef77"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/list-stack-press/ListStackPress.tsx",
+      "bytes": 12432,
+      "sha256": "a08c9a12ebc797f03883b5e87a651e2fcbfab9782f2da7a39f2c12afef4d6556"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx",
+      "bytes": 18608,
+      "sha256": "dcba96dbf39daccf977f4c339350afdecba86a6a5acd7181231be9a51900c850"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/neon-frame-orbit-drop/NeonFrameForerunOrbit.tsx",
+      "bytes": 20588,
+      "sha256": "ba113537a5ec3696d2714d933ca92709be9774967eba2332f9d0e5836bd52a80"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/page-waterfall-wall/PageWaterfallWall.tsx",
+      "bytes": 5098,
+      "sha256": "42b380c4d604224a80ed49dbcedd79bf12957aba8342b3cd7283480deae73bfd"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/page-waterfall-wall/VerticalTicker.tsx",
+      "bytes": 4082,
+      "sha256": "e4f90b838559beae465c6bb08736c00097bb0107d6dd4a378f64308e2acf1bae"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/product-card-progressive-assemble/ProductCardProgressiveAssemble.tsx",
+      "bytes": 17142,
+      "sha256": "4ff466dfbb2071f8fc90b71e8d3e8db882f8a9397034ccfd6ac418a487b8b993"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/radial-wave/RadialWave.tsx",
+      "bytes": 2010,
+      "sha256": "e0c954b2c9d400f68933e7f58c1edd2120493271f46a768fe638b3c8cba6809c"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/research-card-stack-scroll/ResearchCardStackScroll.tsx",
+      "bytes": 6067,
+      "sha256": "a9747d38a761cb499d9b7c1c41eecbc151fae9bf767edc0818b11a57a92d7983"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/row-embed/RowEmbed.tsx",
+      "bytes": 9165,
+      "sha256": "b2ba109f25afede1ffc98f507ad97cd3ef2180ea8a5532b1c860a393e5985b2a"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/value-stagger-gradient/ValueStaggerGradient.tsx",
+      "bytes": 8005,
+      "sha256": "d1e1aadb9032cecc65ad92ddcb4c5f3bd3b3a65b5413a3191cd581650150d32a"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx",
+      "bytes": 7643,
+      "sha256": "81edac410716f6730363229fdec9e16eb49ea519a24336c945c5998636907caa"
+    },
+    {
+      "path": "shotcraft/demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx",
+      "bytes": 12317,
+      "sha256": "92f8928e96ce5a98fcd110ddc285e08ef3e88adec55c721703606f8f1dc7b078"
+    },
+    {
+      "path": "shotcraft/package-lock.json",
+      "bytes": 114254,
+      "sha256": "486374d05dfead9fc8e38b0663bab51a8ed18bbb2887d8aeb5a8e4c62de2a601"
+    },
+    {
+      "path": "shotcraft/package.json",
+      "bytes": 578,
+      "sha256": "8bce6a859ab8dfb3d15b6412eec74d5931cbfb8f3b2b311cad57bcf2267a5abf"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card1.png",
+      "bytes": 49799,
+      "sha256": "91e5ff3d3a786eea1ac42f2cb3c6083fae6c3ddf214b80dfa9a7e70d250948f9"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card10.png",
+      "bytes": 51587,
+      "sha256": "615736608714f4d4162fa2bd1abd557252c933bec5d32ca0975079bdac593f63"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card2.png",
+      "bytes": 52017,
+      "sha256": "ea6f1bc6b774bbd81be54ea63d8c15a0025f47adfeeedd8529b002832ff70e49"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card3.png",
+      "bytes": 58896,
+      "sha256": "e8e7331f7b7aaf592f4db54eb28d248ba17cd12fbfa237cd3a959b13b0da92fd"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card4-hires.png",
+      "bytes": 123105,
+      "sha256": "2d31a711702e7c4a4aea939717338141dbc81c490facea9691705f003e904b26"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card4.png",
+      "bytes": 59011,
+      "sha256": "26dff0fc4e4efe529c4002ef9703b827ba9d9a00d05cbcc9136bc88d385134ad"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card5.png",
+      "bytes": 59166,
+      "sha256": "7e548f79350cbc9a8a4f53db550401bacd85b2221112d175378bf46c5090feb1"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card6.png",
+      "bytes": 55584,
+      "sha256": "c7718be0c1238cd6b66d704e76cf403d92e11182faa6a56901b221066ed4c081"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card7.png",
+      "bytes": 62350,
+      "sha256": "a0820ad18551c1503a9c4bfb75c74b65381ba428e085b288856cd418f605a233"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card8.png",
+      "bytes": 54202,
+      "sha256": "fcec883f6fb03ff2313d91f7b647af20fa59451580af387a34d0a1f5088d1b45"
+    },
+    {
+      "path": "shotcraft/public/textures/live/card9.png",
+      "bytes": 59505,
+      "sha256": "bb508ce0058265fa7175cffe512c10e371121b4548eebdb69ba6ab2b83d6c613"
+    },
+    {
+      "path": "shotcraft/public/textures/live/detail-full.png",
+      "bytes": 382619,
+      "sha256": "e724db69c405d68a57c8649c102e297969c9fecad233b0896c9c18a13eadd0a5"
+    },
+    {
+      "path": "shotcraft/public/textures/live/float-search.png",
+      "bytes": 11667,
+      "sha256": "53839d02801f6bc2b2b6e7c801cd73ea0edb20b748d248f3ba845dfba835f222"
+    },
+    {
+      "path": "shotcraft/public/textures/live/float-stats.png",
+      "bytes": 11497,
+      "sha256": "8a100bd4419c3711dcd2e590a0e122d6c91930670d5bfef1e8c48b979a798cdd"
+    },
+    {
+      "path": "shotcraft/public/textures/live/live-layout.json",
+      "bytes": 5601,
+      "sha256": "dd99140e7806f0de58c91f98a4a5c2ef0b3e793817b46529e4f9e23b57186869"
+    },
+    {
+      "path": "shotcraft/public/textures/live/nav.png",
+      "bytes": 12239,
+      "sha256": "889d860e17886d18d7dfeccebabad14da01395e84e8a0bd3447c61249a0d511f"
+    },
+    {
+      "path": "shotcraft/public/textures/live/paper1.png",
+      "bytes": 98212,
+      "sha256": "50e288d82440174bae60d8ed1c4fbc5c87d24025e06b5c4061d6bb523eb1a906"
+    },
+    {
+      "path": "shotcraft/public/textures/live/paper2.png",
+      "bytes": 95517,
+      "sha256": "059a8b6b012ff449f935a50034171cd5298971eb90f6258156f602dcc51ed804"
+    },
+    {
+      "path": "shotcraft/public/textures/live/paper3.png",
+      "bytes": 95131,
+      "sha256": "2f410e9871033a16caeee984a1bacc250727a86c96fde39e9fcc0981e87a2a16"
+    },
+    {
+      "path": "shotcraft/public/textures/live/paper4.png",
+      "bytes": 87621,
+      "sha256": "5595f9d544467d220a6c9db5c1a28e430df4401976a1c261bc7633216fa326fb"
+    },
+    {
+      "path": "shotcraft/public/textures/live/paper5.png",
+      "bytes": 90661,
+      "sha256": "50f8797cc13871808c1105b46c9cbc81e7c08c6564d22cbde5255d9589593167"
+    },
+    {
+      "path": "shotcraft/public/textures/live/papers-full.png",
+      "bytes": 616296,
+      "sha256": "2cc5e7d30d0644859b3f52cb385bb61582eef802a17394ede2687a4b37ed0662"
+    },
+    {
+      "path": "shotcraft/public/textures/live/projects-empty.png",
+      "bytes": 102808,
+      "sha256": "41fcbff82eb394879a3f2483808b619d9530f05e33dbbb2bedc5d9e3ff3fe4c6"
+    },
+    {
+      "path": "shotcraft/public/textures/live/projects-full.png",
+      "bytes": 625940,
+      "sha256": "685466cebc1f2c08076e975c72003abda096c0bd0cd7b8880baba22e227f7d3d"
+    },
+    {
+      "path": "shotcraft/public/textures/live/wbr-full.png",
+      "bytes": 501836,
+      "sha256": "2c54aab8ce760e04ecf1ce5b759cf8ee70759b8f9f9e06865bd6413e66a7a8f4"
+    },
+    {
+      "path": "shotcraft/render-manifest.json",
+      "bytes": 53311,
+      "sha256": "4ce6e60945878d41797b2ab110f38b73d60721844a013dec1fc59474760fcb41"
+    },
+    {
+      "path": "shotcraft/render.mjs",
+      "bytes": 1925,
+      "sha256": "ffdd875963fcd8e0cdb1ef53856f7cd075d2dad82b82ba1a1ede5f68bc9932d2"
+    },
+    {
+      "path": "stickman/B1/narration.m4a",
+      "bytes": 389003,
+      "sha256": "d1598463a23ac55c7e58c53fb53dfe504ae17ee4578891daef9fb6f7d4cf4df5"
+    },
+    {
+      "path": "stickman/B1/project.json",
+      "bytes": 15796,
+      "sha256": "5561ab67d757ad86a07604fc549b2aa0a0390368ccc77ea6fba523f9371c0690"
+    },
+    {
+      "path": "stickman/B6/audio/reused-voice.wav",
+      "bytes": 1440078,
+      "sha256": "a85e045b955f2c169d257314d616932d0b1ca165a56f0c491f997607d0778fb0"
+    },
+    {
+      "path": "stickman/B6/b6_actions.py",
+      "bytes": 9727,
+      "sha256": "4efcf86cb4f677f1369ca62bb5c87021262c8d92493428f4c91171280760db27"
+    },
+    {
+      "path": "stickman/B6/b6_asset_roles.py",
+      "bytes": 35978,
+      "sha256": "34355da32469e49ceb1ebdbbb1c443d025b4ae4e76aa8394789075f9ef18f1f2"
+    },
+    {
+      "path": "stickman/B6/b6_character_preflight.py",
+      "bytes": 9823,
+      "sha256": "561c976f7e8be8ab446e37cbbfcf2fa8d99e9c2d24219291a4f036000fe67e2d"
+    },
+    {
+      "path": "stickman/B6/b6_iteration.py",
+      "bytes": 8574,
+      "sha256": "c419ca71f8fe66a5a3c870ecb5df4b8c67c8da734feba4f5d41c7be4457e5910"
+    },
+    {
+      "path": "stickman/B6/b6_puppet.py",
+      "bytes": 62202,
+      "sha256": "adc4bd4ddcbe2bb184381d080e99ebe1f4bd1beb3b0b6b1a841930ae15d5bed8"
+    },
+    {
+      "path": "stickman/B6/b6_space.py",
+      "bytes": 9570,
+      "sha256": "d006c622d63017d7d6ec1a75a56678204fc70486dae944d2b27170d8ae8d5e50"
+    },
+    {
+      "path": "stickman/B6/caption_renderer.py",
+      "bytes": 7964,
+      "sha256": "5fc03a3f38dce9f55609f2059077125ecc30b7f5fa1d31580f9e007fcf23200b"
+    },
+    {
+      "path": "stickman/B6/captions.json",
+      "bytes": 621,
+      "sha256": "9ce069ca37fe33ccc4a496c53f4012b9081394cf73363bb3dadd39ef99c88965"
+    },
+    {
+      "path": "stickman/B6/characters.json",
+      "bytes": 78,
+      "sha256": "d1d27d24f69c3b6d46a74b13b5822cc07a75afe33c65c77df7e7d7c85f717d27"
+    },
+    {
+      "path": "stickman/B6/fonts/ArchivoBlack.ttf",
+      "bytes": 90988,
+      "sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180"
+    },
+    {
+      "path": "stickman/B6/fonts/OFL-ArchivoBlack.txt",
+      "bytes": 4398,
+      "sha256": "4cafdbbd100af37a23805af09b7068e4daafb4516dc3d6d52436f4a9d7b4c0d3"
+    },
+    {
+      "path": "stickman/B6/formats/landscape.json",
+      "bytes": 3149,
+      "sha256": "c0cdbfa77603936aa69ffdf3f211b28566fd14292172593fd63324a9d749620c"
+    },
+    {
+      "path": "stickman/B6/motion_review.py",
+      "bytes": 49836,
+      "sha256": "2f5134a0e7bd62ae8718d2e5d3c723cbd50d7948dd98f1984f594cb94f3a893f"
+    },
+    {
+      "path": "stickman/B6/project.json",
+      "bytes": 1517,
+      "sha256": "a7faa544ec4340057a218e91979d5cb00e2f53cfab394f8536ab7ae14e31206a"
+    },
+    {
+      "path": "stickman/B6/quality-target.json",
+      "bytes": 14331,
+      "sha256": "e8103b7d353a14bb7584ebfd1da708f76e22b2da7dc80f30a13d89c3507e4f57"
+    },
+    {
+      "path": "stickman/B6/run.py",
+      "bytes": 39120,
+      "sha256": "989216aa23beb6055f0eba60a4fd3ecbe980651760ef8d90b931aa6ab6b9e148"
+    },
+    {
+      "path": "stickman/B6/scene.py",
+      "bytes": 380,
+      "sha256": "dffaba09358cfdeafc9a3a04f29483910f4a8667159fbdbd60094b9185239947"
+    },
+    {
+      "path": "stickman/B6/story.json",
+      "bytes": 457,
+      "sha256": "a43e05ec1242369514f9f8a228193c8b874898fb17d3851c45425b3dd5b5b692"
+    },
+    {
+      "path": "stickman/B6-runtime-adapter.json",
+      "bytes": 441,
+      "sha256": "b318829eb5c1b0db02469fab600fee4bae4d612189558ccd9f6f1b00e0d315a7"
+    },
+    {
+      "path": "stickman/build-native-studies.py",
+      "bytes": 5699,
+      "sha256": "d76db1e64d6e1b17a1ff483e9b3969f6260e041e5c93b4b29563d989962ae297"
+    },
+    {
+      "path": "stickman/generated/B2-background.png",
+      "bytes": 1360786,
+      "sha256": "0c5940b8bfbf7115eeca361607aacb2133a8171e0b69e08aa7bdf5a8b4ad75d9"
+    },
+    {
+      "path": "stickman/generated/B4-background.png",
+      "bytes": 1052894,
+      "sha256": "48167e288f7ca45d8f48018cb0de16596c1a3bcd13f2b47c8006614dbed14030"
+    },
+    {
+      "path": "stickman/model-prompts.json",
+      "bytes": 34396,
+      "sha256": "672cf9d63a535eb5c8bcf505e1ca0a59d1cac2efafe200c291d0336266beee5a"
+    },
+    {
+      "path": "stickman/render-b7.py",
+      "bytes": 3028,
+      "sha256": "7650caedeb7e2c108f0ca32a8d035b7756e5019b437fb99439c531477c94b8af"
+    },
+    {
+      "path": "stickman/render-study.mjs",
+      "bytes": 1506,
+      "sha256": "4cd8a735c74f80c2d5704cd299d4ab4f13ef45b748e7263a07df65c03e310903"
+    },
+    {
+      "path": "stickman/requirements.txt",
+      "bytes": 76,
+      "sha256": "fe08320c25fbad8a5c2a751aeb9ba9fc9fbbccfb67eb5b6d06ee4ef261ea6be0"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": "4.7.0",
+  "shotcraft_full_videos": 150,
+  "stickman_references": 21,
+  "decode_checks": 171,
+  "motion_cells_executed": 240,
+  "selection_links": 171,
+  "fresh_linux": {
+    "host_tools_or_private_credentials": false,
+    "shotcraft_native_frames": 150,
+    "shotcraft_full_render": true,
+    "stickman_completed": [
+      "stickman-B3",
+      "stickman-B2",
+      "stickman-B7",
+      "stickman-B1"
+    ]
+  },
+  "rea_wrapper": true,
+  "limits": [
+    "Model A regeneration requires the recipient provider account.",
+    "Native studies and example replays are labelled; they do not approve a new film.",
+    "Windows/macOS integrity CI is distinct from Linux Docker rendering."
+  ]
+}

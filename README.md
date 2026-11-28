@@ -44,3 +44,18 @@ python skill/scripts/prepare-public.py video-shotcraft NEW_PROJECT --full
 ```
 
 No private GitHub access is required for these four extensions. Complete legacy production payloads retain their existing installation/archive route. The public downloader never activates imported account settings, hooks or MCP configuration.
+
+## Playable tests and references (4.7)
+
+[Select and watch all 171 new styles](https://magnitudecontact-eng.github.io/beep-video-styles/extensions/) · [240 playable Motion Prompt references](https://magnitudecontact-eng.github.io/beep-video-styles/?collection=motion) · [Download the installable skill](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/tag/v4.7.0)
+
+150 full-duration native Shotcraft recipes and 21 Stickman samples now have public previews. Every card retains a stable selection ID and labels model references, native compositor studies and source-example replays. The small skill stays below 20 MB. Editable test sources download separately, anonymously, with ZIP and per-file checksums. Original engines and fonts remain available through their existing routes.
+
+```
+python skill/scripts/style-test.py list
+python skill/scripts/style-test.py render shotcraft:blur-slide --project NEW_PROJECT --docker
+python skill/scripts/style-test.py render stickman:B7 --project ANOTHER_NEW_PROJECT --docker
+python skill/scripts/reference-analysis.py SOURCE_DIR NEW_EVIDENCE_DIR --source-path assets/runtime.js --docker
+```
+
+Install Docker Desktop on Mac/Windows or Docker Engine on Linux first. The public image installs Python, Node, Chromium, FFmpeg and selected native dependencies without the owner's Mac or GitHub account. Reusable caches stay inside Linux. Existing project destinations are preserved. New model generations need the recipient's own provider account. REA 6.10.1 is optional and tested for static JavaScript reference analysis; native binary engines are separate. See skill/references/style-test-production.md and rea-reference-analysis.md.

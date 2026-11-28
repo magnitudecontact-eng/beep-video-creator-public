@@ -1,0 +1,3422 @@
+[
+  {
+    "id": "shotcraft:anime-impact",
+    "path": "shotcraft/anime-impact.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 569110,
+    "sha256": "4d530f426ae938cb40a56df6640b568cc2cfc1591ded0e7a75104b64aaff4c23",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-anime-impact-0.png",
+      "review-frames/shotcraft-anime-impact-1.png",
+      "review-frames/shotcraft-anime-impact-2.png",
+      "review-frames/shotcraft-anime-impact-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:assemble-then-type-flyin",
+    "path": "shotcraft/assemble-then-type-flyin.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 667410,
+    "sha256": "79b42415e2e5e8bf84cf78c4e227250a419241abadc57265ef3e2647c07c52e7",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.653333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-assemble-then-type-flyin-0.png",
+      "review-frames/shotcraft-assemble-then-type-flyin-1.png",
+      "review-frames/shotcraft-assemble-then-type-flyin-2.png",
+      "review-frames/shotcraft-assemble-then-type-flyin-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:attention-bounce",
+    "path": "shotcraft/attention-bounce.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 572419,
+    "sha256": "e6d8cc3d18c0a2451ff7ea3f4db74d695d09ad0f5ca6f6e784ea41cded0ab3a6",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.248,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-attention-bounce-0.png",
+      "review-frames/shotcraft-attention-bounce-1.png",
+      "review-frames/shotcraft-attention-bounce-2.png",
+      "review-frames/shotcraft-attention-bounce-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:aurora-bloom-bg-flip",
+    "path": "shotcraft/aurora-bloom-bg-flip.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1016332,
+    "sha256": "2417989227086c7a4b033a72b3f254ad14e8e7b5f8d295a3f9c87aa79be88507",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.248,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-aurora-bloom-bg-flip-0.png",
+      "review-frames/shotcraft-aurora-bloom-bg-flip-1.png",
+      "review-frames/shotcraft-aurora-bloom-bg-flip-2.png",
+      "review-frames/shotcraft-aurora-bloom-bg-flip-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:autolayout-gap-dial",
+    "path": "shotcraft/autolayout-gap-dial.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 606349,
+    "sha256": "5d4899384d3341a7c58c8dc0b78d07a4c1a2e7bad1dee3fb824b82bd103613f1",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-autolayout-gap-dial-0.png",
+      "review-frames/shotcraft-autolayout-gap-dial-1.png",
+      "review-frames/shotcraft-autolayout-gap-dial-2.png",
+      "review-frames/shotcraft-autolayout-gap-dial-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:avatar-bracket-carousel",
+    "path": "shotcraft/avatar-bracket-carousel.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 422973,
+    "sha256": "8b9412cb71c9f0e0ba8fa915c542d9831e8e1ee7bc24cbf7896d1ada716e0eab",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.248,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-avatar-bracket-carousel-0.png",
+      "review-frames/shotcraft-avatar-bracket-carousel-1.png",
+      "review-frames/shotcraft-avatar-bracket-carousel-2.png",
+      "review-frames/shotcraft-avatar-bracket-carousel-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:axis-rescale-shock",
+    "path": "shotcraft/axis-rescale-shock.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 730040,
+    "sha256": "01d4dc791184ec517e35166f92a8e62cbf0d6b1a87b86266762138756a721839",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.653333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-axis-rescale-shock-0.png",
+      "review-frames/shotcraft-axis-rescale-shock-1.png",
+      "review-frames/shotcraft-axis-rescale-shock-2.png",
+      "review-frames/shotcraft-axis-rescale-shock-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:barn-door-split",
+    "path": "shotcraft/barn-door-split.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 633219,
+    "sha256": "d9b9b04dff8f44179ffb540461a34c75e3cda6277a62a79dec6a30f183a25ef1",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-barn-door-split-0.png",
+      "review-frames/shotcraft-barn-door-split-1.png",
+      "review-frames/shotcraft-barn-door-split-2.png",
+      "review-frames/shotcraft-barn-door-split-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:basic-3d-scene",
+    "path": "shotcraft/basic-3d-scene.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 961892,
+    "sha256": "d09636884786278d6942046b1a0651017be22197360d2fe72420a8fdbd3cb047",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 7.552,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-basic-3d-scene-0.png",
+      "review-frames/shotcraft-basic-3d-scene-1.png",
+      "review-frames/shotcraft-basic-3d-scene-2.png",
+      "review-frames/shotcraft-basic-3d-scene-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:beat-step-list-theme-cycle",
+    "path": "shotcraft/beat-step-list-theme-cycle.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 606895,
+    "sha256": "d05a39bffd7f312bb50a6ff78dbdfc6910de36e8ea86295f4628904fcd72d42f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-beat-step-list-theme-cycle-0.png",
+      "review-frames/shotcraft-beat-step-list-theme-cycle-1.png",
+      "review-frames/shotcraft-beat-step-list-theme-cycle-2.png",
+      "review-frames/shotcraft-beat-step-list-theme-cycle-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:before-after-slider-scrub",
+    "path": "shotcraft/before-after-slider-scrub.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 337853,
+    "sha256": "660fd9aa91e34fe83562e9ab79d35b0ab8abb320e74a55cd1bd7817cc2ff3451",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-before-after-slider-scrub-0.png",
+      "review-frames/shotcraft-before-after-slider-scrub-1.png",
+      "review-frames/shotcraft-before-after-slider-scrub-2.png",
+      "review-frames/shotcraft-before-after-slider-scrub-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:bento-light-up",
+    "path": "shotcraft/bento-light-up.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 573843,
+    "sha256": "766e5fd357a5511b6a21d4215b50c19d1c7f0db7da4ac06a8564f60309b81617",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-bento-light-up-0.png",
+      "review-frames/shotcraft-bento-light-up-1.png",
+      "review-frames/shotcraft-bento-light-up-2.png",
+      "review-frames/shotcraft-bento-light-up-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:bezier-source-converge-merge",
+    "path": "shotcraft/bezier-source-converge-merge.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 399053,
+    "sha256": "e5f2fbc6eb8256c16e6e619fb375c47a3c656a3323fa6f5e2cedb7b7e2832152",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.653333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-bezier-source-converge-merge-0.png",
+      "review-frames/shotcraft-bezier-source-converge-merge-1.png",
+      "review-frames/shotcraft-bezier-source-converge-merge-2.png",
+      "review-frames/shotcraft-bezier-source-converge-merge-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:blinds-slice",
+    "path": "shotcraft/blinds-slice.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 670762,
+    "sha256": "93e5c150d8801278bff3ad29b2afc2538b7c4e2384cbba7cd43c28badcd5f738",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.458667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-blinds-slice-0.png",
+      "review-frames/shotcraft-blinds-slice-1.png",
+      "review-frames/shotcraft-blinds-slice-2.png",
+      "review-frames/shotcraft-blinds-slice-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:blur-slide",
+    "path": "shotcraft/blur-slide.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 496826,
+    "sha256": "5f2f06bcc52702376bf4d828a810ea5497cacb7429aceeca82068c14ee526a29",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-blur-slide-0.png",
+      "review-frames/shotcraft-blur-slide-1.png",
+      "review-frames/shotcraft-blur-slide-2.png",
+      "review-frames/shotcraft-blur-slide-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:bottom-push-stack-wipe",
+    "path": "shotcraft/bottom-push-stack-wipe.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 983252,
+    "sha256": "69d9e4792f6460c9beb48d7c0b1ce6dc55afc092a5c1e5b81e6ca90d62a6c964",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.717333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-bottom-push-stack-wipe-0.png",
+      "review-frames/shotcraft-bottom-push-stack-wipe-1.png",
+      "review-frames/shotcraft-bottom-push-stack-wipe-2.png",
+      "review-frames/shotcraft-bottom-push-stack-wipe-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:brace-expand",
+    "path": "shotcraft/brace-expand.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 417835,
+    "sha256": "2f1910443cd00295bf1c74d14fbdc63dbca3e180827e9cf8bd309ebb1fcd243a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-brace-expand-0.png",
+      "review-frames/shotcraft-brace-expand-1.png",
+      "review-frames/shotcraft-brace-expand-2.png",
+      "review-frames/shotcraft-brace-expand-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:brake-reticle-lock",
+    "path": "shotcraft/brake-reticle-lock.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 585470,
+    "sha256": "85e0682005c5ee6d28d5eb994b26ef5dd11575c44c1340631d5bcfd56b928888",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-brake-reticle-lock-0.png",
+      "review-frames/shotcraft-brake-reticle-lock-1.png",
+      "review-frames/shotcraft-brake-reticle-lock-2.png",
+      "review-frames/shotcraft-brake-reticle-lock-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:brand-frame-snap",
+    "path": "shotcraft/brand-frame-snap.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 732662,
+    "sha256": "950a0e7b0c04bf0ca14efbdcd63509bb549e13ad81fb9f1d2bdff9f28dc25296",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-brand-frame-snap-0.png",
+      "review-frames/shotcraft-brand-frame-snap-1.png",
+      "review-frames/shotcraft-brand-frame-snap-2.png",
+      "review-frames/shotcraft-brand-frame-snap-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:brand-ink-open",
+    "path": "shotcraft/brand-ink-open.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 195276,
+    "sha256": "acf74a51f528915673a372e20a4838171c7d5b5108987f10dc61b38388207687",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.52,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-brand-ink-open-0.png",
+      "review-frames/shotcraft-brand-ink-open-1.png",
+      "review-frames/shotcraft-brand-ink-open-2.png",
+      "review-frames/shotcraft-brand-ink-open-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:bullet-time-freeze-orbit",
+    "path": "shotcraft/bullet-time-freeze-orbit.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 763996,
+    "sha256": "994a75338e651b5f3899eb8960e975bd5ae6eedfd3e792a7baee337269818111",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.717333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-bullet-time-freeze-orbit-0.png",
+      "review-frames/shotcraft-bullet-time-freeze-orbit-1.png",
+      "review-frames/shotcraft-bullet-time-freeze-orbit-2.png",
+      "review-frames/shotcraft-bullet-time-freeze-orbit-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:card-flip-reveal",
+    "path": "shotcraft/card-flip-reveal.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 771386,
+    "sha256": "f42e7cf5a7f18c97805714d184ff58fb5bd8536de95440166de6f7944acbe040",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-card-flip-reveal-0.png",
+      "review-frames/shotcraft-card-flip-reveal-1.png",
+      "review-frames/shotcraft-card-flip-reveal-2.png",
+      "review-frames/shotcraft-card-flip-reveal-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:card-flock-tumble",
+    "path": "shotcraft/card-flock-tumble.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 877672,
+    "sha256": "0e0a0f1358107350702ad535c2ae2f392dcf8f72272acf0d68592d3fd9781f4b",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.544,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-card-flock-tumble-0.png",
+      "review-frames/shotcraft-card-flock-tumble-1.png",
+      "review-frames/shotcraft-card-flock-tumble-2.png",
+      "review-frames/shotcraft-card-flock-tumble-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:card-stack",
+    "path": "shotcraft/card-stack.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 625077,
+    "sha256": "dc4a812eb331fda3e5fa822f2025b7bad776ac43f9cc2992a1eed97d06e23a50",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-card-stack-0.png",
+      "review-frames/shotcraft-card-stack-1.png",
+      "review-frames/shotcraft-card-stack-2.png",
+      "review-frames/shotcraft-card-stack-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:carousel-3d",
+    "path": "shotcraft/carousel-3d.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1178055,
+    "sha256": "f952ab1ea124266d2b8b036566b8537a58b8e7c02d46a1b2259fc9a02a409b2e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.653333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-carousel-3d-0.png",
+      "review-frames/shotcraft-carousel-3d-1.png",
+      "review-frames/shotcraft-carousel-3d-2.png",
+      "review-frames/shotcraft-carousel-3d-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:cast-ensemble",
+    "path": "shotcraft/cast-ensemble.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 738831,
+    "sha256": "57ecb2fee8945b5111c32246f97da5b87a61492ffffdc2f9f22f6dba7446312d",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.248,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-cast-ensemble-0.png",
+      "review-frames/shotcraft-cast-ensemble-1.png",
+      "review-frames/shotcraft-cast-ensemble-2.png",
+      "review-frames/shotcraft-cast-ensemble-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:changelog-scroll-brake",
+    "path": "shotcraft/changelog-scroll-brake.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 606255,
+    "sha256": "e4122ada64025d84d653ed1b3b702b7d41e0eac8ec7f68fc94d24d2a4f793676",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-changelog-scroll-brake-0.png",
+      "review-frames/shotcraft-changelog-scroll-brake-1.png",
+      "review-frames/shotcraft-changelog-scroll-brake-2.png",
+      "review-frames/shotcraft-changelog-scroll-brake-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:chip-grid-single-select-blackout",
+    "path": "shotcraft/chip-grid-single-select-blackout.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 473440,
+    "sha256": "4bd54f44e0713b66a870a8fd07ac1135668fcaae0529a4b37ae240a69a4e63b8",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.546667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-chip-grid-single-select-blackout-0.png",
+      "review-frames/shotcraft-chip-grid-single-select-blackout-1.png",
+      "review-frames/shotcraft-chip-grid-single-select-blackout-2.png",
+      "review-frames/shotcraft-chip-grid-single-select-blackout-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:circle-match-iris",
+    "path": "shotcraft/circle-match-iris.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 679169,
+    "sha256": "66177a816d67b0d1d1116229be5f6017e3c776db91087bd7d91cfd9c7ed84ec1",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.546667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-circle-match-iris-0.png",
+      "review-frames/shotcraft-circle-match-iris-1.png",
+      "review-frames/shotcraft-circle-match-iris-2.png",
+      "review-frames/shotcraft-circle-match-iris-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:cloner-depth-echo",
+    "path": "shotcraft/cloner-depth-echo.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 571422,
+    "sha256": "67aec36639f8211fa580bcf066f942a02e41161ef5d54f1c44d664b6d9da4d6e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.650667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-cloner-depth-echo-0.png",
+      "review-frames/shotcraft-cloner-depth-echo-1.png",
+      "review-frames/shotcraft-cloner-depth-echo-2.png",
+      "review-frames/shotcraft-cloner-depth-echo-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:comic-panel-split",
+    "path": "shotcraft/comic-panel-split.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1063176,
+    "sha256": "b5ac5579e24c3aa3242caae48bdc1d50d46bd9819d72cdb6f628af05ea91bf99",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.248,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-comic-panel-split-0.png",
+      "review-frames/shotcraft-comic-panel-split-1.png",
+      "review-frames/shotcraft-comic-panel-split-2.png",
+      "review-frames/shotcraft-comic-panel-split-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:contact-shadow-lift",
+    "path": "shotcraft/contact-shadow-lift.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 610100,
+    "sha256": "a8c69a1e8f3dee959705af5cfb3f9289540c521c87d717b734a8e62aa5c99373",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-contact-shadow-lift-0.png",
+      "review-frames/shotcraft-contact-shadow-lift-1.png",
+      "review-frames/shotcraft-contact-shadow-lift-2.png",
+      "review-frames/shotcraft-contact-shadow-lift-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:corner-spotlight-reveal",
+    "path": "shotcraft/corner-spotlight-reveal.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 464984,
+    "sha256": "57a6da514dba16cc7ae02b85099624c918029440aa3ad60a52d9058e47260bf6",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.394667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-corner-spotlight-reveal-0.png",
+      "review-frames/shotcraft-corner-spotlight-reveal-1.png",
+      "review-frames/shotcraft-corner-spotlight-reveal-2.png",
+      "review-frames/shotcraft-corner-spotlight-reveal-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:countdown-arc-scatter",
+    "path": "shotcraft/countdown-arc-scatter.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 320096,
+    "sha256": "18cf4eaceca6cd3ca8c44e82e6d23c487c805a4e5b1e4622d5e9e1cbd3d41a3c",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.392,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-countdown-arc-scatter-0.png",
+      "review-frames/shotcraft-countdown-arc-scatter-1.png",
+      "review-frames/shotcraft-countdown-arc-scatter-2.png",
+      "review-frames/shotcraft-countdown-arc-scatter-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:crane-rise-reveal",
+    "path": "shotcraft/crane-rise-reveal.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1312979,
+    "sha256": "f27f3e3cbb76f9522c434e61f22b1326f39708d67999d0076235ebce5321728e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.546667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-crane-rise-reveal-0.png",
+      "review-frames/shotcraft-crane-rise-reveal-1.png",
+      "review-frames/shotcraft-crane-rise-reveal-2.png",
+      "review-frames/shotcraft-crane-rise-reveal-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:crash-zoom-punch",
+    "path": "shotcraft/crash-zoom-punch.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 648906,
+    "sha256": "49d6e118a1cef884d12bb669859d170eac0a9de6cd0e50d81ee014444d7ebf6a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.458667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-crash-zoom-punch-0.png",
+      "review-frames/shotcraft-crash-zoom-punch-1.png",
+      "review-frames/shotcraft-crash-zoom-punch-2.png",
+      "review-frames/shotcraft-crash-zoom-punch-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:cursor-flyover",
+    "path": "shotcraft/cursor-flyover.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1231768,
+    "sha256": "f35780155facb4ecd77f19e7cace85d15242f243af83a19bfeb3345522feb330",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 8.042667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-cursor-flyover-0.png",
+      "review-frames/shotcraft-cursor-flyover-1.png",
+      "review-frames/shotcraft-cursor-flyover-2.png",
+      "review-frames/shotcraft-cursor-flyover-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:dataviz-landscape-open",
+    "path": "shotcraft/dataviz-landscape-open.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 735381,
+    "sha256": "43e7876a968e552676f7c21813b13474334a292a2aa89b5a0153bb3166fb0f34",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 6.058667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-dataviz-landscape-open-0.png",
+      "review-frames/shotcraft-dataviz-landscape-open-1.png",
+      "review-frames/shotcraft-dataviz-landscape-open-2.png",
+      "review-frames/shotcraft-dataviz-landscape-open-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:deck-deal-flyin",
+    "path": "shotcraft/deck-deal-flyin.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 2768400,
+    "sha256": "6bddd5e507c7512678e6695677dd69a7c0d7003671e13b4b7d06b6bfee79641d",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-deck-deal-flyin-0.png",
+      "review-frames/shotcraft-deck-deal-flyin-1.png",
+      "review-frames/shotcraft-deck-deal-flyin-2.png",
+      "review-frames/shotcraft-deck-deal-flyin-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:diagram-cascade",
+    "path": "shotcraft/diagram-cascade.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 743720,
+    "sha256": "587ba2f7bbbc1b31a076c569e27d33ae190c92f8fece79ff39e11e167eed7ea7",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 6.058667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-diagram-cascade-0.png",
+      "review-frames/shotcraft-diagram-cascade-1.png",
+      "review-frames/shotcraft-diagram-cascade-2.png",
+      "review-frames/shotcraft-diagram-cascade-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:doc-park-left-pill-deal",
+    "path": "shotcraft/doc-park-left-pill-deal.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 671624,
+    "sha256": "65f2bb19ef4938ca3dbc2630ccb93b32d702b11b8bcb04429ff60a91eba5a1d6",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.845333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-doc-park-left-pill-deal-0.png",
+      "review-frames/shotcraft-doc-park-left-pill-deal-1.png",
+      "review-frames/shotcraft-doc-park-left-pill-deal-2.png",
+      "review-frames/shotcraft-doc-park-left-pill-deal-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:document-typewriter-reveal",
+    "path": "shotcraft/document-typewriter-reveal.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1029383,
+    "sha256": "fce16533a4e65cc86ceacedbb0c9bf60863d25bad7533b7f68e89a0e8b9be1c9",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-document-typewriter-reveal-0.png",
+      "review-frames/shotcraft-document-typewriter-reveal-1.png",
+      "review-frames/shotcraft-document-typewriter-reveal-2.png",
+      "review-frames/shotcraft-document-typewriter-reveal-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:draw-svg-trace",
+    "path": "shotcraft/draw-svg-trace.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 392898,
+    "sha256": "62e7405b9f9c3666b908855e54ab363916e8ba1a17a6842cc7ae240524c3dd59",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.458667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-draw-svg-trace-0.png",
+      "review-frames/shotcraft-draw-svg-trace-1.png",
+      "review-frames/shotcraft-draw-svg-trace-2.png",
+      "review-frames/shotcraft-draw-svg-trace-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:drift-assembly",
+    "path": "shotcraft/drift-assembly.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 314270,
+    "sha256": "0dc7ad49822240887bf732dd981568c09e783273a8e1daba25a87632c5ff4eee",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-drift-assembly-0.png",
+      "review-frames/shotcraft-drift-assembly-1.png",
+      "review-frames/shotcraft-drift-assembly-2.png",
+      "review-frames/shotcraft-drift-assembly-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:drone-dive-landing",
+    "path": "shotcraft/drone-dive-landing.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 507340,
+    "sha256": "cbe1ec548a70e300dae2a7d1bcd5d475a19362af379a76b5959fe99d1e6e74ca",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.562667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-drone-dive-landing-0.png",
+      "review-frames/shotcraft-drone-dive-landing-1.png",
+      "review-frames/shotcraft-drone-dive-landing-2.png",
+      "review-frames/shotcraft-drone-dive-landing-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:error-retype",
+    "path": "shotcraft/error-retype.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 293299,
+    "sha256": "fa39d66ce4944a88df71977ea43f3e511b20e56a4a2eaffe00238707c8136b4c",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.376,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-error-retype-0.png",
+      "review-frames/shotcraft-error-retype-1.png",
+      "review-frames/shotcraft-error-retype-2.png",
+      "review-frames/shotcraft-error-retype-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:exploded-view",
+    "path": "shotcraft/exploded-view.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 977961,
+    "sha256": "e70bfa8ea14eaa3151f7c34c4fc7dfdf44566f0de2b911e6b5cb7c90fe7a9cff",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.717333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-exploded-view-0.png",
+      "review-frames/shotcraft-exploded-view-1.png",
+      "review-frames/shotcraft-exploded-view-2.png",
+      "review-frames/shotcraft-exploded-view-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:flash-cut",
+    "path": "shotcraft/flash-cut.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 200892,
+    "sha256": "81ec856d50cc478a415e5c5f3d4da1625b8c91fc63d478e4771b21acf7f10427",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-flash-cut-0.png",
+      "review-frames/shotcraft-flash-cut-1.png",
+      "review-frames/shotcraft-flash-cut-2.png",
+      "review-frames/shotcraft-flash-cut-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:flying-words",
+    "path": "shotcraft/flying-words.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1580034,
+    "sha256": "88de01e9ab10ffe377afbed65e4d22bfa776a08ca9bf27a06394e51fe283add5",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 6.058667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-flying-words-0.png",
+      "review-frames/shotcraft-flying-words-1.png",
+      "review-frames/shotcraft-flying-words-2.png",
+      "review-frames/shotcraft-flying-words-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:flyline-arc",
+    "path": "shotcraft/flyline-arc.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 355201,
+    "sha256": "cf536dbf2b0614dde356ad5a5b5b09640f93480fb499051505fbd84ad9a38b78",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-flyline-arc-0.png",
+      "review-frames/shotcraft-flyline-arc-1.png",
+      "review-frames/shotcraft-flyline-arc-2.png",
+      "review-frames/shotcraft-flyline-arc-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:font-weight-pump",
+    "path": "shotcraft/font-weight-pump.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 743820,
+    "sha256": "4ae6dd91a7bd883f5582ae26d746d5a89f27b5eb77f604ac17c9bc1decad424f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.546667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-font-weight-pump-0.png",
+      "review-frames/shotcraft-font-weight-pump-1.png",
+      "review-frames/shotcraft-font-weight-pump-2.png",
+      "review-frames/shotcraft-font-weight-pump-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:fracture",
+    "path": "shotcraft/fracture.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 615406,
+    "sha256": "71e7615273f6ea577e3276f0b35cc18e8e39aa41e682ea83f24c57efe1669ef7",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.248,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-fracture-0.png",
+      "review-frames/shotcraft-fracture-1.png",
+      "review-frames/shotcraft-fracture-2.png",
+      "review-frames/shotcraft-fracture-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:freeze-annotate",
+    "path": "shotcraft/freeze-annotate.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 646622,
+    "sha256": "76dc865046840ad9dcec090b1552319056dbe033e40851fb403bb4174bbc2e4f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.312,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-freeze-annotate-0.png",
+      "review-frames/shotcraft-freeze-annotate-1.png",
+      "review-frames/shotcraft-freeze-annotate-2.png",
+      "review-frames/shotcraft-freeze-annotate-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:glass-pill-dictation-typing",
+    "path": "shotcraft/glass-pill-dictation-typing.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 290956,
+    "sha256": "74d0541ebc02cd1f6b49c664ec20469fbd815c3f26070c20a978694e8884189a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.392,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-glass-pill-dictation-typing-0.png",
+      "review-frames/shotcraft-glass-pill-dictation-typing-1.png",
+      "review-frames/shotcraft-glass-pill-dictation-typing-2.png",
+      "review-frames/shotcraft-glass-pill-dictation-typing-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:glitch-cycle",
+    "path": "shotcraft/glitch-cycle.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 588232,
+    "sha256": "7771cdac36d3bd8e94e30032c633a30b976052050b895c5a1ae15617a3f5b005",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.653333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-glitch-cycle-0.png",
+      "review-frames/shotcraft-glitch-cycle-1.png",
+      "review-frames/shotcraft-glitch-cycle-2.png",
+      "review-frames/shotcraft-glitch-cycle-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:glitch-displace",
+    "path": "shotcraft/glitch-displace.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 822215,
+    "sha256": "f25f61b04d6698c5ad7b60a598aeb50da4ea725b367ca9c2670a1041f32ed888",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.544,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-glitch-displace-0.png",
+      "review-frames/shotcraft-glitch-displace-1.png",
+      "review-frames/shotcraft-glitch-displace-2.png",
+      "review-frames/shotcraft-glitch-displace-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:glow-orb-ambient",
+    "path": "shotcraft/glow-orb-ambient.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 819824,
+    "sha256": "0ecd1b6a70afadb3d011d495a54c94f50d5c9b1f96172b1aebaa4c3da7306b3e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.717333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-glow-orb-ambient-0.png",
+      "review-frames/shotcraft-glow-orb-ambient-1.png",
+      "review-frames/shotcraft-glow-orb-ambient-2.png",
+      "review-frames/shotcraft-glow-orb-ambient-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:glow-wake-sleep-panel",
+    "path": "shotcraft/glow-wake-sleep-panel.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 431866,
+    "sha256": "54dcafdfaab011a9a50ff2c52218334a511bdf5b45d65abe398155675a6d669e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-glow-wake-sleep-panel-0.png",
+      "review-frames/shotcraft-glow-wake-sleep-panel-1.png",
+      "review-frames/shotcraft-glow-wake-sleep-panel-2.png",
+      "review-frames/shotcraft-glow-wake-sleep-panel-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:gradient-transition",
+    "path": "shotcraft/gradient-transition.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1050670,
+    "sha256": "354c8e180d1897e9cfc6a27234e520f0c5167f5ddf5ef3c1ee0f91e62d7628d5",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 6.72,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-gradient-transition-0.png",
+      "review-frames/shotcraft-gradient-transition-1.png",
+      "review-frames/shotcraft-gradient-transition-2.png",
+      "review-frames/shotcraft-gradient-transition-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:gradient-word-sweep",
+    "path": "shotcraft/gradient-word-sweep.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 346861,
+    "sha256": "b36de99439ac303a56013009f80daab260e89232fd6b4d13ed699a6dd072af1e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.562667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-gradient-word-sweep-0.png",
+      "review-frames/shotcraft-gradient-word-sweep-1.png",
+      "review-frames/shotcraft-gradient-word-sweep-2.png",
+      "review-frames/shotcraft-gradient-word-sweep-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:grain-dissolve",
+    "path": "shotcraft/grain-dissolve.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 272881,
+    "sha256": "d437b81fded523eef06c1c12344e0dd93da54c635d04374a7edbbc4c52457830",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 2.048,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-grain-dissolve-0.png",
+      "review-frames/shotcraft-grain-dissolve-1.png",
+      "review-frames/shotcraft-grain-dissolve-2.png",
+      "review-frames/shotcraft-grain-dissolve-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:graze-face-tour",
+    "path": "shotcraft/graze-face-tour.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 914804,
+    "sha256": "897975ce230a99587d0e119f89d42a17f8ade6bca7787df14bb2fca9437072f9",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-graze-face-tour-0.png",
+      "review-frames/shotcraft-graze-face-tour-1.png",
+      "review-frames/shotcraft-graze-face-tour-2.png",
+      "review-frames/shotcraft-graze-face-tour-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:hashtag-to-pill-materialize",
+    "path": "shotcraft/hashtag-to-pill-materialize.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 237627,
+    "sha256": "9b65ec1d77479a9ec0914236d086095acf99f4c3411a3789607e1ca14c6f198a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-hashtag-to-pill-materialize-0.png",
+      "review-frames/shotcraft-hashtag-to-pill-materialize-1.png",
+      "review-frames/shotcraft-hashtag-to-pill-materialize-2.png",
+      "review-frames/shotcraft-hashtag-to-pill-materialize-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:hit-counter",
+    "path": "shotcraft/hit-counter.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1353976,
+    "sha256": "d95212258d6973270b3da75e8cecdff2be0e07e99a412cca0c87c2040bbc9093",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.909333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-hit-counter-0.png",
+      "review-frames/shotcraft-hit-counter-1.png",
+      "review-frames/shotcraft-hit-counter-2.png",
+      "review-frames/shotcraft-hit-counter-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:icon-field-colorize",
+    "path": "shotcraft/icon-field-colorize.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1293470,
+    "sha256": "9160503da1811ace261b64c839fd7dc8b3e1f508decabb446f366f752f65880e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.717333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-icon-field-colorize-0.png",
+      "review-frames/shotcraft-icon-field-colorize-1.png",
+      "review-frames/shotcraft-icon-field-colorize-2.png",
+      "review-frames/shotcraft-icon-field-colorize-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:icon-flip-bloom",
+    "path": "shotcraft/icon-flip-bloom.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 280053,
+    "sha256": "54f092ffce1a43d8009158e57bf7545504add98ed2e76d6af87d7cc2bb5af2f9",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.394667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-icon-flip-bloom-0.png",
+      "review-frames/shotcraft-icon-flip-bloom-1.png",
+      "review-frames/shotcraft-icon-flip-bloom-2.png",
+      "review-frames/shotcraft-icon-flip-bloom-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:impact-burst-kit",
+    "path": "shotcraft/impact-burst-kit.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 820055,
+    "sha256": "a2cb8ae253436695f10498c3dde8fc83d3a9cc0ea772563afd05ef0357ecb89a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-impact-burst-kit-0.png",
+      "review-frames/shotcraft-impact-burst-kit-1.png",
+      "review-frames/shotcraft-impact-burst-kit-2.png",
+      "review-frames/shotcraft-impact-burst-kit-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:ink-bleed-reveal",
+    "path": "shotcraft/ink-bleed-reveal.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 638151,
+    "sha256": "31747ba375c040ede866706a14a3f011acac08ed13cd07fcfd08813533c2ac32",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.394667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-ink-bleed-reveal-0.png",
+      "review-frames/shotcraft-ink-bleed-reveal-1.png",
+      "review-frames/shotcraft-ink-bleed-reveal-2.png",
+      "review-frames/shotcraft-ink-bleed-reveal-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:input-morph-assemble",
+    "path": "shotcraft/input-morph-assemble.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 403002,
+    "sha256": "e6f79b45147bab06eab61dd41d3e0098f14d46389a4cb5454faa2312898fb258",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.653333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-input-morph-assemble-0.png",
+      "review-frames/shotcraft-input-morph-assemble-1.png",
+      "review-frames/shotcraft-input-morph-assemble-2.png",
+      "review-frames/shotcraft-input-morph-assemble-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:integration-hub-map",
+    "path": "shotcraft/integration-hub-map.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 816183,
+    "sha256": "065ab8a57a77779b2e6af469864ad05b9fb50568423fd4850a88ae39f2645aa0",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-integration-hub-map-0.png",
+      "review-frames/shotcraft-integration-hub-map-1.png",
+      "review-frames/shotcraft-integration-hub-map-2.png",
+      "review-frames/shotcraft-integration-hub-map-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:invisible-cut",
+    "path": "shotcraft/invisible-cut.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 518171,
+    "sha256": "1b4216777b5f0ca44947ea44ab394269f9af19924d80c118bc62f61f5e394f50",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.712,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-invisible-cut-0.png",
+      "review-frames/shotcraft-invisible-cut-1.png",
+      "review-frames/shotcraft-invisible-cut-2.png",
+      "review-frames/shotcraft-invisible-cut-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:jump-cut-punch-in",
+    "path": "shotcraft/jump-cut-punch-in.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 544413,
+    "sha256": "59005ed2dd4d793a7e7235555b08bf63b7b96b3c408b8ea7874799b4b47d32c5",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.544,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-jump-cut-punch-in-0.png",
+      "review-frames/shotcraft-jump-cut-punch-in-1.png",
+      "review-frames/shotcraft-jump-cut-punch-in-2.png",
+      "review-frames/shotcraft-jump-cut-punch-in-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:kanada-perspective-snap",
+    "path": "shotcraft/kanada-perspective-snap.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 537864,
+    "sha256": "a7a48730197bf6836e60e56fc0fdc3e592e74172c4faae2e1df7f00e0bd7f983",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-kanada-perspective-snap-0.png",
+      "review-frames/shotcraft-kanada-perspective-snap-1.png",
+      "review-frames/shotcraft-kanada-perspective-snap-2.png",
+      "review-frames/shotcraft-kanada-perspective-snap-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:karaoke-fill-sync",
+    "path": "shotcraft/karaoke-fill-sync.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 312202,
+    "sha256": "edabbdc392ddd21e8f6c833c19a4b4d99d7c296d1831f5de4a174cf2648d7bdf",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-karaoke-fill-sync-0.png",
+      "review-frames/shotcraft-karaoke-fill-sync-1.png",
+      "review-frames/shotcraft-karaoke-fill-sync-2.png",
+      "review-frames/shotcraft-karaoke-fill-sync-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:lead-word-zoom-assemble",
+    "path": "shotcraft/lead-word-zoom-assemble.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 237008,
+    "sha256": "8065d25becb379e334ea773bac81a2005aeead8eb075de9d551afc207504fd9b",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 2.858667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-lead-word-zoom-assemble-0.png",
+      "review-frames/shotcraft-lead-word-zoom-assemble-1.png",
+      "review-frames/shotcraft-lead-word-zoom-assemble-2.png",
+      "review-frames/shotcraft-lead-word-zoom-assemble-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:letter-drop-physics",
+    "path": "shotcraft/letter-drop-physics.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 336906,
+    "sha256": "c57beedc89339a8e3dc6e7c1f545ae6fd83cfbb6f72ebb32cc8aded803ba5f38",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-letter-drop-physics-0.png",
+      "review-frames/shotcraft-letter-drop-physics-1.png",
+      "review-frames/shotcraft-letter-drop-physics-2.png",
+      "review-frames/shotcraft-letter-drop-physics-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:letterform-zoom",
+    "path": "shotcraft/letterform-zoom.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 823906,
+    "sha256": "0dfd5ea21c0c4b53798f138dafae36b8a25dd2be5565d7d95d14ad4cbaf8d609",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-letterform-zoom-0.png",
+      "review-frames/shotcraft-letterform-zoom-1.png",
+      "review-frames/shotcraft-letterform-zoom-2.png",
+      "review-frames/shotcraft-letterform-zoom-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:letterspace-materialize",
+    "path": "shotcraft/letterspace-materialize.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 283545,
+    "sha256": "3eddd47c172762539fe496d68ed30b3ea4724687d9dea7a5cdf8f8500b6bf763",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.562667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-letterspace-materialize-0.png",
+      "review-frames/shotcraft-letterspace-materialize-1.png",
+      "review-frames/shotcraft-letterspace-materialize-2.png",
+      "review-frames/shotcraft-letterspace-materialize-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:light-leak-burn",
+    "path": "shotcraft/light-leak-burn.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 562295,
+    "sha256": "eb4a07287b1011f9525411d5ac9ab74907bae4d2ef16b4817171483d98bf9654",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.394667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-light-leak-burn-0.png",
+      "review-frames/shotcraft-light-leak-burn-1.png",
+      "review-frames/shotcraft-light-leak-burn-2.png",
+      "review-frames/shotcraft-light-leak-burn-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:line-carry-transition",
+    "path": "shotcraft/line-carry-transition.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 531373,
+    "sha256": "80f86739dce4e2f50a44804f77461094d40925dd55bb4aa1d10008b918b36bcc",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 6.378667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-line-carry-transition-0.png",
+      "review-frames/shotcraft-line-carry-transition-1.png",
+      "review-frames/shotcraft-line-carry-transition-2.png",
+      "review-frames/shotcraft-line-carry-transition-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:list-reveal",
+    "path": "shotcraft/list-reveal.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 418821,
+    "sha256": "67b8f1da2b9de01e5dd3bfd6903a1cd2006998cdca4773683bb3e0e2e9b93def",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-list-reveal-0.png",
+      "review-frames/shotcraft-list-reveal-1.png",
+      "review-frames/shotcraft-list-reveal-2.png",
+      "review-frames/shotcraft-list-reveal-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:list-stack-press",
+    "path": "shotcraft/list-stack-press.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 705646,
+    "sha256": "2acf053ac852a8a853ffbf41871a95964e9c7825bfcf890d0a16869b04a96500",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 2.986667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-list-stack-press-0.png",
+      "review-frames/shotcraft-list-stack-press-1.png",
+      "review-frames/shotcraft-list-stack-press-2.png",
+      "review-frames/shotcraft-list-stack-press-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:logo-shrink-wordmark-lockup",
+    "path": "shotcraft/logo-shrink-wordmark-lockup.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 322193,
+    "sha256": "9baf6029188b3975c3d5bc914ef0f3d13755b2fed827694f5a2f5fef5693e1bd",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.458667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-logo-shrink-wordmark-lockup-0.png",
+      "review-frames/shotcraft-logo-shrink-wordmark-lockup-1.png",
+      "review-frames/shotcraft-logo-shrink-wordmark-lockup-2.png",
+      "review-frames/shotcraft-logo-shrink-wordmark-lockup-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:magician-card-flourish",
+    "path": "shotcraft/magician-card-flourish.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 494496,
+    "sha256": "dfc438a5b3ded3f2ad034184b1babed66ab59e7a2d9c9f65dfc420602dc0bbab",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.248,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-magician-card-flourish-0.png",
+      "review-frames/shotcraft-magician-card-flourish-1.png",
+      "review-frames/shotcraft-magician-card-flourish-2.png",
+      "review-frames/shotcraft-magician-card-flourish-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:marker-underline-title",
+    "path": "shotcraft/marker-underline-title.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 195756,
+    "sha256": "961a135115543892fdc804ddcc97f576503190da4469acf07a3575cd628e28fc",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 2.56,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-marker-underline-title-0.png",
+      "review-frames/shotcraft-marker-underline-title-1.png",
+      "review-frames/shotcraft-marker-underline-title-2.png",
+      "review-frames/shotcraft-marker-underline-title-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:mask-wipe",
+    "path": "shotcraft/mask-wipe.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 610893,
+    "sha256": "6ddeb5dbc3aeaefa28527d1b375b1829bf55240e325cb98a535203085c6d256a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-mask-wipe-0.png",
+      "review-frames/shotcraft-mask-wipe-1.png",
+      "review-frames/shotcraft-mask-wipe-2.png",
+      "review-frames/shotcraft-mask-wipe-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:misregistration-hit",
+    "path": "shotcraft/misregistration-hit.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1511731,
+    "sha256": "ab975153f994819dcdcf482688ad2f8c9cfc55dd13cbc49dd769f4c07a417218",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-misregistration-hit-0.png",
+      "review-frames/shotcraft-misregistration-hit-1.png",
+      "review-frames/shotcraft-misregistration-hit-2.png",
+      "review-frames/shotcraft-misregistration-hit-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:mosaic-reframe",
+    "path": "shotcraft/mosaic-reframe.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1025541,
+    "sha256": "a0d24827ca72f6581b52b1122bbecf0996c5760a9113f48e524d04ee6b6c9235",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 7.189333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-mosaic-reframe-0.png",
+      "review-frames/shotcraft-mosaic-reframe-1.png",
+      "review-frames/shotcraft-mosaic-reframe-2.png",
+      "review-frames/shotcraft-mosaic-reframe-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:multiplane",
+    "path": "shotcraft/multiplane.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 938483,
+    "sha256": "0b45fb85860a0dad139110b412683a0ecb6f09ce88a52d35df174b02c7dc6490",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.546667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-multiplane-0.png",
+      "review-frames/shotcraft-multiplane-1.png",
+      "review-frames/shotcraft-multiplane-2.png",
+      "review-frames/shotcraft-multiplane-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:needle-sweep-selftest",
+    "path": "shotcraft/needle-sweep-selftest.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 405805,
+    "sha256": "de52a58ae2a45b863c04b0cdb3df2841ade0c1fd9ec62836055d3f3cff8e108c",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-needle-sweep-selftest-0.png",
+      "review-frames/shotcraft-needle-sweep-selftest-1.png",
+      "review-frames/shotcraft-needle-sweep-selftest-2.png",
+      "review-frames/shotcraft-needle-sweep-selftest-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:neon-frame-forerun",
+    "path": "shotcraft/neon-frame-forerun.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 711599,
+    "sha256": "175aca47e1bc4fd27a28d8e6964f7a25815fae3495552a67cc06be245d880820",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-neon-frame-forerun-0.png",
+      "review-frames/shotcraft-neon-frame-forerun-1.png",
+      "review-frames/shotcraft-neon-frame-forerun-2.png",
+      "review-frames/shotcraft-neon-frame-forerun-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:neon-frame-orbit-drop",
+    "path": "shotcraft/neon-frame-orbit-drop.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 921287,
+    "sha256": "5c2b939493e8142d4c8032474363f4ec126fc9f5fd4d81b88a381320e920ddd0",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-neon-frame-orbit-drop-0.png",
+      "review-frames/shotcraft-neon-frame-orbit-drop-1.png",
+      "review-frames/shotcraft-neon-frame-orbit-drop-2.png",
+      "review-frames/shotcraft-neon-frame-orbit-drop-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:neon-triple-marquee",
+    "path": "shotcraft/neon-triple-marquee.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1325398,
+    "sha256": "6c9986788f3bab34c48fa4e948ef9f5a12361c4ddbfb629cf6d14b8467b6c06f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-neon-triple-marquee-0.png",
+      "review-frames/shotcraft-neon-triple-marquee-1.png",
+      "review-frames/shotcraft-neon-triple-marquee-2.png",
+      "review-frames/shotcraft-neon-triple-marquee-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:orb-flyline-relay",
+    "path": "shotcraft/orb-flyline-relay.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 814457,
+    "sha256": "385565dd971f89a73711d0a361c31e93738890a1fa14fbbbef583e45ae09d1f6",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.546667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-orb-flyline-relay-0.png",
+      "review-frames/shotcraft-orb-flyline-relay-1.png",
+      "review-frames/shotcraft-orb-flyline-relay-2.png",
+      "review-frames/shotcraft-orb-flyline-relay-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:orbit-ring-title-open",
+    "path": "shotcraft/orbit-ring-title-open.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 887999,
+    "sha256": "ee0cacddf0b942519db0b765553259f4df363e013196afa1a4d087a6418b788f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-orbit-ring-title-open-0.png",
+      "review-frames/shotcraft-orbit-ring-title-open-1.png",
+      "review-frames/shotcraft-orbit-ring-title-open-2.png",
+      "review-frames/shotcraft-orbit-ring-title-open-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:oscilloscope-stream",
+    "path": "shotcraft/oscilloscope-stream.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 795094,
+    "sha256": "67c913410810f83565e3fced2146c3e78f0de7585d8d45061eea33e31450bf8e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.546667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-oscilloscope-stream-0.png",
+      "review-frames/shotcraft-oscilloscope-stream-1.png",
+      "review-frames/shotcraft-oscilloscope-stream-2.png",
+      "review-frames/shotcraft-oscilloscope-stream-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:outline-word-fill",
+    "path": "shotcraft/outline-word-fill.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 440135,
+    "sha256": "6278d45a06a1b375a451f80e8a13d60e669aef6e1685c8e20bb968094db6bc89",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.050667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-outline-word-fill-0.png",
+      "review-frames/shotcraft-outline-word-fill-1.png",
+      "review-frames/shotcraft-outline-word-fill-2.png",
+      "review-frames/shotcraft-outline-word-fill-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:outro-group-photo-launch",
+    "path": "shotcraft/outro-group-photo-launch.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 662064,
+    "sha256": "90f24f893318e4a00d031ca1f6b7f7a40c6e43d245c26624437ccab58387d046",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.885333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-outro-group-photo-launch-0.png",
+      "review-frames/shotcraft-outro-group-photo-launch-1.png",
+      "review-frames/shotcraft-outro-group-photo-launch-2.png",
+      "review-frames/shotcraft-outro-group-photo-launch-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:overhead-tabletop-drop",
+    "path": "shotcraft/overhead-tabletop-drop.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 988323,
+    "sha256": "e0885fe20a0b7e3a78becd8e519bad8193da4e706baea53d7e9a5118ff503964",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-overhead-tabletop-drop-0.png",
+      "review-frames/shotcraft-overhead-tabletop-drop-1.png",
+      "review-frames/shotcraft-overhead-tabletop-drop-2.png",
+      "review-frames/shotcraft-overhead-tabletop-drop-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:page-waterfall-wall",
+    "path": "shotcraft/page-waterfall-wall.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1239265,
+    "sha256": "495b895171401012525d9b9b17fc0088ec0233b1949ab8755c83d209caaf8fcd",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-page-waterfall-wall-0.png",
+      "review-frames/shotcraft-page-waterfall-wall-1.png",
+      "review-frames/shotcraft-page-waterfall-wall-2.png",
+      "review-frames/shotcraft-page-waterfall-wall-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:palette-theme-ripple",
+    "path": "shotcraft/palette-theme-ripple.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1076861,
+    "sha256": "c9c478ea469d569351a426f68167083269cd80f62116ad2496479267fc5f688a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.248,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-palette-theme-ripple-0.png",
+      "review-frames/shotcraft-palette-theme-ripple-1.png",
+      "review-frames/shotcraft-palette-theme-ripple-2.png",
+      "review-frames/shotcraft-palette-theme-ripple-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:panel-to-canvas",
+    "path": "shotcraft/panel-to-canvas.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 792913,
+    "sha256": "8e2065f9a8db08428f4508a39ff2533b28ec418f5c75a7715fb39a6564423f31",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-panel-to-canvas-0.png",
+      "review-frames/shotcraft-panel-to-canvas-1.png",
+      "review-frames/shotcraft-panel-to-canvas-2.png",
+      "review-frames/shotcraft-panel-to-canvas-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:paparazzi-flash",
+    "path": "shotcraft/paparazzi-flash.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 646154,
+    "sha256": "3e86cccb39845de33626c91f66035877e03c9db30e035cf4923cb1ce89b051ab",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-paparazzi-flash-0.png",
+      "review-frames/shotcraft-paparazzi-flash-1.png",
+      "review-frames/shotcraft-paparazzi-flash-2.png",
+      "review-frames/shotcraft-paparazzi-flash-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:paper-title-card",
+    "path": "shotcraft/paper-title-card.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 138273,
+    "sha256": "faeb007bf732a067fcae3e3fae5862e0850d567109a9a4ff91c57a446254f5b8",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 1.877333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-paper-title-card-0.png",
+      "review-frames/shotcraft-paper-title-card-1.png",
+      "review-frames/shotcraft-paper-title-card-2.png",
+      "review-frames/shotcraft-paper-title-card-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:picker-carousel-feature-cycle",
+    "path": "shotcraft/picker-carousel-feature-cycle.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 308020,
+    "sha256": "b2e909c5e69bef73a8fcd8265fdfb218cf3a39cd802dfcdd70389a8d273ada82",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.648,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-picker-carousel-feature-cycle-0.png",
+      "review-frames/shotcraft-picker-carousel-feature-cycle-1.png",
+      "review-frames/shotcraft-picker-carousel-feature-cycle-2.png",
+      "review-frames/shotcraft-picker-carousel-feature-cycle-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:pill-chip-slot-cycle-handled",
+    "path": "shotcraft/pill-chip-slot-cycle-handled.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 299133,
+    "sha256": "0909afc90116e2aef5a4ac878ba6afb718ebcf43f7c5bfe8c0c82415c080aadf",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-pill-chip-slot-cycle-handled-0.png",
+      "review-frames/shotcraft-pill-chip-slot-cycle-handled-1.png",
+      "review-frames/shotcraft-pill-chip-slot-cycle-handled-2.png",
+      "review-frames/shotcraft-pill-chip-slot-cycle-handled-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:pill-slot-cycle",
+    "path": "shotcraft/pill-slot-cycle.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 424299,
+    "sha256": "e041fb22184fad7e8391a646ec910d739e1a50a76bb44cc2e8cbfc507916eccf",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 6.72,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-pill-slot-cycle-0.png",
+      "review-frames/shotcraft-pill-slot-cycle-1.png",
+      "review-frames/shotcraft-pill-slot-cycle-2.png",
+      "review-frames/shotcraft-pill-slot-cycle-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:product-card-progressive-assemble",
+    "path": "shotcraft/product-card-progressive-assemble.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 550772,
+    "sha256": "199f0df0fff7fb64a8af6cb802934d4d9822d0c6b0263c6cd25d6c0b18268e39",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.781333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-product-card-progressive-assemble-0.png",
+      "review-frames/shotcraft-product-card-progressive-assemble-1.png",
+      "review-frames/shotcraft-product-card-progressive-assemble-2.png",
+      "review-frames/shotcraft-product-card-progressive-assemble-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:pull-back-isolation",
+    "path": "shotcraft/pull-back-isolation.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 728955,
+    "sha256": "d21219a26380615732a610594e3533ca3cfd56739fcd308112ef3f8a7bd87aad",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-pull-back-isolation-0.png",
+      "review-frames/shotcraft-pull-back-isolation-1.png",
+      "review-frames/shotcraft-pull-back-isolation-2.png",
+      "review-frames/shotcraft-pull-back-isolation-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:quad-split-parallel-scenes",
+    "path": "shotcraft/quad-split-parallel-scenes.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 378074,
+    "sha256": "75a0f074bb35486ac5284920cf35d19ec37c26bbe86c886762777d4305fe4541",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.050667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-quad-split-parallel-scenes-0.png",
+      "review-frames/shotcraft-quad-split-parallel-scenes-1.png",
+      "review-frames/shotcraft-quad-split-parallel-scenes-2.png",
+      "review-frames/shotcraft-quad-split-parallel-scenes-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:radial-ripple-phone-chips",
+    "path": "shotcraft/radial-ripple-phone-chips.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 775481,
+    "sha256": "9fc5a76770d30b3335383aead2977e9e36f0e9011631e007aed1457dc9f8d26a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.653333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-radial-ripple-phone-chips-0.png",
+      "review-frames/shotcraft-radial-ripple-phone-chips-1.png",
+      "review-frames/shotcraft-radial-ripple-phone-chips-2.png",
+      "review-frames/shotcraft-radial-ripple-phone-chips-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:radial-wave",
+    "path": "shotcraft/radial-wave.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 507452,
+    "sha256": "c68500ac71f29bb14e1e6a096f0923469151d9512e0ccd0655e844eaa0b2e88b",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.861333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-radial-wave-0.png",
+      "review-frames/shotcraft-radial-wave-1.png",
+      "review-frames/shotcraft-radial-wave-2.png",
+      "review-frames/shotcraft-radial-wave-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:research-card-stack-scroll",
+    "path": "shotcraft/research-card-stack-scroll.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 708153,
+    "sha256": "7dd7a59febf530a98d86c904c0d26337ac46cd5993baeaa0b78b4420f2a4d9ed",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.842667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-research-card-stack-scroll-0.png",
+      "review-frames/shotcraft-research-card-stack-scroll-1.png",
+      "review-frames/shotcraft-research-card-stack-scroll-2.png",
+      "review-frames/shotcraft-research-card-stack-scroll-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:reticle-lock-on",
+    "path": "shotcraft/reticle-lock-on.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 601409,
+    "sha256": "8b4495a38519db719b23fb5b76eb526f2a821a2c2e9f026885728f7319c1069a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.050667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-reticle-lock-on-0.png",
+      "review-frames/shotcraft-reticle-lock-on-1.png",
+      "review-frames/shotcraft-reticle-lock-on-2.png",
+      "review-frames/shotcraft-reticle-lock-on-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:row-embed",
+    "path": "shotcraft/row-embed.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 455420,
+    "sha256": "e886c6a5c794686b32edcfb9ecec7b491685e81bbd54352a40f22e9767deb0a0",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 2.325333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-row-embed-0.png",
+      "review-frames/shotcraft-row-embed-1.png",
+      "review-frames/shotcraft-row-embed-2.png",
+      "review-frames/shotcraft-row-embed-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:sakuga-timing-shift",
+    "path": "shotcraft/sakuga-timing-shift.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 810389,
+    "sha256": "e8db60f325109f6218f1e9d22fa472ef509fb0b20564f472dd123716d1356dd3",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-sakuga-timing-shift-0.png",
+      "review-frames/shotcraft-sakuga-timing-shift-1.png",
+      "review-frames/shotcraft-sakuga-timing-shift-2.png",
+      "review-frames/shotcraft-sakuga-timing-shift-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:scan-bracket-sweep",
+    "path": "shotcraft/scan-bracket-sweep.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 460093,
+    "sha256": "f0b801ceece794d3e1cd2d371522dbe3f563099b9dce0122ae4d1a3fe943a628",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-scan-bracket-sweep-0.png",
+      "review-frames/shotcraft-scan-bracket-sweep-1.png",
+      "review-frames/shotcraft-scan-bracket-sweep-2.png",
+      "review-frames/shotcraft-scan-bracket-sweep-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:scanline-annotate-focus",
+    "path": "shotcraft/scanline-annotate-focus.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 933216,
+    "sha256": "67e7ef12072f8361a66eb5fb87e6e74a71dfceb1fb59e34fe4e128dc42a2ef09",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-scanline-annotate-focus-0.png",
+      "review-frames/shotcraft-scanline-annotate-focus-1.png",
+      "review-frames/shotcraft-scanline-annotate-focus-2.png",
+      "review-frames/shotcraft-scanline-annotate-focus-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:scanline-assemble-flyin",
+    "path": "shotcraft/scanline-assemble-flyin.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1165765,
+    "sha256": "ff5a7a35adc54ec8c089e06c05da390289f227164029f7f78c5b1095113d45b9",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.248,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-scanline-assemble-flyin-0.png",
+      "review-frames/shotcraft-scanline-assemble-flyin-1.png",
+      "review-frames/shotcraft-scanline-assemble-flyin-2.png",
+      "review-frames/shotcraft-scanline-assemble-flyin-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:score-slam",
+    "path": "shotcraft/score-slam.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 577485,
+    "sha256": "cb1d4c21a4c5a879bfffb5f5cb8d3a57aa5ee510c58dedfbb4fea52d537dbecd",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.544,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-score-slam-0.png",
+      "review-frames/shotcraft-score-slam-1.png",
+      "review-frames/shotcraft-score-slam-2.png",
+      "review-frames/shotcraft-score-slam-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:segmented-thumb-hero",
+    "path": "shotcraft/segmented-thumb-hero.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 229909,
+    "sha256": "9bff2e1063dc382dd11f319b5f5cdf757eeed436d95d508369ad3ae8b50a403a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.712,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-segmented-thumb-hero-0.png",
+      "review-frames/shotcraft-segmented-thumb-hero-1.png",
+      "review-frames/shotcraft-segmented-thumb-hero-2.png",
+      "review-frames/shotcraft-segmented-thumb-hero-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:sheen-sweep",
+    "path": "shotcraft/sheen-sweep.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 557545,
+    "sha256": "dadeeb3af7ca5d77861311ad011f40be71d1ceb66936daf1b1f6aab38336e774",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-sheen-sweep-0.png",
+      "review-frames/shotcraft-sheen-sweep-1.png",
+      "review-frames/shotcraft-sheen-sweep-2.png",
+      "review-frames/shotcraft-sheen-sweep-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:slide-spotlight-pan",
+    "path": "shotcraft/slide-spotlight-pan.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 389352,
+    "sha256": "8768f8dfabbd1af984458158646974367c341fee0504320f99f712005620bf44",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.458667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-slide-spotlight-pan-0.png",
+      "review-frames/shotcraft-slide-spotlight-pan-1.png",
+      "review-frames/shotcraft-slide-spotlight-pan-2.png",
+      "review-frames/shotcraft-slide-spotlight-pan-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:split-text-stagger",
+    "path": "shotcraft/split-text-stagger.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 235772,
+    "sha256": "cbca9837c247553265bc3fcea5ba7ea251bd52804626d4e6ad3481dd17579869",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.394667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-split-text-stagger-0.png",
+      "review-frames/shotcraft-split-text-stagger-1.png",
+      "review-frames/shotcraft-split-text-stagger-2.png",
+      "review-frames/shotcraft-split-text-stagger-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:spotlight-hero-card",
+    "path": "shotcraft/spotlight-hero-card.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 963548,
+    "sha256": "428d8871b14f0bfe5765cfb790d971b63219889bf2b48b1adc0cf7665e44297e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.781333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-spotlight-hero-card-0.png",
+      "review-frames/shotcraft-spotlight-hero-card-1.png",
+      "review-frames/shotcraft-spotlight-hero-card-2.png",
+      "review-frames/shotcraft-spotlight-hero-card-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:spotlight-sweep",
+    "path": "shotcraft/spotlight-sweep.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 666599,
+    "sha256": "98e249a5c6a962e6a98b8563b1d84dc2a62a4eb84d88c2d850bcfc3d73044e11",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.717333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-spotlight-sweep-0.png",
+      "review-frames/shotcraft-spotlight-sweep-1.png",
+      "review-frames/shotcraft-spotlight-sweep-2.png",
+      "review-frames/shotcraft-spotlight-sweep-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:steep-tilt-glide",
+    "path": "shotcraft/steep-tilt-glide.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 702362,
+    "sha256": "e5c44c35bd22b61a4baf64656d5bf0cef95dd48c13f63226c11ee394d6798209",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-steep-tilt-glide-0.png",
+      "review-frames/shotcraft-steep-tilt-glide-1.png",
+      "review-frames/shotcraft-steep-tilt-glide-2.png",
+      "review-frames/shotcraft-steep-tilt-glide-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:stroke-segment-build",
+    "path": "shotcraft/stroke-segment-build.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 486006,
+    "sha256": "f888a82623a0d9ad1ef779b79a99959545399ea4997303e47900aed73845840f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.546667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-stroke-segment-build-0.png",
+      "review-frames/shotcraft-stroke-segment-build-1.png",
+      "review-frames/shotcraft-stroke-segment-build-2.png",
+      "review-frames/shotcraft-stroke-segment-build-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:tape-scroll-fixed-pointer",
+    "path": "shotcraft/tape-scroll-fixed-pointer.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 466381,
+    "sha256": "57bac43eb3bde8275dea50e6ee5bd37af73e78d7717467b1f50521c55a9a8fee",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-tape-scroll-fixed-pointer-0.png",
+      "review-frames/shotcraft-tape-scroll-fixed-pointer-1.png",
+      "review-frames/shotcraft-tape-scroll-fixed-pointer-2.png",
+      "review-frames/shotcraft-tape-scroll-fixed-pointer-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:terminal-3d",
+    "path": "shotcraft/terminal-3d.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1029872,
+    "sha256": "9d138629a3382587f020a0b2701096f9526aec7d04a5aee8ef9b2c17ef6379b1",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 8.256,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-terminal-3d-0.png",
+      "review-frames/shotcraft-terminal-3d-1.png",
+      "review-frames/shotcraft-terminal-3d-2.png",
+      "review-frames/shotcraft-terminal-3d-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:text-as-mask",
+    "path": "shotcraft/text-as-mask.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 618970,
+    "sha256": "415fbd0335198127d96939e27a5a139ea8b0996d323a5c7b3bc9ce2f0404c0c2",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.546667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-text-as-mask-0.png",
+      "review-frames/shotcraft-text-as-mask-1.png",
+      "review-frames/shotcraft-text-as-mask-2.png",
+      "review-frames/shotcraft-text-as-mask-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:text-column-converge",
+    "path": "shotcraft/text-column-converge.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 364365,
+    "sha256": "583c2f8e4142777174634ef88b20bc9846c15f2ddd2447a7b3fc3eaf31b28da6",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 6.058667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-text-column-converge-0.png",
+      "review-frames/shotcraft-text-column-converge-1.png",
+      "review-frames/shotcraft-text-column-converge-2.png",
+      "review-frames/shotcraft-text-column-converge-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:text-on-path",
+    "path": "shotcraft/text-on-path.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 678579,
+    "sha256": "59715648c83a4725c2c0d1b16f2c92d0e36913c46869303b6fda8f36b33da7f5",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.376,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-text-on-path-0.png",
+      "review-frames/shotcraft-text-on-path-1.png",
+      "review-frames/shotcraft-text-on-path-2.png",
+      "review-frames/shotcraft-text-on-path-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:theme-sweep-toggle",
+    "path": "shotcraft/theme-sweep-toggle.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 943607,
+    "sha256": "1eb323064863716184eb226d6f4e12918003550a4146b1a67fc7a9e639e3485c",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-theme-sweep-toggle-0.png",
+      "review-frames/shotcraft-theme-sweep-toggle-1.png",
+      "review-frames/shotcraft-theme-sweep-toggle-2.png",
+      "review-frames/shotcraft-theme-sweep-toggle-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:tilt-reveal",
+    "path": "shotcraft/tilt-reveal.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 584980,
+    "sha256": "c3931ca86829dfe710a19fbbd6b6d848fcea3d475548cd3298351fa8d92ff316",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-tilt-reveal-0.png",
+      "review-frames/shotcraft-tilt-reveal-1.png",
+      "review-frames/shotcraft-tilt-reveal-2.png",
+      "review-frames/shotcraft-tilt-reveal-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:timeline-travel",
+    "path": "shotcraft/timeline-travel.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 423369,
+    "sha256": "e3ae87018d38c9dd0f21ef401490aa3441961f93300b7d346c5329082e8d5a92",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.376,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-timeline-travel-0.png",
+      "review-frames/shotcraft-timeline-travel-1.png",
+      "review-frames/shotcraft-timeline-travel-2.png",
+      "review-frames/shotcraft-timeline-travel-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:title-demote-to-label",
+    "path": "shotcraft/title-demote-to-label.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 760216,
+    "sha256": "de803419fbf8987470eaddc14b2af5e011151a5c2ded112268e96ad0c6b99cfd",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 8.256,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-title-demote-to-label-0.png",
+      "review-frames/shotcraft-title-demote-to-label-1.png",
+      "review-frames/shotcraft-title-demote-to-label-2.png",
+      "review-frames/shotcraft-title-demote-to-label-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:trailer-bumper",
+    "path": "shotcraft/trailer-bumper.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 482192,
+    "sha256": "693c4ba3567a719e68e6d83f7bb41a188fde214dea96a8a1d7d4f40ed044f177",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.714667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-trailer-bumper-0.png",
+      "review-frames/shotcraft-trailer-bumper-1.png",
+      "review-frames/shotcraft-trailer-bumper-2.png",
+      "review-frames/shotcraft-trailer-bumper-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:type-and-filter",
+    "path": "shotcraft/type-and-filter.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 367087,
+    "sha256": "3c37cd05309957d3e7ddbb974c68f85200223fd4edd97b07aabddfc79ba11a6e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 2.496,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-type-and-filter-0.png",
+      "review-frames/shotcraft-type-and-filter-1.png",
+      "review-frames/shotcraft-type-and-filter-2.png",
+      "review-frames/shotcraft-type-and-filter-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:ui-strip-away-outro",
+    "path": "shotcraft/ui-strip-away-outro.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 405113,
+    "sha256": "e99bdc9370486b1956f878838171369850e0571ed0aa09210fd4ee1775c437af",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.842667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-ui-strip-away-outro-0.png",
+      "review-frames/shotcraft-ui-strip-away-outro-1.png",
+      "review-frames/shotcraft-ui-strip-away-outro-2.png",
+      "review-frames/shotcraft-ui-strip-away-outro-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:unit-dot-swarm-regroup",
+    "path": "shotcraft/unit-dot-swarm-regroup.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 1084030,
+    "sha256": "320da04c22ecaf41e2062ee915a0f4c95eada41682a3790a3c3738014f3146f4",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 6.442667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-unit-dot-swarm-regroup-0.png",
+      "review-frames/shotcraft-unit-dot-swarm-regroup-1.png",
+      "review-frames/shotcraft-unit-dot-swarm-regroup-2.png",
+      "review-frames/shotcraft-unit-dot-swarm-regroup-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:value-stagger-gradient",
+    "path": "shotcraft/value-stagger-gradient.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 436440,
+    "sha256": "639e2be13575473d41a5367c71d6183b7106beab9765d6d91f0681202b0da3ed",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-value-stagger-gradient-0.png",
+      "review-frames/shotcraft-value-stagger-gradient-1.png",
+      "review-frames/shotcraft-value-stagger-gradient-2.png",
+      "review-frames/shotcraft-value-stagger-gradient-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:versus-slam",
+    "path": "shotcraft/versus-slam.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 584266,
+    "sha256": "db94be5087061567a1af2eec15fc06b7518e955b65f798705c8f4f50defd87be",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 3.562667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-versus-slam-0.png",
+      "review-frames/shotcraft-versus-slam-1.png",
+      "review-frames/shotcraft-versus-slam-2.png",
+      "review-frames/shotcraft-versus-slam-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:vertical-word-roll-blur-cycle",
+    "path": "shotcraft/vertical-word-roll-blur-cycle.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 321652,
+    "sha256": "14efb635172f06470ca364c673d0c906ecf2b4f3cfa29740e45dc5ea9370fd9a",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-vertical-word-roll-blur-cycle-0.png",
+      "review-frames/shotcraft-vertical-word-roll-blur-cycle-1.png",
+      "review-frames/shotcraft-vertical-word-roll-blur-cycle-2.png",
+      "review-frames/shotcraft-vertical-word-roll-blur-cycle-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:voice-waveform-live",
+    "path": "shotcraft/voice-waveform-live.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 552647,
+    "sha256": "2572335551b4e4c0b2ae9ae10998c889ed33b5e1994016a2a700ff612f074582",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.781333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-voice-waveform-live-0.png",
+      "review-frames/shotcraft-voice-waveform-live-1.png",
+      "review-frames/shotcraft-voice-waveform-live-2.png",
+      "review-frames/shotcraft-voice-waveform-live-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:whip-pan",
+    "path": "shotcraft/whip-pan.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 526202,
+    "sha256": "f97993fb7c66640bb97e96073b0ccd87c996a206d84f6359a9eff33baa2b6ee4",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.394667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-whip-pan-0.png",
+      "review-frames/shotcraft-whip-pan-1.png",
+      "review-frames/shotcraft-whip-pan-2.png",
+      "review-frames/shotcraft-whip-pan-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:white-flash-logo-simplify-cut",
+    "path": "shotcraft/white-flash-logo-simplify-cut.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 412114,
+    "sha256": "12d1f1182fad8e902c66ed699515bf5636b5c8a93e18f9341e31f7f741377a62",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 4.053333,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-white-flash-logo-simplify-cut-0.png",
+      "review-frames/shotcraft-white-flash-logo-simplify-cut-1.png",
+      "review-frames/shotcraft-white-flash-logo-simplify-cut-2.png",
+      "review-frames/shotcraft-white-flash-logo-simplify-cut-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:wireframe-draw-on",
+    "path": "shotcraft/wireframe-draw-on.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 446045,
+    "sha256": "0fc672529f4d31794e24ca4708108f4e435e1f932a2b56aa3457a8bb0b6aab6f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 5.056,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-wireframe-draw-on-0.png",
+      "review-frames/shotcraft-wireframe-draw-on-1.png",
+      "review-frames/shotcraft-wireframe-draw-on-2.png",
+      "review-frames/shotcraft-wireframe-draw-on-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:word-relay-filmstrip",
+    "path": "shotcraft/word-relay-filmstrip.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 836709,
+    "sha256": "2de938bfb3b30485c66f427a0545f1849d584adadedfec717a8925aa81b003f5",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 6.058667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-word-relay-filmstrip-0.png",
+      "review-frames/shotcraft-word-relay-filmstrip-1.png",
+      "review-frames/shotcraft-word-relay-filmstrip-2.png",
+      "review-frames/shotcraft-word-relay-filmstrip-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "shotcraft:word-relay-geometry",
+    "path": "shotcraft/word-relay-geometry.mp4",
+    "kind": "native-recipe-render",
+    "bytes": 694054,
+    "sha256": "f4671c64bb380d9e3b8bbc77dbc253e712de5dbd680a6dc3253176a9e627da71",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 6.058667,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/shotcraft-word-relay-geometry-0.png",
+      "review-frames/shotcraft-word-relay-geometry-1.png",
+      "review-frames/shotcraft-word-relay-geometry-2.png",
+      "review-frames/shotcraft-word-relay-geometry-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A1-dark",
+    "path": "videos/stickman/A1-dark.mp4",
+    "kind": "model-render",
+    "bytes": 451170,
+    "sha256": "cba1c39f49f5e8d18906bea86d3a9504ce657e24aa1f27b9a05aedee2f0bfae8",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A1-dark-0.png",
+      "review-frames/stickman-A1-dark-1.png",
+      "review-frames/stickman-A1-dark-2.png",
+      "review-frames/stickman-A1-dark-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A1-light",
+    "path": "videos/stickman/A1-light.mp4",
+    "kind": "model-render",
+    "bytes": 418593,
+    "sha256": "bd17ad5496ff65a9820bfc004e4dec88145fc2cd989f136ebe4db6cebfab8c6f",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A1-light-0.png",
+      "review-frames/stickman-A1-light-1.png",
+      "review-frames/stickman-A1-light-2.png",
+      "review-frames/stickman-A1-light-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A1",
+    "path": "videos/stickman/A1.mp4",
+    "kind": "model-render",
+    "bytes": 267921,
+    "sha256": "f94c3b61112916ad20a5a4a625cff503bccbd8e35fb4595f8d3591458b197422",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A1-0.png",
+      "review-frames/stickman-A1-1.png",
+      "review-frames/stickman-A1-2.png",
+      "review-frames/stickman-A1-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A2",
+    "path": "videos/stickman/A2.mp4",
+    "kind": "model-render",
+    "bytes": 1054442,
+    "sha256": "37af5f43e1de6dbcce2886baa90c8b4fcb7c90f42015671218e2b77e799e9120",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A2-0.png",
+      "review-frames/stickman-A2-1.png",
+      "review-frames/stickman-A2-2.png",
+      "review-frames/stickman-A2-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A2A",
+    "path": "videos/stickman/A2A.mp4",
+    "kind": "model-render",
+    "bytes": 563810,
+    "sha256": "2e8f498bcb5a2546d672970028842fab72bf516dde0b266dc16737cf162ccdec",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A2A-0.png",
+      "review-frames/stickman-A2A-1.png",
+      "review-frames/stickman-A2A-2.png",
+      "review-frames/stickman-A2A-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A2B",
+    "path": "videos/stickman/A2B.mp4",
+    "kind": "model-render",
+    "bytes": 977896,
+    "sha256": "cab4325317ea65eafe6afaa7e70baf39021c5ca0a57b42472bba016e7cc71d8d",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A2B-0.png",
+      "review-frames/stickman-A2B-1.png",
+      "review-frames/stickman-A2B-2.png",
+      "review-frames/stickman-A2B-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A3",
+    "path": "videos/stickman/A3.mp4",
+    "kind": "model-render",
+    "bytes": 1270509,
+    "sha256": "61852663b98606a9fe44d594129b1a62f8368b2304377a6254fe83f7baf2a38b",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A3-0.png",
+      "review-frames/stickman-A3-1.png",
+      "review-frames/stickman-A3-2.png",
+      "review-frames/stickman-A3-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A4",
+    "path": "videos/stickman/A4.mp4",
+    "kind": "model-render",
+    "bytes": 937111,
+    "sha256": "0c84932f968e14fde3f5b733d11e2d9d2b50d09e55094fd1cef3b8d8b0968475",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A4-0.png",
+      "review-frames/stickman-A4-1.png",
+      "review-frames/stickman-A4-2.png",
+      "review-frames/stickman-A4-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A5",
+    "path": "videos/stickman/A5.mp4",
+    "kind": "model-render",
+    "bytes": 1096136,
+    "sha256": "c115eb7c31787929c4819745c0bb8ff2ff65cec7f4ac417961c3fcdb4367398d",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A5-0.png",
+      "review-frames/stickman-A5-1.png",
+      "review-frames/stickman-A5-2.png",
+      "review-frames/stickman-A5-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A6",
+    "path": "videos/stickman/A6.mp4",
+    "kind": "model-render",
+    "bytes": 772890,
+    "sha256": "f18c7f68e6193573b7f9c4c4698a2569ae51e006897d3687fae036ed38e4cb03",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A6-0.png",
+      "review-frames/stickman-A6-1.png",
+      "review-frames/stickman-A6-2.png",
+      "review-frames/stickman-A6-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A7",
+    "path": "videos/stickman/A7.mp4",
+    "kind": "model-render",
+    "bytes": 1109426,
+    "sha256": "bbf55da726149bca41590964de1087747d01025b70142b472467e03bc30013cb",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A7-0.png",
+      "review-frames/stickman-A7-1.png",
+      "review-frames/stickman-A7-2.png",
+      "review-frames/stickman-A7-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A8",
+    "path": "videos/stickman/A8.mp4",
+    "kind": "model-render",
+    "bytes": 1177811,
+    "sha256": "4b64bb61089a82ebe622622f7f13172938d7bd20a78df5fd5324f604019e791e",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A8-0.png",
+      "review-frames/stickman-A8-1.png",
+      "review-frames/stickman-A8-2.png",
+      "review-frames/stickman-A8-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:A9",
+    "path": "videos/stickman/A9.mp4",
+    "kind": "model-render",
+    "bytes": 899067,
+    "sha256": "8f3dca27b32f8af4e258fb1f688c91d097e75b9aab2ed1e8f8f22410fc7e1457",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.041667,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-A9-0.png",
+      "review-frames/stickman-A9-1.png",
+      "review-frames/stickman-A9-2.png",
+      "review-frames/stickman-A9-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:B1",
+    "path": "videos/stickman/B1.mp4",
+    "kind": "native-code-render",
+    "bytes": 1002095,
+    "sha256": "5bca5dda14b021dbdd119a2301d98ca97526cf6f0b177224c64d75fdceff619e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.00059547675854,
+    "duration": 16.4,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/stickman-B1-0.png",
+      "review-frames/stickman-B1-1.png",
+      "review-frames/stickman-B1-2.png",
+      "review-frames/stickman-B1-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:B2",
+    "path": "videos/stickman/B2.mp4",
+    "kind": "native-compositor-study",
+    "bytes": 298731,
+    "sha256": "7d76b8ac09da8b3b5f45c3b6c9a4de8f122a76f14e772688cdfb8d3221321348",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 8.0,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-B2-0.png",
+      "review-frames/stickman-B2-1.png",
+      "review-frames/stickman-B2-2.png",
+      "review-frames/stickman-B2-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:B3",
+    "path": "videos/stickman/B3.mp4",
+    "kind": "native-compositor-study",
+    "bytes": 128053,
+    "sha256": "592f4f74a6cb7c735f143383a81d7f3891f7619e3b2da423ead758b64e0d1dcf",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 8.0,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-B3-0.png",
+      "review-frames/stickman-B3-1.png",
+      "review-frames/stickman-B3-2.png",
+      "review-frames/stickman-B3-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:B4",
+    "path": "videos/stickman/B4.mp4",
+    "kind": "native-compositor-study",
+    "bytes": 233479,
+    "sha256": "8d68a261f54dd1b6b76f38bb3c6842433e95726e05a2471e7fccf0a9c28fa855",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 8.0,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-B4-0.png",
+      "review-frames/stickman-B4-1.png",
+      "review-frames/stickman-B4-2.png",
+      "review-frames/stickman-B4-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:B5",
+    "path": "videos/stickman/B5.mp4",
+    "kind": "native-example-replay",
+    "bytes": 568010,
+    "sha256": "9ff1f4ed4a6f1297c7c0aa45399e4f3476041da0c25d843d33d8b9807d7d3fcb",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "duration": 10.0,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-B5-0.png",
+      "review-frames/stickman-B5-1.png",
+      "review-frames/stickman-B5-2.png",
+      "review-frames/stickman-B5-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:B6",
+    "path": "videos/stickman/B6.mp4",
+    "kind": "native-example-replay",
+    "bytes": 2816202,
+    "sha256": "c9a8686fa4e4cf22912151e292be41155a94d905d6bb1b3883cd6211a8fed8be",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 7.5,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/stickman-B6-0.png",
+      "review-frames/stickman-B6-1.png",
+      "review-frames/stickman-B6-2.png",
+      "review-frames/stickman-B6-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:B7",
+    "path": "videos/stickman/B7.mp4",
+    "kind": "native-code-render",
+    "bytes": 42018,
+    "sha256": "9643a7325b9dbd1dfbc112f9db3b50f66005903bbe9c5498bd8c02c697631314",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 8.0,
+    "full_decode": "pass",
+    "audio": false,
+    "review_frames": [
+      "review-frames/stickman-B7-0.png",
+      "review-frames/stickman-B7-1.png",
+      "review-frames/stickman-B7-2.png",
+      "review-frames/stickman-B7-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  },
+  {
+    "id": "stickman:B8",
+    "path": "videos/stickman/B8.mp4",
+    "kind": "native-example-replay",
+    "bytes": 3121091,
+    "sha256": "e33e6696bdfaca3a97903721fe901968e100edbae93d3a8d97046541548e12bc",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 8.0,
+    "full_decode": "pass",
+    "audio": true,
+    "review_frames": [
+      "review-frames/stickman-B8-0.png",
+      "review-frames/stickman-B8-1.png",
+      "review-frames/stickman-B8-2.png",
+      "review-frames/stickman-B8-3.png"
+    ],
+    "creative_review": "sampled frames; full creative acceptance not automatically inferred"
+  }
+]
