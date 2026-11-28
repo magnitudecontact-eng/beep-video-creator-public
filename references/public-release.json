@@ -6,6 +6,8 @@
     "sha256": "395c9cf00493021e813c1a966b0f18df1c00141d9f1ef8744f933615298280a1",
     "url": null
   },
-  "public_source_publication": "awaiting explicit owner approval; supply the complete archive with --source-archive",
-  "gallery": "https://magnitudecontact-eng.github.io/beep-video-styles/"
+  "public_source_publication": "Complete production bundle supplied separately; existing compatible installations are reused.",
+  "gallery": "https://magnitudecontact-eng.github.io/beep-video-styles/",
+  "skill_version": "4.5.0",
+  "library_version": "4.4.0"
 }

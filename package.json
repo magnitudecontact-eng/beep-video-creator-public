@@ -1,0 +1,13 @@
+{
+  "name": "beep-gallery-quality",
+  "private": true,
+  "version": "4.5.0",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/gallery-ui.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.63.0",
+    "@axe-core/playwright": "4.14.1"
+  }
+}

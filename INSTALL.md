@@ -1,13 +1,16 @@
-# Small installer and complete production files
+# Installation and updates
 
-The small installer is under 20 MB and provides the live gallery, Motion Prompt and source verification/setup helpers. Complete production source publication is awaiting explicit approval. Until then, obtain the complete v4.4 owner-supplied skill and run:
+The small skill includes the live gallery, Motion Prompt, reusable gallery UI source, motion tokens, quality references and objective video checks. The complete engine payload is supplied separately and verified with checksums.
 
-```
+On an existing machine, run Python 3 with scripts/bootstrap.py --deep --doctor. Compatible v4.4.x and later v4 engines are reused. Skill/UI quality version 4.5 does not require reinstalling unchanged video engines, models or projects.
+
+On another machine with Python and running Docker, supply the complete production archive:
+~~~
 python scripts/bootstrap.py DEST --source-archive COMPLETE.skill --deep --install-container --doctor
-```
+~~~
 
-Python 3 and a running Docker Engine/Desktop are host prerequisites on macOS, Windows and Linux. Video engines, browsers, FFmpeg, Blender, local models and packages are installed inside Linux Docker. Public downloads need internet and substantial disk space (allow 25 GB or more). Optional external generation/voice services need each recipient's own account. The native Studio app’s optional agent pipeline needs the recipient’s own Claude account; direct kit rendering does not.
+This archive route needs no private GitHub account. Public dependency/model downloads still need internet. Docker provides the Linux engine environment on Mac, Windows and Linux hosts. Optional external generation providers and the native Studio app's optional agent pipeline use the recipient's own account.
 
-The helper verifies versioned archive checksums, validates ZIP paths, extracts into a temporary directory, verifies all source files, then makes the installation available. New versions use separate library directories. Existing files and Docker project/model volumes remain. An existing v4.4 source is verified and reused. Explicitly changed or incomplete existing installations are reported; no automatic overwrite occurs. The installer never runs git or gh and does not read GitHub credentials.
+SKILL_ROOT is this small skill. LIBRARY_ROOT is returned by bootstrap. Read the new production-quality.md from SKILL_ROOT alongside the native engine guide from LIBRARY_ROOT. The quality layer remains available when using the unchanged complete v4.4 runtime bundle.
 
-Run `python scripts/container-runtime.py doctor` from the installed complete library to check existing devices. `--update` ensures the version pinned in the newly installed skill; it never silently follows an unpinned latest release. Keep older complete/offline packages if you need offline transfer. Dependency downloads are still needed on a machine without a populated Docker runtime.
+The working UI reference is in assets/gallery-ui. Serve that folder with any local static web server; its media URLs point to the live gallery, so preview media needs internet. Local Motion Prompt commands read their bundled code without network once Node/Docker exists. Never claim a complete public production-download URL exists unless it has actually been published and tested.

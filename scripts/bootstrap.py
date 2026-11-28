@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Install Beep's pinned public production library; Python 3 and Docker are host prerequisites."""
+"""Resolve a compatible Beep library from an installation or verified bundle; Python 3 and Docker are host prerequisites."""
 import argparse,hashlib,json,os,shutil,stat,subprocess,sys,tempfile,urllib.request,zipfile
 from pathlib import Path,PurePosixPath
 ROOT=Path(__file__).resolve().parents[1]
+LAUNCHER_VERSION='4.5.0'
 VERSION='4.4.0';BASE='https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v'+VERSION
 STATE=Path(os.environ.get('BEEP_DATA_HOME',str(Path.home()/'.local/share/beep-video-creator')))
 def digest(p):
@@ -12,7 +13,7 @@ def digest(p):
  return h.hexdigest()
 def download(record,cache):
  cache.mkdir(parents=True,exist_ok=True);p=cache/record['name']
- if not record.get('url'):raise RuntimeError('The complete production bundle is supplied separately by its owner. Use --source-archive FULL.skill; public source publication is awaiting explicit approval.')
+ if not record.get('url'):raise RuntimeError('Provide the complete production bundle using --source-archive PATH. Compatible existing installations are reused.')
  if p.is_file() and p.stat().st_size==record['bytes'] and digest(p)==record['sha256']:return p
  tmp=p.with_suffix(p.suffix+'.part');req=urllib.request.Request(record['url'],headers={'User-Agent':'Beep-Video-Creator/'+VERSION})
  try:
@@ -52,12 +53,18 @@ def extract(archive,dest,cache=None):
 def release():
  p=ROOT/'references/public-release.json'
  if p.is_file():return json.loads(p.read_text())
- with urllib.request.urlopen(BASE+'/release.json',timeout=45) as src:return json.load(src)
+ with urllib.request.urlopen(BASE+'/public-release.json',timeout=45) as src:return json.load(src)
+def compatible(r):
+ try:
+  v=tuple(int(x) for x in json.loads((r/'MANIFEST.json').read_text()).get('version','0').split('.'))
+  return v>=(4,4,0) and v<(5,0,0)
+ except (OSError,ValueError):return False
+
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('destination',nargs='?');p.add_argument('--deep',action='store_true');p.add_argument('--update',action='store_true');p.add_argument('--install-container',action='store_true');p.add_argument('--doctor',action='store_true');p.add_argument('--source-archive');p.add_argument('--cache',default=str(STATE/'downloads'));a=p.parse_args()
  target=Path(a.destination).expanduser().resolve() if a.destination else STATE/'libraries'/VERSION
  candidates=[target] if a.destination else [ROOT,STATE/'libraries'/VERSION,Path.home()/'.claude/skills/beep-video-creator']
- root=next((r for r in candidates if complete(r) and json.loads((r/'MANIFEST.json').read_text()).get('version')==VERSION),None)
+ root=next((r for r in candidates if complete(r) and compatible(r)),None)
  if root is None:
   if target.exists() and any(target.iterdir()):raise RuntimeError('Destination is not empty. Choose a new destination; existing files were preserved.')
   data=release();record=data['library'];archive=Path(a.source_archive).expanduser().resolve() if a.source_archive else download(record,Path(a.cache).expanduser())
@@ -74,8 +81,8 @@ def main():
  m=verify(root,a.deep)
  if a.install_container:subprocess.run([sys.executable,str(root/'scripts/container-runtime.py'),'install'],check=True)
  if a.doctor:subprocess.run([sys.executable,str(root/'scripts/container-runtime.py'),'doctor'],check=True)
- STATE.mkdir(parents=True,exist_ok=True);(STATE/'library.json').write_text(json.dumps({'version':VERSION,'root':str(root)},indent=2)+'\n')
- print(json.dumps({'version':VERSION,'files':len(m['files']),'root':str(root),'private_github_access_required':False},indent=2))
+ STATE.mkdir(parents=True,exist_ok=True);(STATE/'library.json').write_text(json.dumps({'version':m['version'],'root':str(root)},indent=2)+'\n')
+ print(json.dumps({'skill_version':LAUNCHER_VERSION,'library_version':m['version'],'files':len(m['files']),'root':str(root),'private_github_access_required':False},indent=2))
 if __name__=='__main__':
  try:main()
  except (RuntimeError,OSError,ValueError) as e:raise SystemExit(str(e))

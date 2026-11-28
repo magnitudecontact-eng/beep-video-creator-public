@@ -1,0 +1,27 @@
+{
+  "units": "milliseconds for interface feedback; use the renderer's fps for film timing",
+  "feedback": {
+    "duration_ms": 140,
+    "easing": "ease-out",
+    "travel_px": 1
+  },
+  "panel_entry": {
+    "duration_ms": 200,
+    "easing": "ease-out",
+    "travel_px": 5
+  },
+  "maximum_stagger_ms": 80,
+  "properties": [
+    "opacity",
+    "transform"
+  ],
+  "reduced_motion": "Remove transitions and entry animations; keep all information and controls.",
+  "selection": "Update only changed state; do not replace the grid or restart media.",
+  "media": "Playback starts from an explicit user action. Pause when its dialog closes.",
+  "film_motion": "Use deterministic frame-based time, readable holds and shared audio/visual cues; these UI durations are not a universal film preset.",
+  "small_control_feedback_properties": [
+    "background-color",
+    "border-color"
+  ],
+  "avoid": "Animating layout dimensions or large painted surfaces"
+}
