@@ -12,6 +12,7 @@ def digest(p):
  return h.hexdigest()
 def download(record,cache):
  cache.mkdir(parents=True,exist_ok=True);p=cache/record['name']
+ if not record.get('url'):raise RuntimeError('The complete production bundle is supplied separately by its owner. Use --source-archive FULL.skill; public source publication is awaiting explicit approval.')
  if p.is_file() and p.stat().st_size==record['bytes'] and digest(p)==record['sha256']:return p
  tmp=p.with_suffix(p.suffix+'.part');req=urllib.request.Request(record['url'],headers={'User-Agent':'Beep-Video-Creator/'+VERSION})
  try:
@@ -30,8 +31,9 @@ def verify(r,deep=True):
  if bad:raise RuntimeError('Library files missing or changed; your installation was preserved: '+str(bad[:8]))
  for d in m.get('empty_dirs',[]):(r/d).mkdir(parents=True,exist_ok=True)
  return m
-def extract(archive,dest):
+def extract(archive,dest,cache=None):
  with zipfile.ZipFile(archive) as z:
+  prepared=json.loads(z.read('beep-video-creator/references/prepared-asset-download.json'))
   safe=[]
   for x in z.infolist():
    n=PurePosixPath(x.filename)
@@ -39,7 +41,12 @@ def extract(archive,dest):
    if not x.is_dir():safe.append((x,Path(*n.parts[1:])))
   for x,rel in safe:
    p=dest/rel;p.parent.mkdir(parents=True,exist_ok=True)
-   with z.open(x) as src,p.open('wb') as out:shutil.copyfileobj(src,out,1048576)
+   reuse=cache/prepared['name'] if cache is not None and rel.as_posix()=='private-assets/'+prepared['name'] else None
+   if reuse is not None and reuse.is_file() and reuse.stat().st_size==prepared['bytes'] and digest(reuse)==prepared['sha256']:
+    try:os.link(reuse,p)
+    except OSError:shutil.copy2(reuse,p)
+   else:
+    with z.open(x) as src,p.open('wb') as out:shutil.copyfileobj(src,out,1048576)
    mode=(x.external_attr>>16)&0o777
    if mode:p.chmod(mode)
 def release():
@@ -58,7 +65,7 @@ def main():
   target.parent.mkdir(parents=True,exist_ok=True)
   staging=Path(tempfile.mkdtemp(prefix='.beep-install-',dir=target.parent))
   try:
-   extract(archive,staging);verify(staging,True)
+   extract(archive,staging,Path(a.cache).expanduser());verify(staging,True)
    if target.exists():target.rmdir()
    staging.replace(target)
   finally:
