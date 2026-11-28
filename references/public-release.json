@@ -2,8 +2,8 @@
   "version": "4.4.0",
   "library": {
     "name": "beep-video-creator-complete-private-v4.4.0.skill",
-    "bytes": 3277494511,
-    "sha256": "73231924eef0751bd446379fd7b94d8008a9933ff2df0ae8fc8775080690bed4",
+    "bytes": 3277494508,
+    "sha256": "395c9cf00493021e813c1a966b0f18df1c00141d9f1ef8744f933615298280a1",
     "url": null
   },
   "public_source_publication": "awaiting explicit owner approval; supply the complete archive with --source-archive",
