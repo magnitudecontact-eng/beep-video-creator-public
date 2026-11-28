@@ -26,6 +26,18 @@
   "stickman_route_tests": 51,
   "public_preview_urls_checked": 150,
   "public_preview_urls_ok": 150,
+  "docker_public_runtime": {
+    "tested": "Linux ARM64",
+    "python": "3.11",
+    "node": "22.23.5",
+    "ffmpeg": "7.1.5",
+    "bundled_core_verified": true,
+    "ffmpeg_real_encode": true,
+    "stickman_native_dependencies": true,
+    "stickman_B1_reference_fetched_anonymously": true,
+    "stickman_native_workflow": true,
+    "host_tools_or_private_repo_used": false
+  },
   "ffmpeg_minimum_python": "3.10",
   "ffmpeg_minimum_version": "6.1",
   "archived_shotcraft_demos": 66,

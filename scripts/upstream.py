@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Verified public source downloads; no GitHub account or git client required."""
 from pathlib import Path, PurePosixPath
-import argparse, hashlib, json, os, shutil, stat, sys, tempfile, urllib.request, zipfile
+import argparse, hashlib, json, os, shutil, stat, sys, tempfile, urllib.request, urllib.parse, zipfile
 ROOT=Path(__file__).resolve().parents[1]/'skill'
 def digest(p):
  h=hashlib.sha256()
@@ -59,13 +59,28 @@ def fetch(record,cache,archive=None):
   stage.rename(dest)
  return dest
 def main():
- ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('command',choices=['list','status','fetch','path','search']);ap.add_argument('id',nargs='?');ap.add_argument('--cache',type=Path,default=Path(os.environ.get('BEEP_UPSTREAM_CACHE',str(Path.home()/'.cache/beep-video-creator/upstream'))));ap.add_argument('--archive',type=Path);ap.add_argument('--include-archived',action='store_true');ap.add_argument('--query',default='');a=ap.parse_args()
+ ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('command',choices=['list','status','fetch','asset','path','search']);ap.add_argument('id',nargs='?');ap.add_argument('--cache',type=Path,default=Path(os.environ.get('BEEP_UPSTREAM_CACHE',str(Path.home()/'.cache/beep-video-creator/upstream'))));ap.add_argument('--archive',type=Path);ap.add_argument('--file');ap.add_argument('--output',type=Path);ap.add_argument('--include-archived',action='store_true');ap.add_argument('--query',default='');a=ap.parse_args()
  index=json.loads((ROOT/'references/upstream-sources.json').read_text(encoding='utf-8'));records={r['id']:r for r in index['sources']}
  if a.command=='search':
   catalogue=json.loads((ROOT/'references/integrated-catalogue.json').read_text(encoding='utf-8'));rows=catalogue['entries']+(catalogue.get('archived_entries',[]) if a.include_archived else []);q=(a.query or a.id or '').casefold();print(json.dumps([r for r in rows if q in json.dumps(r,ensure_ascii=False).casefold()],ensure_ascii=False,indent=2));return
  if a.command=='list':print(json.dumps([{k:r[k] for k in ['id','repository','commit','bytes','sha256']} for r in records.values()],indent=2));return
  if a.id not in records:ap.error('Choose a source ID from list')
  r=records[a.id];record=json.loads((ROOT/'references/upstream-manifests'/(a.id+'.json')).read_text(encoding='utf-8'));dest=a.cache/a.id/r['commit']
+ if a.command=='asset':
+  row=next((r for r in record['files'] if r['path']==a.file and 'symlink' not in r),None)
+  if not row:ap.error('Choose an exact tracked --file from the source manifest')
+  output=a.output or a.cache/'partial'/a.id/record['commit']/a.file
+  if output.exists():
+   if digest(output)==row['sha256']:print(output);return
+   raise RuntimeError('Output changed; preserving it. Choose a different --output.')
+  url='https://raw.githubusercontent.com/'+record['repository']+'/'+record['commit']+'/'+urllib.parse.quote(a.file,safe='/')
+  output.parent.mkdir(parents=True,exist_ok=True)
+  with tempfile.TemporaryDirectory(prefix='.beep-asset-',dir=output.parent) as td:
+   part=Path(td)/'asset'
+   with urllib.request.urlopen(url,timeout=90) as response,part.open('wb') as out:shutil.copyfileobj(response,out)
+   if part.stat().st_size!=row['bytes'] or digest(part)!=row['sha256']:raise ValueError('Asset checksum mismatch')
+   part.rename(output)
+  print(output);return
  if a.command=='fetch':print(fetch(record,a.cache,a.archive));return
  if a.command=='path':
   print(dest if dest.exists() and verify(dest,record) else ROOT/'assets/upstream'/a.id);return
