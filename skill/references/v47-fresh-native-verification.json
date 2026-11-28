@@ -1,0 +1,78 @@
+{
+  "runtime": "Linux ARM64 Docker, no host tools or private credentials",
+  "count": 8,
+  "tests": [
+    {
+      "id": "stickman:B1",
+      "path": "fresh-linux/stickman-B1/output/preview.mp4",
+      "sha256": "56f621f11025c826c864544069c8e37cdd8a5b462e3d527ea88608071ab1195e",
+      "width": 1280,
+      "height": 720,
+      "duration": 16.4,
+      "decoded": true
+    },
+    {
+      "id": "stickman:B2",
+      "path": "fresh-linux/stickman-B2/out/B2.mp4",
+      "sha256": "b6e8934c2337dbfcb36da6fcc187e078fd645f339f69ff901a5d03350d14ddd5",
+      "width": 1280,
+      "height": 720,
+      "duration": 8.0,
+      "decoded": true
+    },
+    {
+      "id": "stickman:B3",
+      "path": "fresh-linux/stickman-B3/out/B3.mp4",
+      "sha256": "7ff1d9f7012d7bf5955762dad6cb0f8fef0a42c67522761ff20c80f9ba3abb1e",
+      "width": 1280,
+      "height": 720,
+      "duration": 8.0,
+      "decoded": true
+    },
+    {
+      "id": "stickman:B4",
+      "path": "fresh-linux/stickman-B4/out/B4.mp4",
+      "sha256": "c55a8dbdcb6fa01920b413cfbea854ce4697629b702cffb55aef99836d3e5414",
+      "width": 1280,
+      "height": 720,
+      "duration": 8.0,
+      "decoded": true
+    },
+    {
+      "id": "stickman:B5",
+      "path": "fresh-linux/stickman-B5/out/B5-stage.mp4",
+      "sha256": "5d46bf042ec3f20c6ba1116cd9614e07a0b96cb902562d8dd3d50cf536f16078",
+      "width": 1920,
+      "height": 1080,
+      "duration": 10.0,
+      "decoded": true
+    },
+    {
+      "id": "stickman:B6",
+      "path": "fresh-linux/stickman-B6/project/outputs/beep-test/preview.mp4",
+      "sha256": "8920c5c62014f475d041c0a76aadd783666621209f4f2dfc1770505bf85c9e61",
+      "width": 1280,
+      "height": 720,
+      "duration": 7.5,
+      "decoded": true
+    },
+    {
+      "id": "stickman:B7",
+      "path": "fresh-linux/stickman-B7/out/B7.mp4",
+      "sha256": "6ef66de6147ee63bbf68ccbb1bd1acdeab2b060c43e996c28660d1b2d29a2d8d",
+      "width": 1280,
+      "height": 720,
+      "duration": 8.0,
+      "decoded": true
+    },
+    {
+      "id": "stickman:B8",
+      "path": "fresh-linux/stickman-B8/out/B8.mp4",
+      "sha256": "f31e2749a1efaafdf0ec7fd4cfc53a3a08f6c890df02a7dcc4b6ca54159eb4d4",
+      "width": 1280,
+      "height": 720,
+      "duration": 8.0,
+      "decoded": true
+    }
+  ]
+}
