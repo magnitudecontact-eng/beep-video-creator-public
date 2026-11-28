@@ -1,78 +1,62 @@
-{
-  "version": "4.6.0",
-  "sources": [
-    {
-      "id": "awesome-claude-video-skills",
-      "repository": "zhuyansen/awesome-claude-video-skills",
-      "commit": "84eb1352229133472d6188c4b00810a2ac660829",
-      "url": "https://codeload.github.com/zhuyansen/awesome-claude-video-skills/zip/84eb1352229133472d6188c4b00810a2ac660829",
-      "archive": "source-review/v4.6/downloads/awesome-claude-video-skills-84eb1352229133472d6188c4b00810a2ac660829.zip",
-      "bytes": 42376504,
-      "sha256": "3dbc1f48eefd145a04d4bf067e1c01e7f02b03eb803fba0f64c8f31355d9d674",
-      "supplied_archive": "awesome-claude-video-skills-main.zip",
-      "supplied_archive_sha256": "6b27a1b3f0af13e129970405dd635d242080d42d37991e40abaf647024871e98",
-      "supplied_file_count": 385,
-      "supplied_vs_current_differences": []
-    },
-    {
-      "id": "video-shotcraft",
-      "repository": "Vincentwei1021/video-shotcraft",
-      "commit": "85ad62df7ab3a72e87b6bfab7dc5591fc0dde518",
-      "url": "https://codeload.github.com/Vincentwei1021/video-shotcraft/zip/85ad62df7ab3a72e87b6bfab7dc5591fc0dde518",
-      "archive": "source-review/v4.6/downloads/video-shotcraft-85ad62df7ab3a72e87b6bfab7dc5591fc0dde518.zip",
-      "bytes": 49932321,
-      "sha256": "e21f714db8baf0009fcdf793d19ac314a09362b771dd9ac20dbea1d86fa7e53e",
-      "supplied_archive": "video-shotcraft-main.zip",
-      "supplied_archive_sha256": "aa0dddcb27579c2510890b74c5d0dacc1f5f4eb3f93f87ebb094c1eeef18f96b",
-      "supplied_file_count": 1228,
-      "supplied_vs_current_differences": []
-    },
-    {
-      "id": "ffmpeg-skill",
-      "repository": "kajisho5/ffmpeg-skill",
-      "commit": "722a8204947e5c91b07674e4e2b2597708166859",
-      "url": "https://codeload.github.com/kajisho5/ffmpeg-skill/zip/722a8204947e5c91b07674e4e2b2597708166859",
-      "archive": "source-review/v4.6/downloads/ffmpeg-skill-722a8204947e5c91b07674e4e2b2597708166859.zip",
-      "bytes": 57924089,
-      "sha256": "a8fdb5c2258a6485114beb6987e474da30396ca97da017d6b258ac7cd6244543",
-      "supplied_archive": "ffmpeg-skill-main.zip",
-      "supplied_archive_sha256": "2be6e9bb35675f8ccf51c786f1309228b597320a24dc37e5f3a9489d0c6fbc88",
-      "supplied_file_count": 525,
-      "supplied_vs_current_differences": [
-        ".claude-plugin/plugin.json",
-        ".codex-plugin/plugin.json",
-        ".cursor-plugin/plugin.json",
-        ".github/code-budget.json",
-        "CHANGELOG.md",
-        "docs/contract.md",
-        "docs/design-decisions.md",
-        "docs/roadmap.md",
-        "gemini-extension.json",
-        "package.json",
-        "references/scripts.md",
-        "scripts/_contract.py",
-        "scripts/cut.py",
-        "scripts/fit.py",
-        "scripts/render.py",
-        "server.json",
-        "tests/fixtures/mcp_tools.json",
-        "tests/test_contract.py",
-        "tests/test_editing.py",
-        "tests/test_orchestration.py"
-      ]
-    },
-    {
-      "id": "stickman-video-director",
-      "repository": "kaomei/stickman-video-director",
-      "commit": "bb3aa2756fb1a6bfbf592b672ddbbe0f2ec9ad57",
-      "url": "https://codeload.github.com/kaomei/stickman-video-director/zip/bb3aa2756fb1a6bfbf592b672ddbbe0f2ec9ad57",
-      "archive": "source-review/v4.6/downloads/stickman-video-director-bb3aa2756fb1a6bfbf592b672ddbbe0f2ec9ad57.zip",
-      "bytes": 920920047,
-      "sha256": "6698d858d3bd8ae6417f2265fbe6b101c3af4a2a71291b95b2a2a31f0749fa39",
-      "supplied_archive": "stickman-video-director-main.zip",
-      "supplied_archive_sha256": "d72d2c54eb2ffc85e2831ec85417ee1a5af69bedc5ee5b6c958ad0a7d2d99dfc",
-      "supplied_file_count": 2236,
-      "supplied_vs_current_differences": []
-    }
-  ]
-}
+[
+  {
+    "name": "instagram-agent-skill",
+    "repo": "Jakeschincariol/instagram-agent-skill",
+    "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+    "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+    "role": "Hook options, beat timing, caption linting and voice editing",
+    "source_download": "git fetch exact commit; see scripts/fetch_source.py",
+    "snapshot_date": "2026-11-13",
+    "runtime_tested": false
+  },
+  {
+    "name": "claude-editing-skills",
+    "repo": "artemnovitckii/claude-editing-skills",
+    "commit": "beff6b868a8c1bdfad8661bd8a298497e75568a3",
+    "url": "https://github.com/artemnovitckii/claude-editing-skills",
+    "role": "11 talking-head and photographic treatments built on HyperFrames",
+    "source_download": "git fetch exact commit; see scripts/fetch_source.py",
+    "snapshot_date": "2026-11-13",
+    "runtime_tested": false
+  },
+  {
+    "name": "editly",
+    "repo": "mifi/editly",
+    "commit": "dc46674052eacd15ef6e0f563a58eb378b3804ad",
+    "url": "https://github.com/mifi/editly",
+    "role": "Declarative clip assembly, transitions and audio mixing",
+    "source_download": "git fetch exact commit; see scripts/fetch_source.py",
+    "snapshot_date": "2026-11-13",
+    "runtime_tested": false
+  },
+  {
+    "name": "video-agent-skill",
+    "repo": "sunithvs/video-agent-skill",
+    "commit": "6ccc8f2fdbd177a3306377e866c8724a512bffcb",
+    "url": "https://github.com/sunithvs/video-agent-skill",
+    "role": "Source-time edits, long-form chunks, subtitle and editor-kit export",
+    "source_download": "git fetch exact commit; see scripts/fetch_source.py",
+    "snapshot_date": "2026-11-13",
+    "runtime_tested": false
+  },
+  {
+    "name": "revideo",
+    "repo": "midrender/revideo",
+    "commit": "b5de67a009a55aa2768a1e178b0446b2479a0b4e",
+    "url": "https://github.com/midrender/revideo",
+    "role": "TypeScript generator scenes and programmatic rendering",
+    "source_download": "git fetch exact commit; see scripts/fetch_source.py",
+    "snapshot_date": "2026-11-13",
+    "runtime_tested": false
+  },
+  {
+    "name": "hyperframes",
+    "repo": "heygen-com/hyperframes",
+    "commit": "5bf361f5247a677b7360b01a255a7db797296086",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "role": "HTML composition, seekable timelines, registry and frame inspection",
+    "source_download": "git fetch exact commit; see scripts/fetch_source.py",
+    "snapshot_date": "2026-11-13",
+    "runtime_tested": false
+  }
+]

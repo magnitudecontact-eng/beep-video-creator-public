@@ -60,7 +60,7 @@ def fetch(record,cache,archive=None):
  return dest
 def main():
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('command',choices=['list','status','fetch','asset','path','search']);ap.add_argument('id',nargs='?');ap.add_argument('--cache',type=Path,default=Path(os.environ.get('BEEP_UPSTREAM_CACHE',str(Path.home()/'.cache/beep-video-creator/upstream'))));ap.add_argument('--archive',type=Path);ap.add_argument('--file');ap.add_argument('--output',type=Path);ap.add_argument('--include-archived',action='store_true');ap.add_argument('--query',default='');a=ap.parse_args()
- index=json.loads((ROOT/'references/upstream-sources.json').read_text(encoding='utf-8'));records={r['id']:r for r in index['sources']}
+ index=json.loads((ROOT/'references/public-upstream-sources.json').read_text(encoding='utf-8'));records={r['id']:r for r in index['sources']}
  if a.command=='search':
   catalogue=json.loads((ROOT/'references/integrated-catalogue.json').read_text(encoding='utf-8'));rows=catalogue['entries']+(catalogue.get('archived_entries',[]) if a.include_archived else []);q=(a.query or a.id or '').casefold();print(json.dumps([r for r in rows if q in json.dumps(r,ensure_ascii=False).casefold()],ensure_ascii=False,indent=2));return
  if a.command=='list':print(json.dumps([{k:r[k] for k in ['id','repository','commit','bytes','sha256']} for r in records.values()],indent=2));return
