@@ -1,0 +1,1940 @@
+{
+  "id": "awesome-claude-video-skills",
+  "repository": "zhuyansen/awesome-claude-video-skills",
+  "commit": "84eb1352229133472d6188c4b00810a2ac660829",
+  "url": "https://codeload.github.com/zhuyansen/awesome-claude-video-skills/zip/84eb1352229133472d6188c4b00810a2ac660829",
+  "archive": "source-review/v4.6/downloads/awesome-claude-video-skills-84eb1352229133472d6188c4b00810a2ac660829.zip",
+  "bytes": 42376504,
+  "sha256": "3dbc1f48eefd145a04d4bf067e1c01e7f02b03eb803fba0f64c8f31355d9d674",
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/add-a-repo.yml",
+      "bytes": 884,
+      "sha256": "c9ed68640e8761d040a9c85a5b0995d506c25c92bdc63d0701e06b032e374483"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 344,
+      "sha256": "61c757039cd4d216eb6eaafadad6b13dc594b221fdcca96afc5bbe2cbab08dcd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 195769,
+      "sha256": "320de4dbe2578808eca9b0b38752fc1beb36474c96b3408a906d48e6b3d407ce"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 184902,
+      "sha256": "49d51ea28f9f8fec3b1cd371b34d2e3d46a82e3360b8e8b445f509b82013f20b"
+    },
+    {
+      "path": "assets/previews/0xS4N4TG__kinetograph.gif",
+      "bytes": 141712,
+      "sha256": "d7a25bb9dbb233e9d18da78205ee48964aadb35f17fbfa471901d6adad8263b8"
+    },
+    {
+      "path": "assets/previews/0xS4N4TG__kinetograph.jpg",
+      "bytes": 9614,
+      "sha256": "1c83ba3ee648e6b4135ea7a8bc58d651a5cb0e41237b177b0313711d52f48227"
+    },
+    {
+      "path": "assets/previews/0xS4N4TG__papercut-explainer.jpg",
+      "bytes": 13978,
+      "sha256": "6d76f49cbc048da589e2166a3786a2276fe48b1c61c852bb0613f979b9fa3de0"
+    },
+    {
+      "path": "assets/previews/10291124jcjc-dotcom__ancient-rap-battle.jpg",
+      "bytes": 28758,
+      "sha256": "98f854f1314d3198bb011fe1bf4df4bc2121326aab28efee0015a4ed52b28b51"
+    },
+    {
+      "path": "assets/previews/10291124jcjc-dotcom__motion-reel.gif",
+      "bytes": 1073961,
+      "sha256": "edd3a29a7f8f42f0c2a5b51d6cfd7dc511df269ddb15f5ccce4683817d09fd58"
+    },
+    {
+      "path": "assets/previews/10291124jcjc-dotcom__motion-reel.jpg",
+      "bytes": 21751,
+      "sha256": "92c48f5b1c12eebd872615698ff075bb5d21749d8499e5cfaf17fd1ae0f7d0f7"
+    },
+    {
+      "path": "assets/previews/124zhe__xigua-msvideo-skill.jpg",
+      "bytes": 26496,
+      "sha256": "8fc82dbb698e33b37f0843067ae73b3a516b20415e8b61506482f908d7285bef"
+    },
+    {
+      "path": "assets/previews/8533502-dev__deepseek-opus-motion-skill.gif",
+      "bytes": 92717,
+      "sha256": "42dd93aacaf2f8e9df0ee2120e21232e5d73dbfd42b9ade5aa15a3989a2b4a33"
+    },
+    {
+      "path": "assets/previews/8533502-dev__deepseek-opus-motion-skill.jpg",
+      "bytes": 10380,
+      "sha256": "3d613e8dbb18265f702358d279e6f76a38801109400dff9347bfcd325675d039"
+    },
+    {
+      "path": "assets/previews/AIPMAndy__Andy-Video-Skill.jpg",
+      "bytes": 21257,
+      "sha256": "c9a18c7a294a7474fa26cf0f5541bd3c9d5322ec6e5709a099bf380eba760456"
+    },
+    {
+      "path": "assets/previews/Aaryan-Kapoor__video-production-skill.gif",
+      "bytes": 47537,
+      "sha256": "5e68e4d380971db42658f40b500a52d4d5eb400ecacd0f028beefb0639f24549"
+    },
+    {
+      "path": "assets/previews/Aaryan-Kapoor__video-production-skill.jpg",
+      "bytes": 20894,
+      "sha256": "e4d3580cddcee03c4d906b729812b745d853f4a12f4eaa00a969c13b71e92593"
+    },
+    {
+      "path": "assets/previews/Abhinav-murugan1__Aria.jpg",
+      "bytes": 8170,
+      "sha256": "40d1b6e714338bc81d00f71b8200144dd73d9b10023c0e8aa39bc1968d614066"
+    },
+    {
+      "path": "assets/previews/Abm32__runsight.gif",
+      "bytes": 40954,
+      "sha256": "f891a2659f8d28b14239b4766b4018340ce98d44f5b7115097649eb98e0a57a3"
+    },
+    {
+      "path": "assets/previews/Abm32__runsight.jpg",
+      "bytes": 8257,
+      "sha256": "25a5a5ac35016c234e4eb276e5c2ced7acc4fe357b76ad5c395c8a42155eea37"
+    },
+    {
+      "path": "assets/previews/AbubakrChan__product-launch-motion.jpg",
+      "bytes": 19232,
+      "sha256": "b5f3910341df58d2f9616434c577f19a6d73f90dcd0bfc5abcb21489c4c4c658"
+    },
+    {
+      "path": "assets/previews/Acorn2__frame-loom.gif",
+      "bytes": 45071,
+      "sha256": "81f8c8fa2b1e5a856def4f38854c667f5875050fb5d9b8d12a8ac601047e02ed"
+    },
+    {
+      "path": "assets/previews/Acorn2__frame-loom.jpg",
+      "bytes": 11804,
+      "sha256": "a04ecaad2b82783e714d83438a77e12905ddf429db49f2802c3e29cc143ecf3d"
+    },
+    {
+      "path": "assets/previews/Agentchengfeng__chengfeng-video-styles.jpg",
+      "bytes": 28865,
+      "sha256": "beae6a8825b6b632dbd48a5da2118a8aac2f24960a943e7f960c69bad62cd5d3"
+    },
+    {
+      "path": "assets/previews/AgriciDaniel__claude-shorts.jpg",
+      "bytes": 19155,
+      "sha256": "5cf429283f6ff43db0a95d165364c0329bb0fd2fb919af5040a1e3be489794b3"
+    },
+    {
+      "path": "assets/previews/AlexAnsart__demo-studio.gif",
+      "bytes": 59868,
+      "sha256": "bb50292034865d4c4029d1ed141fce363c6986ae77e428f31bd1d55ac0e00af2"
+    },
+    {
+      "path": "assets/previews/AlexAnsart__demo-studio.jpg",
+      "bytes": 12188,
+      "sha256": "d714e6ba92cc1e5a4d1bf59b819bac3c05024c1d3c9413070841d831ea2be992"
+    },
+    {
+      "path": "assets/previews/Alisa0808__vox-director.jpg",
+      "bytes": 47815,
+      "sha256": "4559d6f20efed313ea7c96d4c695ad56367a0b239e69a58cdb19a30a9883e9ce"
+    },
+    {
+      "path": "assets/previews/AmadeusBio-ai__Molecular_Animation.jpg",
+      "bytes": 30128,
+      "sha256": "6768f54604decaa5f4480a370ff6e3aef88109b9116a5dc404fae441c0819711"
+    },
+    {
+      "path": "assets/previews/AmazingAng__ccvideo.gif",
+      "bytes": 65595,
+      "sha256": "099ef3b7a40e4af1e07cf05e65b9cacad65b4cd5f0c6cd91a2973ebaddb296da"
+    },
+    {
+      "path": "assets/previews/AmazingAng__ccvideo.jpg",
+      "bytes": 13126,
+      "sha256": "dad9b55c225e8e08820f8306b211c405210777ae6e8eff7bf435f83629f6f04d"
+    },
+    {
+      "path": "assets/previews/AmirMakir__papertalk.gif",
+      "bytes": 45926,
+      "sha256": "2096e4aa8024c43aeba0575c62f89ba0fa4123024dcfdeb343b07ab8747ad37d"
+    },
+    {
+      "path": "assets/previews/AmirMakir__papertalk.jpg",
+      "bytes": 11467,
+      "sha256": "a4f7bc5552d7c9bdc6d247a3c7297098e9bde5faf4fc252daf1543cac0bae8c8"
+    },
+    {
+      "path": "assets/previews/AmirSbss__spotlight.gif",
+      "bytes": 453639,
+      "sha256": "5c5fc0c91650d36411daca3431f06822303c10a2476dce2d1875c201a4f011f8"
+    },
+    {
+      "path": "assets/previews/AmirSbss__spotlight.jpg",
+      "bytes": 16096,
+      "sha256": "8b1a6eb1e284a59fa732c7c560f06cb116887c44492970b543a95651050a22f1"
+    },
+    {
+      "path": "assets/previews/AmitSubhash__3brown1blue.gif",
+      "bytes": 60233,
+      "sha256": "a0b440c8b14e7bae9750a27bed37d5503f30187e7dcf50e98fd41dde88bece00"
+    },
+    {
+      "path": "assets/previews/AmitSubhash__3brown1blue.jpg",
+      "bytes": 11087,
+      "sha256": "e632f4f1278eac7c925d17b81b3703ed3cedc0f1acd7fe3fb78d7e8b16e30b71"
+    },
+    {
+      "path": "assets/previews/AnmolChandiok__claude-after-effects-skill.jpg",
+      "bytes": 30162,
+      "sha256": "35ccd38c170ecb7c04863d0124378f2e543f01c6d2bafa7ebdbde674111ad8cd"
+    },
+    {
+      "path": "assets/previews/Arman-Luthra__aftr.gif",
+      "bytes": 597261,
+      "sha256": "673726a0a8b308d33dd34b72232708c89f558a7fba07f44bebf7579bda57a79c"
+    },
+    {
+      "path": "assets/previews/Arman-Luthra__aftr.jpg",
+      "bytes": 15878,
+      "sha256": "d0848e472e419e97164defc2e880f9d4b591d48d90c8f04078af0bcc511ee375"
+    },
+    {
+      "path": "assets/previews/AsadMoulviDev__reel-video.jpg",
+      "bytes": 27529,
+      "sha256": "0a8e1af0cd0e4ee79bf248cdb17d92ce9f29177d7981c6f2a0c18b34c180c52c"
+    },
+    {
+      "path": "assets/previews/BetaVersionHQ__beta-version-blox-studio.jpg",
+      "bytes": 25658,
+      "sha256": "513530318d625e2e0c34fe8c6044a44e0df52f06ca9d5eb24ab191687d0d9e77"
+    },
+    {
+      "path": "assets/previews/BetaVersionHQ__beta-version-toon-studio.jpg",
+      "bytes": 35179,
+      "sha256": "cd0a565bed72f96bc1c6909ffbfbb53d76a4a58f7d78c75ff13891293788ba8a"
+    },
+    {
+      "path": "assets/previews/BusyBee3333__viral-video-edit-skills.jpg",
+      "bytes": 17558,
+      "sha256": "23eb6829e96f001ee4e30c4e6cdcc4f63578ed1fa3145ca49aab4ceb9e4c4768"
+    },
+    {
+      "path": "assets/previews/Cassette-Editor__oh-my-cassette.jpg",
+      "bytes": 14966,
+      "sha256": "0f20195fdd611fe2f8942d255acdabf4e401609e493200736a7fde75c2562bbe"
+    },
+    {
+      "path": "assets/previews/Chamanrajragu__purffle-shorts.jpg",
+      "bytes": 15952,
+      "sha256": "2369848bd7d2716975f2c353079257e8f8ad4938bcc3ceb650105857670952c7"
+    },
+    {
+      "path": "assets/previews/Changroro__code-video.gif",
+      "bytes": 71506,
+      "sha256": "1a34007d253db06ae1fcfa650d61d877424e2fd9918a1333dca28b7dd5ead451"
+    },
+    {
+      "path": "assets/previews/Changroro__code-video.jpg",
+      "bytes": 1490,
+      "sha256": "2847ed5d3950b185a1350c3a09863e9160c1786e42335eb54caf31e01f2c26b0"
+    },
+    {
+      "path": "assets/previews/ChrisHKAI__ChrisHKAI-Video.jpg",
+      "bytes": 39519,
+      "sha256": "43a97e408aa2e6ca1756ae28217a2197a14846773c1e13a4cc2db727da565dd1"
+    },
+    {
+      "path": "assets/previews/Cuongyd196__remotion-cuongit-template.jpg",
+      "bytes": 38997,
+      "sha256": "fd47ebf9d60cd4a3133fca91af2e6e209fc9c1930f146828e181a5b8d4440fae"
+    },
+    {
+      "path": "assets/previews/Dancan254__shenghua.gif",
+      "bytes": 976589,
+      "sha256": "1eeec9f1b917f8a3eefe8810912d1b8b4cbec2d25bba379961807790816de156"
+    },
+    {
+      "path": "assets/previews/Dancan254__shenghua.jpg",
+      "bytes": 20352,
+      "sha256": "2c8900366ffd4454b8dcd7e8d409e6274d2c3d397825087d95d2d05a7d460225"
+    },
+    {
+      "path": "assets/previews/DbgKinggg__plotbeat.gif",
+      "bytes": 237388,
+      "sha256": "d54fbf7c6f121a6aad49522787f4aedc3a380defd4a5dc1a5aea4862696d1d36"
+    },
+    {
+      "path": "assets/previews/DbgKinggg__plotbeat.jpg",
+      "bytes": 11022,
+      "sha256": "164235745ab16025a270259d7ac77b14bdbb00a422338e687d4fe030153d00b0"
+    },
+    {
+      "path": "assets/previews/EGSECDA__vocaloid-style-mv-pipeline.jpg",
+      "bytes": 24303,
+      "sha256": "402b5706667fa37f297216342484902e10aa81111301d6cace0123cb94f10f43"
+    },
+    {
+      "path": "assets/previews/Fagan1024__smart-video-editor.jpg",
+      "bytes": 31813,
+      "sha256": "09494837abeb5032866fa27dc35f8fe8c1155fb47897bc81ad47e627b71cb336"
+    },
+    {
+      "path": "assets/previews/FavioVazquez__showtime.jpg",
+      "bytes": 15641,
+      "sha256": "b90152f65d1e12cfdb8dcf0f7ce854a5386de052b51b976868b055dbf182050e"
+    },
+    {
+      "path": "assets/previews/Finderchangchang__promo-video-skill.jpg",
+      "bytes": 25767,
+      "sha256": "5947712f8763a5311f4b6d63b408534070ee51dc45d938078cf36855db7ef0f0"
+    },
+    {
+      "path": "assets/previews/FireRedTeam__FireRed-OpenStoryline.jpg",
+      "bytes": 3825,
+      "sha256": "f9563f3a4a271cce23efe3cd6fc3f4302e7929b980316b4de51fee50bde4e07b"
+    },
+    {
+      "path": "assets/previews/Hainrixz__motion-architect.gif",
+      "bytes": 224567,
+      "sha256": "43ea67b4291b1bc17d6c8025224aee32b69969540fdea1e6c852fd75cc290967"
+    },
+    {
+      "path": "assets/previews/Hainrixz__motion-architect.jpg",
+      "bytes": 3956,
+      "sha256": "3e1efddf7371f4b4abd62f1f1a593f66a6b937bf1c4be422b8446eee5a29182b"
+    },
+    {
+      "path": "assets/previews/IskakovDamir__apple-motion.gif",
+      "bytes": 366436,
+      "sha256": "f0734105ab24098752a216c159ed3230fb9348ff77fb89322b432d57838ce9a4"
+    },
+    {
+      "path": "assets/previews/IskakovDamir__apple-motion.jpg",
+      "bytes": 5096,
+      "sha256": "03264582c70f850dd7f06e51c5a661ebb049e465047305e0ee765688fe13d2b5"
+    },
+    {
+      "path": "assets/previews/JDhruv14__line-art-animation.gif",
+      "bytes": 42427,
+      "sha256": "ba62ae232a413fcf5023ce5b7c446bbcf7c8ba20a10f38c5d1fc087388af205b"
+    },
+    {
+      "path": "assets/previews/JDhruv14__line-art-animation.jpg",
+      "bytes": 6492,
+      "sha256": "1fd1a8b76526bb9e6baad4d86a55f675ba802075ec6cd7d09e73f3a75f7143ad"
+    },
+    {
+      "path": "assets/previews/JohnChow90__video-shotcraft.jpg",
+      "bytes": 29214,
+      "sha256": "03fb79420084885d572d2ee34fcbffd2a7e8f22e8181eadeaf96eaa981f9193f"
+    },
+    {
+      "path": "assets/previews/JohnHeibel__ClaudeAnimationBase.jpg",
+      "bytes": 31571,
+      "sha256": "e363f2e7262edc9f84e24849c17c904ec98165346c6d6bbaaf9be8ca4c83e3f8"
+    },
+    {
+      "path": "assets/previews/Johnson-Jia__video-clipforge.jpg",
+      "bytes": 21366,
+      "sha256": "1b2468163e633eac6e89cbc3aa2b031ee304efad62d7cded704e71f7fe8521c2"
+    },
+    {
+      "path": "assets/previews/Kanvis-chen__kanvis-video.jpg",
+      "bytes": 16292,
+      "sha256": "a9c63dda4d847462609c75d6aec3710e7e57c13e4c3fcf032b6a1b8d5971530c"
+    },
+    {
+      "path": "assets/previews/Kianzzz__xilo-opus-video.jpg",
+      "bytes": 20650,
+      "sha256": "e1d4453a4e1eda0ebe5206f4e23dcd31af16abd074b2c3d6720877794f98e1f3"
+    },
+    {
+      "path": "assets/previews/Kimeur__motion-launch-videos.gif",
+      "bytes": 279367,
+      "sha256": "31b9a56720f725a135cf0138132212f899262a1ce61e448aa259fbbacbd07d52"
+    },
+    {
+      "path": "assets/previews/Kimeur__motion-launch-videos.jpg",
+      "bytes": 23325,
+      "sha256": "1707f7ae7cc3f314a64712079f73a3214b5d97ebafb30e33c188ad3ca80ad255"
+    },
+    {
+      "path": "assets/previews/Liamrjohnston__remotion-motion-graphics-skill.gif",
+      "bytes": 1009765,
+      "sha256": "370d193df130a64e2b307602c81a590bf03a4a7ae8d5f01aa9db59e77f6f7634"
+    },
+    {
+      "path": "assets/previews/Liamrjohnston__remotion-motion-graphics-skill.jpg",
+      "bytes": 22512,
+      "sha256": "6cbf258dbe140a20627ccf3f1548701bbb2aaec0359e23065d2641649648d4e1"
+    },
+    {
+      "path": "assets/previews/LordVayron__video-factory.jpg",
+      "bytes": 22860,
+      "sha256": "07d1d9fdd4f833a5264a78b968c6fef2050570edcafd12054d8c72d742d13fad"
+    },
+    {
+      "path": "assets/previews/Lunamos__paper2video.jpg",
+      "bytes": 25256,
+      "sha256": "36a4c8fd2d8166a13747dc5b3c17cfb5a783f8c754b2fd5f6f2c5dc355e96af3"
+    },
+    {
+      "path": "assets/previews/MakeMyClip__editor.jpg",
+      "bytes": 24133,
+      "sha256": "b89489863865d1f61f16506a157b1a88acb04348db7a7554b67b5823dfb4d5be"
+    },
+    {
+      "path": "assets/previews/Marwanenoudouar10__motion-explainer.jpg",
+      "bytes": 38439,
+      "sha256": "4826843a87d2b17dd2d3c146bdca1d493ede293ce7f88b6a380d46fd94dcb06e"
+    },
+    {
+      "path": "assets/previews/Matteoikarieth96__cartoon-shorts-skill.jpg",
+      "bytes": 76535,
+      "sha256": "0f191ebc261ac80758acbb31cfde661228ae9a490c23de52d8a0a8da70882066"
+    },
+    {
+      "path": "assets/previews/Matteoikarieth96__whiteboard-video-skill.gif",
+      "bytes": 72993,
+      "sha256": "a244410dd38b7d2eec1aaacec6c0f2d101ca42fa034064d60b67218f20f88196"
+    },
+    {
+      "path": "assets/previews/Matteoikarieth96__whiteboard-video-skill.jpg",
+      "bytes": 10797,
+      "sha256": "c84907f687676c6671c63415738398d5ed173045ffb90e585d8ec198c83b7bc7"
+    },
+    {
+      "path": "assets/previews/Moessif__code-video-showcase.jpg",
+      "bytes": 32272,
+      "sha256": "8da724af1053a2d8184698e2df35540afef3b46fdc2ef5a7eafce492a80f75f8"
+    },
+    {
+      "path": "assets/previews/Moh4696__cinematic-skill.jpg",
+      "bytes": 13606,
+      "sha256": "5124aada1efa6ea6a626814f0a227e4b48c57f2292bf52636963560875ebf347"
+    },
+    {
+      "path": "assets/previews/Monet-AI-Editor__Monet.jpg",
+      "bytes": 18981,
+      "sha256": "e904796b225672c7962ac180e887ed5a543f769971074a9e7797e907cd398d9d"
+    },
+    {
+      "path": "assets/previews/MuhammadaliMS__pixel-studio.gif",
+      "bytes": 675459,
+      "sha256": "0030b3e46359da8eeedb88a2313f02a4e6c4467219fd6b7253023a23b2e7b982"
+    },
+    {
+      "path": "assets/previews/MuhammadaliMS__pixel-studio.jpg",
+      "bytes": 56090,
+      "sha256": "7044a28544da55127024e56ad497180fb161d7b7c374953a71a126dfdeefa8ef"
+    },
+    {
+      "path": "assets/previews/NOTICE.md",
+      "bytes": 61540,
+      "sha256": "bbbb9de1748561e8d55d5412fcdd96de90150d589d0bb7d2f2937643b481a31f"
+    },
+    {
+      "path": "assets/previews/Nealsun1993__talk-workbench.jpg",
+      "bytes": 16105,
+      "sha256": "4a1aff9c4f24bcec42eba9454ef856bee703474264935a51163adfbff1d62a5b"
+    },
+    {
+      "path": "assets/previews/Neelshah1810__Claude-Video-Skills.gif",
+      "bytes": 488587,
+      "sha256": "7d8a1d54ab0e6040e4409b47dc611ce78c6a29eb4af2d903e1e5c02b109fd74c"
+    },
+    {
+      "path": "assets/previews/Neelshah1810__Claude-Video-Skills.jpg",
+      "bytes": 6360,
+      "sha256": "37dccbae35a1067586e6ede8b561a959ace2611671139e57bd937f433f0896bf"
+    },
+    {
+      "path": "assets/previews/OrenFang__orencut.gif",
+      "bytes": 380903,
+      "sha256": "1f6f04d9153881da3906553a76ae6ed5312b8f3c922eacba6ab3abfec1a110b3"
+    },
+    {
+      "path": "assets/previews/OrenFang__orencut.jpg",
+      "bytes": 16204,
+      "sha256": "189da984383d338778b1122270e602e495756ec11428b10f1f13bf0b5085b87d"
+    },
+    {
+      "path": "assets/previews/OrrrGE__autoRecording.jpg",
+      "bytes": 12146,
+      "sha256": "caf79d83039c38c5921af2f85b704daa9f94049b031115720d7b032c5763d2d9"
+    },
+    {
+      "path": "assets/previews/PHANTOMTONYT__motion-design-skills.gif",
+      "bytes": 1133044,
+      "sha256": "6210efa9500f8a8998942298f117fe7a6012b3c56d05deda35f1fed94cdecbba"
+    },
+    {
+      "path": "assets/previews/PHANTOMTONYT__motion-design-skills.jpg",
+      "bytes": 13818,
+      "sha256": "c821594e2beae30c24eeec4839b3306472528c5a4ef5f4e72f120a4691414700"
+    },
+    {
+      "path": "assets/previews/RohanRatwani__explainer-video-opus-5.5.gif",
+      "bytes": 146059,
+      "sha256": "06b2fc6ca4bf45a00fceeea625eb6eed315256e43df0cf2e012e851bd1b0c543"
+    },
+    {
+      "path": "assets/previews/RohanRatwani__explainer-video-opus-5.5.jpg",
+      "bytes": 14712,
+      "sha256": "10aba13335f12979529818106a13f7d2edca808332698a7f3c7df3bed4d6413f"
+    },
+    {
+      "path": "assets/previews/RoverEva__eva-video-style.gif",
+      "bytes": 540912,
+      "sha256": "faf512cfbf6dc221901037bd790016d478a9f19d6917404f7efdb120cb4b1f07"
+    },
+    {
+      "path": "assets/previews/RoverEva__eva-video-style.jpg",
+      "bytes": 13474,
+      "sha256": "7643eaf52be3f897a9a8d7ffa4c53e5a5207f4a5dce75bb24186dcb13974071e"
+    },
+    {
+      "path": "assets/previews/Rudywizz__rudywizz-motion.jpg",
+      "bytes": 22740,
+      "sha256": "46db6b3530e03ee35e2ffb3fa67eb95f8b42843b43f7923ef153252659d47244"
+    },
+    {
+      "path": "assets/previews/STARDUSTLC666__dsh-remotion.jpg",
+      "bytes": 22990,
+      "sha256": "fb3df3712fb45132161c8e12e682e024d5cb7a76f7995dcf98d1d377798c32ca"
+    },
+    {
+      "path": "assets/previews/SallyRS__video-director.gif",
+      "bytes": 644636,
+      "sha256": "35fa15c8d1339b72433ea1a22339804289d5dfe9fd69c0ec85cdbd73a11ab320"
+    },
+    {
+      "path": "assets/previews/SallyRS__video-director.jpg",
+      "bytes": 35542,
+      "sha256": "14341c7ad28fd863eeca76b991f68a4157d5b19172ce316e9abea3081a276722"
+    },
+    {
+      "path": "assets/previews/Shugar86__vids-studio.jpg",
+      "bytes": 37628,
+      "sha256": "52f6d14b56e2d58be1386b2e3973addf7b924ad900a8ec335c1f321c375e43e0"
+    },
+    {
+      "path": "assets/previews/SunandBean__paper2video.gif",
+      "bytes": 757330,
+      "sha256": "177d0180739de8d2ab938a80355593d0665ef914e77ff5543427b61f69010153"
+    },
+    {
+      "path": "assets/previews/SunandBean__paper2video.jpg",
+      "bytes": 20984,
+      "sha256": "248084dadf75e40561c0eaf4a0e2960c379282d384fcefad9b3f63d2546a4800"
+    },
+    {
+      "path": "assets/previews/SyanChen7__dancing-notes.jpg",
+      "bytes": 28010,
+      "sha256": "7f66bce0f15ac9114f4891bc62f1025080bf5405a8c573622b39b08568c1c8ca"
+    },
+    {
+      "path": "assets/previews/SyedBahjat__claude-stickman-shorts.gif",
+      "bytes": 570634,
+      "sha256": "66842d97b14eaa0ba32a190eccf8e96151f360062443d75aaa9d1af979fcf644"
+    },
+    {
+      "path": "assets/previews/SyedBahjat__claude-stickman-shorts.jpg",
+      "bytes": 14893,
+      "sha256": "853569eadd83aa36a696c758bbbc5e48ca5b83dab87c083a0f788b56b65b2eae"
+    },
+    {
+      "path": "assets/previews/Tejashmakwana__motionmaxxing.gif",
+      "bytes": 58734,
+      "sha256": "678ee7594a7a3ce7c647cbd221f471782f97f906b00d65586764562c337862b1"
+    },
+    {
+      "path": "assets/previews/Tejashmakwana__motionmaxxing.jpg",
+      "bytes": 13363,
+      "sha256": "f8c146920c6d690310de1bca9f6e4a5fa37e53d786105836634fb52abbf03fbd"
+    },
+    {
+      "path": "assets/previews/TheNoumanDev__zero-dollar-studio.gif",
+      "bytes": 383143,
+      "sha256": "6b29adc33b54587ce1af18a23b57ec76fc7248364a424ae8688d45f1b1ab0489"
+    },
+    {
+      "path": "assets/previews/TheNoumanDev__zero-dollar-studio.jpg",
+      "bytes": 18388,
+      "sha256": "2e012e9b0453825be82076c5641d06d84bd80f2bbe1fe80ac8d1270659967df6"
+    },
+    {
+      "path": "assets/previews/TryWorld2026__paper-algorithm.jpg",
+      "bytes": 22121,
+      "sha256": "28c79f183d0fcaf01d71076837952447cd1f5286856231b14d0eb8ceb6bcf666"
+    },
+    {
+      "path": "assets/previews/Tu-Zhenzhao__pocketworld.gif",
+      "bytes": 371759,
+      "sha256": "7a2d0db30041afdd3034569fccf54d8bd949790d88ba3cac1a68b8d04343d3c6"
+    },
+    {
+      "path": "assets/previews/Tu-Zhenzhao__pocketworld.jpg",
+      "bytes": 14459,
+      "sha256": "c9e911c973f43cd6a63806580f75eebb043bf862d3af878fa89efc016ad6b824"
+    },
+    {
+      "path": "assets/previews/TurkiHassan__arabic-launch-video.jpg",
+      "bytes": 55338,
+      "sha256": "a31fd09a659a9b49cad483348fdd35c45592a7427e49823f5395b6d29d1c85ee"
+    },
+    {
+      "path": "assets/previews/WhiteTowerAI__cut-as-code.jpg",
+      "bytes": 5569,
+      "sha256": "6e6fde8185ffb849f88253351eed54e4fba1e4e265eff02d398df5ec5a8af087"
+    },
+    {
+      "path": "assets/previews/Win-Hao__music-mv.gif",
+      "bytes": 716333,
+      "sha256": "65729907aa9b6d524d27e1f46ce575f2ce0cb0a0747ee98042b1b3194d502556"
+    },
+    {
+      "path": "assets/previews/Win-Hao__music-mv.jpg",
+      "bytes": 40859,
+      "sha256": "99b8053e4b64aa0078aee89cc1c104bc7fe418cdb18ef90caa801de908121e37"
+    },
+    {
+      "path": "assets/previews/Xiangyu-CAS__rea-capcut.jpg",
+      "bytes": 16959,
+      "sha256": "bb446fc6be000f60eaecadf027e0a2e54d268fd69ee3097375197cc760fbb653"
+    },
+    {
+      "path": "assets/previews/XuHo-IT__Content-Agent-Kit.jpg",
+      "bytes": 13053,
+      "sha256": "7e6d178c727b30149895c1f2dae9691abfde2b1b9a3fe6172ef5d9773aea8bb2"
+    },
+    {
+      "path": "assets/previews/YKLovePython__halfsize.jpg",
+      "bytes": 11775,
+      "sha256": "6a421c7f2c45e4734b55c7ea4c38e6d67bb43e1a368e634069af82ebb02d096c"
+    },
+    {
+      "path": "assets/previews/YahyaLendani__motionbrief-claude-skills.gif",
+      "bytes": 211248,
+      "sha256": "d58a82b279a6da27f2d94629197aea0386a7e1d6e65789cbaa3fbedfe2594f8b"
+    },
+    {
+      "path": "assets/previews/YahyaLendani__motionbrief-claude-skills.jpg",
+      "bytes": 5527,
+      "sha256": "1b004865a012424b38a6bbc5d144594bdaf2b065d60d195144f707af31331088"
+    },
+    {
+      "path": "assets/previews/YanKaFei__ascii-h3-director.jpg",
+      "bytes": 27921,
+      "sha256": "1668c2d6db7925663e5eb200348723296103a1b49b5c5c02279670a25e575093"
+    },
+    {
+      "path": "assets/previews/Yuuhann1999__agent-storyboard.gif",
+      "bytes": 131206,
+      "sha256": "01a8e086153bb94280408228bd73413041cbcc774484832cba4c02970db65caa"
+    },
+    {
+      "path": "assets/previews/Yuuhann1999__agent-storyboard.jpg",
+      "bytes": 17129,
+      "sha256": "4e8286fd2377be1a76088c4165c5f763ca371f1ca72df575fcbcd8f5b14a365c"
+    },
+    {
+      "path": "assets/previews/ZLHad__OpenVideoHarness.jpg",
+      "bytes": 64971,
+      "sha256": "6965c05b5ba792cf873c98c42e304dd3ad2498dbac99c749b61ae76d68c253c1"
+    },
+    {
+      "path": "assets/previews/Zane-0x5a__remotion-director.jpg",
+      "bytes": 2454,
+      "sha256": "f3973729367f4f9219277e85ea264e0c11675328f6ac49507c377097cbe0b3eb"
+    },
+    {
+      "path": "assets/previews/aaitor__skill-video-studio.gif",
+      "bytes": 57864,
+      "sha256": "e51842c803419aa0f0a5ad1c533bd6f6f90f7f4612c234242b756fa4ffbe2aed"
+    },
+    {
+      "path": "assets/previews/aaitor__skill-video-studio.jpg",
+      "bytes": 15465,
+      "sha256": "db466b62ccd0c1af6c126210b9504a9a7e17e73cd49c74268b58715a6e0d835c"
+    },
+    {
+      "path": "assets/previews/acelera-agency__html-animation.gif",
+      "bytes": 246120,
+      "sha256": "6e03d7dea8dd6ca56b1f4f456079c41d9ea1544ec63400aa3042790c1ec4adec"
+    },
+    {
+      "path": "assets/previews/acelera-agency__html-animation.jpg",
+      "bytes": 16104,
+      "sha256": "007f2a50b82dfbec7b1a5950687c9618a0eda0f3efdb628e929875112b862a2f"
+    },
+    {
+      "path": "assets/previews/actionow-ai__vvv.jpg",
+      "bytes": 16018,
+      "sha256": "f61d9bcc0fa3d36d4b2b20799b50c28abce2c4ab539a99637172b608a6ecc654"
+    },
+    {
+      "path": "assets/previews/adunext__adu-motion-video.gif",
+      "bytes": 341590,
+      "sha256": "cd01e33bc5692ae4448fe060ea900ef9c14c8d8cd9d3a54ebfd0c7bad9bd298f"
+    },
+    {
+      "path": "assets/previews/adunext__adu-motion-video.jpg",
+      "bytes": 7709,
+      "sha256": "25f01f030c234cab8ab01da4270404022506f34e3247fb92ec7e5965833c4704"
+    },
+    {
+      "path": "assets/previews/ahmdd4vd__MotionCraft.gif",
+      "bytes": 197080,
+      "sha256": "e42df0bf995372f7d894355d26b0c53b585dd745a10ad9442a392a8cdd0a21bc"
+    },
+    {
+      "path": "assets/previews/ahmdd4vd__MotionCraft.jpg",
+      "bytes": 4360,
+      "sha256": "2f4f740fef248107e71ab6a86eebe2d198a8b2c03344c7c0f6b7c390d20dfc7e"
+    },
+    {
+      "path": "assets/previews/alchaincyf__huashu-art-motion.gif",
+      "bytes": 193812,
+      "sha256": "5f5ec4d0bff370047ce4c9b4897440072be9a64b66eee07baade89bc7945998a"
+    },
+    {
+      "path": "assets/previews/alchaincyf__huashu-art-motion.jpg",
+      "bytes": 27241,
+      "sha256": "6b44e3b5d305b996ee4f4953d2103d3d07b84025f471d4e3ddf5fb9bf2861e48"
+    },
+    {
+      "path": "assets/previews/alexgreensh__anidoodle.gif",
+      "bytes": 302693,
+      "sha256": "ac7b879e19184db4604850a107668a9b552dc3099ce17329acb79022766acb36"
+    },
+    {
+      "path": "assets/previews/alexgreensh__anidoodle.jpg",
+      "bytes": 33448,
+      "sha256": "8e21bf265033c510ca8908099d4947c8eaf9f132ef4beec5361edba9f9040a48"
+    },
+    {
+      "path": "assets/previews/alisadiq-ai__favstash-ai-video-editing-skills.jpg",
+      "bytes": 23847,
+      "sha256": "5fc60062f4a99f42bd2fe9559611ae55f6196f19efef46b41815497c1a0d771a"
+    },
+    {
+      "path": "assets/previews/artemiimillier__cartoon-skill.jpg",
+      "bytes": 24307,
+      "sha256": "cfd6d8187a9a71f445ccac98e3a4cf4339c5803c5e6162710c0a360eda9db2b3"
+    },
+    {
+      "path": "assets/previews/artemiimillier__skill-multik.jpg",
+      "bytes": 21966,
+      "sha256": "8e013f98ee75a0d417b8998cc448d09831b56a255fe99fa4e820ed5edd6da467"
+    },
+    {
+      "path": "assets/previews/autoip__dreamfab.jpg",
+      "bytes": 15674,
+      "sha256": "2f0d55a35fa1d5f56c107fdc88f3f47c294871a9d2379213b107e13954a10f8c"
+    },
+    {
+      "path": "assets/previews/axtonliu__video-illustrator.jpg",
+      "bytes": 11733,
+      "sha256": "149e3c8de02b89cc890cccbc8fac88c64a973ad0d8ae2c43ff46562eb7fa6533"
+    },
+    {
+      "path": "assets/previews/bangtutorial__bang-motion.jpg",
+      "bytes": 24383,
+      "sha256": "524b975a999c2eda264d8db061a04f138ed23daa4e1687b7a0cc14f8d06a5fc3"
+    },
+    {
+      "path": "assets/previews/bassimeledath__manimate.gif",
+      "bytes": 39870,
+      "sha256": "aae5abffeb649a3647fd46494f5042bb84e3ecc98f849ac8141ddea0ed0ba2fa"
+    },
+    {
+      "path": "assets/previews/bassimeledath__manimate.jpg",
+      "bytes": 6571,
+      "sha256": "90303d21f6de25d1c6e8b9d5dacca9e945506f5c5114d73f692e2cd9061a59dc"
+    },
+    {
+      "path": "assets/previews/bbylw__hyperframes-cn.jpg",
+      "bytes": 30016,
+      "sha256": "6e90f54acee257b8998ad8d6fdef0b15af9655f8f1894614d6abec770e3b9c6e"
+    },
+    {
+      "path": "assets/previews/beriki770-ship-it__code-animations.jpg",
+      "bytes": 22386,
+      "sha256": "d0cc4777de80e3714461795b38395965deeb22e0fb3ff67c60397252aabe4415"
+    },
+    {
+      "path": "assets/previews/buildwithhanif__claude-animation-skill.jpg",
+      "bytes": 38442,
+      "sha256": "98ab711cf4b3807566fd93823af812829b3b716d04692f2071b1fa67774bdf75"
+    },
+    {
+      "path": "assets/previews/cclank__lanshu-animated-architecture-diagram.gif",
+      "bytes": 126064,
+      "sha256": "60d4381f26dabf161789c61f81ff6ab99afd04b792b06b7dfc6791300c53679a"
+    },
+    {
+      "path": "assets/previews/cclank__lanshu-animated-architecture-diagram.jpg",
+      "bytes": 42997,
+      "sha256": "1ff7d9452309659d9c79a5e0c8a8f968c600a28f3698830ee55c7855d639e3da"
+    },
+    {
+      "path": "assets/previews/charlie947__motion-graphics-skills.gif",
+      "bytes": 249796,
+      "sha256": "2c57485892381ee66c6e47c59b4242e284b2d98cffc577ae2e917ca12a032718"
+    },
+    {
+      "path": "assets/previews/charlie947__motion-graphics-skills.jpg",
+      "bytes": 7634,
+      "sha256": "904eaf65a09349c41bac9b620de2906cd85fcaeb9146b21b4d64b32fbe847863"
+    },
+    {
+      "path": "assets/previews/chenyuxiaojin__cyxj-hyperframes.jpg",
+      "bytes": 21661,
+      "sha256": "3c28f8818cf58e562ba584a20700d97bbd04670b021bf890b977186fadfde43e"
+    },
+    {
+      "path": "assets/previews/chrisopal__narrated-video-studio.gif",
+      "bytes": 102372,
+      "sha256": "5d2d6c421b5396cb840bac545053761a1f8e05fdb9b11b1df8c99b64d1bd1948"
+    },
+    {
+      "path": "assets/previews/chrisopal__narrated-video-studio.jpg",
+      "bytes": 16934,
+      "sha256": "3f89c231c157bdb756524cfb60558efdb8296b0ca3703bff2d8f3d1895a4a5c3"
+    },
+    {
+      "path": "assets/previews/clipugc__ClipUGC-CLI.jpg",
+      "bytes": 10791,
+      "sha256": "6c7a3f50f0ebbd6b6d922a53999d22318136642248d46f62960af8da0a2d05d3"
+    },
+    {
+      "path": "assets/previews/codepawl__creator-generalist.gif",
+      "bytes": 237132,
+      "sha256": "ed64eb1ee82ade8fa407dbf947a54173531910e6ae6e29ae8f86a557ca5263a2"
+    },
+    {
+      "path": "assets/previews/codepawl__creator-generalist.jpg",
+      "bytes": 62925,
+      "sha256": "dabb30856c54368436b8fec05f766e1ba3eb37f572c2339847f6a50abcf98998"
+    },
+    {
+      "path": "assets/previews/codie1982__chorono-editor.jpg",
+      "bytes": 9244,
+      "sha256": "78cf7c704e1a233ca476f3f80f25f910df7ac05ef7d0a29fb8aa050fb15789b1"
+    },
+    {
+      "path": "assets/previews/crawfordxx__paper-cut-video-skill.jpg",
+      "bytes": 88833,
+      "sha256": "ca55f3ad62d00d303feaef3c4a070a5b41c7c72d0d4ef5ebf6d05ea127c264cd"
+    },
+    {
+      "path": "assets/previews/crawfordxx__xiaoma-studio.gif",
+      "bytes": 94627,
+      "sha256": "10fb40f60ef463e96aaae0fb6f56886435d6c98b258b44b17afd24aca87f63b9"
+    },
+    {
+      "path": "assets/previews/crawfordxx__xiaoma-studio.jpg",
+      "bytes": 6424,
+      "sha256": "d0b23edc76fce8be40b3f24d52ce122be58d1d850f5ad6aaff526a6226f0900e"
+    },
+    {
+      "path": "assets/previews/crimeacs__product-demo-director.gif",
+      "bytes": 281067,
+      "sha256": "61fe6b7f259a79b3400ceea715b19a728336dca21e30c3d88f66a6c424acfb08"
+    },
+    {
+      "path": "assets/previews/crimeacs__product-demo-director.jpg",
+      "bytes": 28019,
+      "sha256": "51139895a7c2e82c8cdf302a3d110756642885f0e900ef673d839914ee60f35b"
+    },
+    {
+      "path": "assets/previews/cymcymcymcym__notes-to-video.gif",
+      "bytes": 117106,
+      "sha256": "39d465af393425596a03057f571a64134d50754f4f27c05dc6e9c44924a420c0"
+    },
+    {
+      "path": "assets/previews/cymcymcymcym__notes-to-video.jpg",
+      "bytes": 8009,
+      "sha256": "cf11709414f941dcbb11bbea3391eb5aaa40222811561f6e3703d0bb89059dd6"
+    },
+    {
+      "path": "assets/previews/daiyixiang666__hat9-motion.jpg",
+      "bytes": 36064,
+      "sha256": "b559c89e55d421ee63c5a80370f7b2eb1a62684b456960085a91453284abcada"
+    },
+    {
+      "path": "assets/previews/dan2756__ReelForge.jpg",
+      "bytes": 14589,
+      "sha256": "ede41eb079bf607c0291148473dfe6aa8104ef59a78c711e24e84405838b86e2"
+    },
+    {
+      "path": "assets/previews/dauletbekalim__motion-ui-videos.gif",
+      "bytes": 762894,
+      "sha256": "6b2327ab0e7bb1285565fdee6c9bc815588e1a5dec15c250eb36aa6d518dc1db"
+    },
+    {
+      "path": "assets/previews/dauletbekalim__motion-ui-videos.jpg",
+      "bytes": 16193,
+      "sha256": "c56746539fef0870665f8512a2882aae6cbe1798aa8c40b193cf1c2149551b9f"
+    },
+    {
+      "path": "assets/previews/david-d2c2__motion-promo-reels.gif",
+      "bytes": 109384,
+      "sha256": "efd19b49e2d6e2f075b5d4472244492bf26b3561c6d4c5cad2351e4f1ed1ca2d"
+    },
+    {
+      "path": "assets/previews/david-d2c2__motion-promo-reels.jpg",
+      "bytes": 12969,
+      "sha256": "289e3ca1661247e2a3a12a8c7f4331c2c9062725b4df6dcea314e9704b817abf"
+    },
+    {
+      "path": "assets/previews/davidcervinka__vibe-editing.gif",
+      "bytes": 248586,
+      "sha256": "9164aa77fc07586c6737aac6ddd83fe955ab1942f0ab555299a2e9a23a8299f8"
+    },
+    {
+      "path": "assets/previews/davidcervinka__vibe-editing.jpg",
+      "bytes": 13122,
+      "sha256": "9f00cd557d2a6aaa8c69133041f9b720be810185b1613f5a378c99e8f0cc0791"
+    },
+    {
+      "path": "assets/previews/deenukhan__animation-styles.jpg",
+      "bytes": 15984,
+      "sha256": "d8f27b3b3393492150c865982f56ed7611b6ff8387c2a995a06553fd8a72706e"
+    },
+    {
+      "path": "assets/previews/denyakortunov__family-travel-editor.jpg",
+      "bytes": 28919,
+      "sha256": "7a933be464d053c02e3630f1b2f16b852b6dbb2f193a9f4ecd593689ae98b701"
+    },
+    {
+      "path": "assets/previews/diffusionstudio__lottie.gif",
+      "bytes": 128337,
+      "sha256": "50a40f5a631b84985999f2ed7f0337eb00fd384c27feb026fdc9f6628b4feefd"
+    },
+    {
+      "path": "assets/previews/diffusionstudio__lottie.jpg",
+      "bytes": 13999,
+      "sha256": "6713242f9a8938afafc9106f28318f22339ec47ace9e866be5a365d81458b0d4"
+    },
+    {
+      "path": "assets/previews/digitalsamba__claude-code-video-toolkit.jpg",
+      "bytes": 15254,
+      "sha256": "671dadf7ea70d85cf78bd232336dc2311cd74f4e1ed9d48a649fcda512ccfecc"
+    },
+    {
+      "path": "assets/previews/dillydog580__animate-roblox-characters.gif",
+      "bytes": 103633,
+      "sha256": "6c2a22271370a13c46f48074fc70d722d2d536aa22cef96fb35e128421a10595"
+    },
+    {
+      "path": "assets/previews/dillydog580__animate-roblox-characters.jpg",
+      "bytes": 18516,
+      "sha256": "17e4f33f683235b582726304bf4039c3a2984c1ccd7eeee469d73f1ab2a55781"
+    },
+    {
+      "path": "assets/previews/dovudhusan__viral-hook-reels-skill.jpg",
+      "bytes": 29807,
+      "sha256": "b5051f4dbb36650091a0a353a1a41b8c166eb8536ae529b92b385fcf9218a240"
+    },
+    {
+      "path": "assets/previews/echoD886__dramacanvas-ai-filmmaking-mcp.jpg",
+      "bytes": 11896,
+      "sha256": "a6d557336b7cfa8f956171e625164355cfe628df2ca485a99b276afe55e9d5fa"
+    },
+    {
+      "path": "assets/previews/edenfunf__reelmimic.gif",
+      "bytes": 688599,
+      "sha256": "5e59f8097881c5858c9d3c545e932c7b1c38c2cb9a92b7192c7770eed78e3af8"
+    },
+    {
+      "path": "assets/previews/edenfunf__reelmimic.jpg",
+      "bytes": 11486,
+      "sha256": "e3c818a9d67894d172fd8bc236ca8b4a4ca9880941f8aa1e8a16fbb2f63e7b05"
+    },
+    {
+      "path": "assets/previews/edotheDev__claude-video-kit.jpg",
+      "bytes": 21505,
+      "sha256": "97dc073d436dd596f72c31ba1470a04a807e790ba63e281dcb38a88af7735058"
+    },
+    {
+      "path": "assets/previews/ekanshvcpkg__VBASE.gif",
+      "bytes": 89962,
+      "sha256": "501bda1b3dc07485a2cee099c68bff7d18fbad1af86b28fd2d392ac668ea2ccf"
+    },
+    {
+      "path": "assets/previews/ekanshvcpkg__VBASE.jpg",
+      "bytes": 14001,
+      "sha256": "9f30e8829ac766a1fffd6ba4cf47ec084062f42e6abee21fcfe78097e0786000"
+    },
+    {
+      "path": "assets/previews/ekomen77__erko-ai-video-engine.gif",
+      "bytes": 328670,
+      "sha256": "c1b02fa80cd2cb947656e5d99debfc944454de424dca29406261321e2cf1a3f1"
+    },
+    {
+      "path": "assets/previews/ekomen77__erko-ai-video-engine.jpg",
+      "bytes": 14788,
+      "sha256": "ef9f19255c6f257d9410e8d50b3f87c10f5fd6b39c9fbd2b0865fad7fed4c0eb"
+    },
+    {
+      "path": "assets/previews/erduo1998-cell__erduo-broll-loop-engineering.gif",
+      "bytes": 84423,
+      "sha256": "193a8e5939a7bb24a09e5926eef03eb2b30306177dfeac8eb21b12f0b2b5ee05"
+    },
+    {
+      "path": "assets/previews/erduo1998-cell__erduo-broll-loop-engineering.jpg",
+      "bytes": 4815,
+      "sha256": "bce44de44db20cdbf0d83df4a6cf5fad5a89ae9037bf3c82ece2ad1aa0355a32"
+    },
+    {
+      "path": "assets/previews/erduo1998-cell__video-script-builder.jpg",
+      "bytes": 21843,
+      "sha256": "a5bcdf2fd2b050984c84bea7f46e1ea435c47a5b20f80fb953f088b9be0894c1"
+    },
+    {
+      "path": "assets/previews/erduo1998-cell__vidmuse-video-creator.jpg",
+      "bytes": 26952,
+      "sha256": "c2382d843814481863b81e168022f0d14b67376aa268711f33541ee0d8db05cc"
+    },
+    {
+      "path": "assets/previews/eternityspring__reelbench-skills.jpg",
+      "bytes": 31831,
+      "sha256": "6612146139107f9ca42e9b2709aead78d4793544d7a748f347c4c425e44cb97c"
+    },
+    {
+      "path": "assets/previews/famfamfam__code-cartoon.jpg",
+      "bytes": 9708,
+      "sha256": "809ddb8d5ecd351a36b541ad3f7de19c9a81168551ab91792f40ec40fa759788"
+    },
+    {
+      "path": "assets/previews/fantuan-lab__animated-sticker-studio.gif",
+      "bytes": 312275,
+      "sha256": "876c5b4c2aaf1768dac36f32fe69b6d06380153733fe90dea8babe88f99a6ccd"
+    },
+    {
+      "path": "assets/previews/fantuan-lab__animated-sticker-studio.jpg",
+      "bytes": 11019,
+      "sha256": "24a371a6cd5677b37789633ea7d9c29f079256359ebfb8cead63069505079ee1"
+    },
+    {
+      "path": "assets/previews/fendouai__ViralForge.jpg",
+      "bytes": 28816,
+      "sha256": "7371f0a9e67efa6a199832fefb2a465b35a69ee25d99b94826328dc5e8495f85"
+    },
+    {
+      "path": "assets/previews/ffroliva__gflow-cli.gif",
+      "bytes": 36124,
+      "sha256": "fba940f23ac1e2e3533ef409631feb160e8121f6fef0d33e664c7574cec4c93c"
+    },
+    {
+      "path": "assets/previews/ffroliva__gflow-cli.jpg",
+      "bytes": 30389,
+      "sha256": "72f35faf3e27a262ef6251d328b90f72282a7ade6fa55299f8abd9e599d52571"
+    },
+    {
+      "path": "assets/previews/fltman__infofilm.jpg",
+      "bytes": 26687,
+      "sha256": "a2fdc9f4ccd21a265fad183005aa38d0177ee3617eb59c34600bf433c129472c"
+    },
+    {
+      "path": "assets/previews/frankShan001__CutVoke.gif",
+      "bytes": 418782,
+      "sha256": "09b4297f8e38aed74d6ae7f495539a79623e117a86d91612829c124b398be0ed"
+    },
+    {
+      "path": "assets/previews/frankShan001__CutVoke.jpg",
+      "bytes": 12226,
+      "sha256": "7a63922967e1d6ea99a1426474adda419810a8157f572757428579c200bf50ec"
+    },
+    {
+      "path": "assets/previews/garycaogan__gary-pixel-diary.jpg",
+      "bytes": 24570,
+      "sha256": "7d1a728457799786095bc363545515f20654b9d25b983f97a9ab52756a139e2a"
+    },
+    {
+      "path": "assets/previews/gmpetrov__agent-screenplay.jpg",
+      "bytes": 15074,
+      "sha256": "affd10142439db1eb3444ba6f1511eea8c97085eb1968dbec1ac9713e5fe6257"
+    },
+    {
+      "path": "assets/previews/gnawbit__tabretake.gif",
+      "bytes": 38274,
+      "sha256": "d012d24ee9502304671664fca2f52c25430e7f523d6ed5d82aa854332a3c5c66"
+    },
+    {
+      "path": "assets/previews/gnawbit__tabretake.jpg",
+      "bytes": 9742,
+      "sha256": "572e12147bd0f11249ad5fc881fe036b22b236545bf481c880189c16e928092b"
+    },
+    {
+      "path": "assets/previews/gnipbao__story-to-handdrawn-video.jpg",
+      "bytes": 56567,
+      "sha256": "ea6a4ad4771f666244bb4462aed6942b165587ced9c62d4154efc77805fb8d9f"
+    },
+    {
+      "path": "assets/previews/gnipbao__vibe-zhishi.jpg",
+      "bytes": 33879,
+      "sha256": "80e113b5d29ed190f6eed27b66adf9233a953f95b4d81069d0734cb9e3d98a5a"
+    },
+    {
+      "path": "assets/previews/gquthier__autonomous-sop-video.jpg",
+      "bytes": 18597,
+      "sha256": "ee158dd488bee9241d6612e842a88ac210e31934b75d8da0fb5da2ca1a71a5a4"
+    },
+    {
+      "path": "assets/previews/hahadu4520__newcut-video-clipping-skill.jpg",
+      "bytes": 26112,
+      "sha256": "198f1af19a570431564e10da0e315829695653fd2a1e0210beee5747d101dcb4"
+    },
+    {
+      "path": "assets/previews/haiderfarooq3__khan-explainer.jpg",
+      "bytes": 12403,
+      "sha256": "7c8d7ba0a99316592d79c51e73f67fbb711234b5e4669153e836e455d7340516"
+    },
+    {
+      "path": "assets/previews/haiderfarooq3__paper-reel.jpg",
+      "bytes": 20957,
+      "sha256": "70ba8d902a1cdba2ebc249d7d85eb8f805703262ec860af9db1e921081171b5a"
+    },
+    {
+      "path": "assets/previews/hetpatel-11__Adobe_Premiere_Pro_MCP.jpg",
+      "bytes": 25942,
+      "sha256": "dffb7925362d41f9fb9f93e6fdcbc45b1c444ed5acd2d4e653901f504b4b1d36"
+    },
+    {
+      "path": "assets/previews/heygen-com__hyperframes.jpg",
+      "bytes": 30016,
+      "sha256": "6e90f54acee257b8998ad8d6fdef0b15af9655f8f1894614d6abec770e3b9c6e"
+    },
+    {
+      "path": "assets/previews/hi-nikola__hand-drawn-explainer-video-nikola.jpg",
+      "bytes": 24330,
+      "sha256": "90274b4f4801511a2abdf439bbfab01c651dbc22d2970a85310dfc0c75875b67"
+    },
+    {
+      "path": "assets/previews/hildlabs__openrig-studio.gif",
+      "bytes": 51615,
+      "sha256": "61dd56dc096e01bf66a079aae91f7143de9dd45db0fca6429c3fa519b547fcb1"
+    },
+    {
+      "path": "assets/previews/hildlabs__openrig-studio.jpg",
+      "bytes": 25855,
+      "sha256": "ae4f87e418d8e57f6c1fec951a028dd767f208b34ff18486475903fb89cec1a1"
+    },
+    {
+      "path": "assets/previews/howseen-ai__claude-motion-design.gif",
+      "bytes": 907398,
+      "sha256": "d781dd49ab3851135cab847203b6f4bf15201a70955b33304ee1ea7c939ab023"
+    },
+    {
+      "path": "assets/previews/howseen-ai__claude-motion-design.jpg",
+      "bytes": 10469,
+      "sha256": "964158bdaca59929eb74ee1e5b846e32c134694186b3b8ef24c1a2de97f35e7f"
+    },
+    {
+      "path": "assets/previews/hraness__slopcamera.jpg",
+      "bytes": 10999,
+      "sha256": "9a451030df111f03c78b71e92f0d83f9de452e049fe4ccc73164ebd9b6510143"
+    },
+    {
+      "path": "assets/previews/hub-ki__video-generation.gif",
+      "bytes": 113836,
+      "sha256": "4d9517acb5757bccd3399b714c3a9881e8dd365bcedefd2dff27c0d0e140635e"
+    },
+    {
+      "path": "assets/previews/hub-ki__video-generation.jpg",
+      "bytes": 15406,
+      "sha256": "b6fa6a2352005d7256dfe934888b7ff30fb9378317d4a091c4a8cd4692b32c7f"
+    },
+    {
+      "path": "assets/previews/hubeiqiao__og-video-preview.gif",
+      "bytes": 248718,
+      "sha256": "0e81a0547778a16f4eec0bd56c2bda5ca907f46c1f106eca2ba2edb184500cd6"
+    },
+    {
+      "path": "assets/previews/hubeiqiao__og-video-preview.jpg",
+      "bytes": 24175,
+      "sha256": "f3d27ef01b365f8b9ef62381918fa2193d82bc3fd07ebe043b5a70b1c88d5867"
+    },
+    {
+      "path": "assets/previews/hughminhphan__motion-kit.gif",
+      "bytes": 223232,
+      "sha256": "903c0cf7ad3fb92547ab264f8fb13aeff89a421aa04291b56a4199612abacc01"
+    },
+    {
+      "path": "assets/previews/hughminhphan__motion-kit.jpg",
+      "bytes": 14946,
+      "sha256": "da69ea8445bffc7ca65a30f3e225a5a1f17e12bb6a71b4c6634047994fc370f9"
+    },
+    {
+      "path": "assets/previews/huynhcongdac__story-video-skill.jpg",
+      "bytes": 20470,
+      "sha256": "1d372a28fb286ca0508c0f7973c737ceb493595d24d9281fda8b1f28275e4e11"
+    },
+    {
+      "path": "assets/previews/iart-ai__ad-video-skills.gif",
+      "bytes": 292238,
+      "sha256": "52688cd11c9e95691913c76ab93aa2b8292cee583df0545758d0a5b25c8645e0"
+    },
+    {
+      "path": "assets/previews/iart-ai__ad-video-skills.jpg",
+      "bytes": 12869,
+      "sha256": "dc4c602ad0310983cf4964cfac830c018726793be40bb0194f4e75a481ac11bb"
+    },
+    {
+      "path": "assets/previews/iart-ai__data-animation-skills.gif",
+      "bytes": 377282,
+      "sha256": "ba4135c1bf620b21bde1ec418dde5192e9282ea1af2a063086b606ffc80c529b"
+    },
+    {
+      "path": "assets/previews/iart-ai__data-animation-skills.jpg",
+      "bytes": 10718,
+      "sha256": "299d8aa9934a286e8e8fd4baecd43846ac63d62e587fbcd310e15eeb70b7e5f6"
+    },
+    {
+      "path": "assets/previews/iart-ai__ecommerce-video-skills.gif",
+      "bytes": 268869,
+      "sha256": "e7399afc18fe852b95977f073b6e15a0b628446437a3af5e388ec9f8da82c797"
+    },
+    {
+      "path": "assets/previews/iart-ai__ecommerce-video-skills.jpg",
+      "bytes": 7484,
+      "sha256": "eeded1ac982bdb968cfa1c569b5052bc956067285c52c3d8bc4fb09721c2f37f"
+    },
+    {
+      "path": "assets/previews/iart-ai__explainer-video-skills.gif",
+      "bytes": 211318,
+      "sha256": "b9c3fa8f286970423feabfa95d024e6e94ee8c4fb9651e5e663722135c64ad63"
+    },
+    {
+      "path": "assets/previews/iart-ai__explainer-video-skills.jpg",
+      "bytes": 6530,
+      "sha256": "b6933759cb0bec5b05c14e2170f0218b10aada41fef96b49d5d56f8af77e0a93"
+    },
+    {
+      "path": "assets/previews/iart-ai__javascript-animation-skills.gif",
+      "bytes": 768107,
+      "sha256": "20578cf013bec1e7156245e85351efb51e300af93c9d2b4d30150980b0f6ea7d"
+    },
+    {
+      "path": "assets/previews/iart-ai__javascript-animation-skills.jpg",
+      "bytes": 24055,
+      "sha256": "752ec04f5cbbe84a1cf24584bf1a91a71031abf75be079b3a952b7a6b7b8a57a"
+    },
+    {
+      "path": "assets/previews/iart-ai__kinetic-typography-skills.gif",
+      "bytes": 232723,
+      "sha256": "f1e17bbbc18399864e161a34c8fdc3c2f2c0963988a4667bd527fbce6a34f385"
+    },
+    {
+      "path": "assets/previews/iart-ai__kinetic-typography-skills.jpg",
+      "bytes": 10736,
+      "sha256": "0aa7fe2c814bb1e07d3b6973605b3125487258581b4f04dc977397da0c6ba3c1"
+    },
+    {
+      "path": "assets/previews/iart-ai__map-animation-skills.gif",
+      "bytes": 417280,
+      "sha256": "b1856b042571bb5a863a3dce38c5619547035180572925d2bb1b88233873ca8b"
+    },
+    {
+      "path": "assets/previews/iart-ai__map-animation-skills.jpg",
+      "bytes": 12034,
+      "sha256": "64b17d820596b7d517bdea17198fefb0677b23dce4838fe27f97f09020eabaee"
+    },
+    {
+      "path": "assets/previews/iart-ai__motion-design-skills.gif",
+      "bytes": 213142,
+      "sha256": "9476f7662bf031b490330434ad70d15f00f9fe754ff120a629331a30c89f905b"
+    },
+    {
+      "path": "assets/previews/iart-ai__motion-design-skills.jpg",
+      "bytes": 7958,
+      "sha256": "d7e0a372b49c5ffd4b4c064890fed6cbb81ef410134a6f451a64eb6865ee3a39"
+    },
+    {
+      "path": "assets/previews/iart-ai__motion-skills.gif",
+      "bytes": 234778,
+      "sha256": "f7418ab2cf2a671861be09b5c1c7f92e9b75109b62d7ba989863f13f4c0a0f47"
+    },
+    {
+      "path": "assets/previews/iart-ai__motion-skills.jpg",
+      "bytes": 12486,
+      "sha256": "90b6ee534ae3a0b6b86c673578e1a9fa6fb395362091004c770f679db1d8f173"
+    },
+    {
+      "path": "assets/previews/iart-ai__text-message-video-skills.gif",
+      "bytes": 239533,
+      "sha256": "45ede7a42ff5661fa20755f35bb275751e9055c722f2cdf4954a985907b1a2e4"
+    },
+    {
+      "path": "assets/previews/iart-ai__text-message-video-skills.jpg",
+      "bytes": 8214,
+      "sha256": "4932c5caf9c853fea2071ea7ae8a28cec8d255494fbac3dae1fb7e489f35f45e"
+    },
+    {
+      "path": "assets/previews/iart-ai__tiktok-video-skills.gif",
+      "bytes": 212640,
+      "sha256": "f5a376f30bafa8abf88a7c6966bf31c9722e5df886bca2a6b74a4a4e5860aa92"
+    },
+    {
+      "path": "assets/previews/iart-ai__tiktok-video-skills.jpg",
+      "bytes": 7899,
+      "sha256": "7876731f5a946f3dc03d15d89f7e120d9ea44890056aebb9513d9c36ed19e7a1"
+    },
+    {
+      "path": "assets/previews/iart-ai__youtube-video-skills.gif",
+      "bytes": 220545,
+      "sha256": "b5eb6b2951df8fd8630bb20d04dd619e7ec0b3da8b48def970ce684005b863fe"
+    },
+    {
+      "path": "assets/previews/iart-ai__youtube-video-skills.jpg",
+      "bytes": 6013,
+      "sha256": "d3933b67b7e73a34181b5699d10d3f0243ed7f2f4a8a943f1da0d3e82d56bb2d"
+    },
+    {
+      "path": "assets/previews/index.json",
+      "bytes": 104193,
+      "sha256": "7d5abca63b216b179542b5aecdd90a33abd62be1618ab28cf1b5525be54ee812"
+    },
+    {
+      "path": "assets/previews/indieshade__video-director-workflow.jpg",
+      "bytes": 22711,
+      "sha256": "c1ba670c3c141fc262e29f6108975674541130895048a5260f0a2d92e4e3f968"
+    },
+    {
+      "path": "assets/previews/intelligent-iterations__ii-content-engine.jpg",
+      "bytes": 54529,
+      "sha256": "2bb0d11346b4d9d7d0a3cb5fb0cc0eada66952c43e9aa2b7d753ddb5dc913162"
+    },
+    {
+      "path": "assets/previews/isaachang__motion-video-workflow.gif",
+      "bytes": 340032,
+      "sha256": "e230a879110c086552b953d77fdb06bca2379370bdae3c3db2fe2a78cd7d8d23"
+    },
+    {
+      "path": "assets/previews/isaachang__motion-video-workflow.jpg",
+      "bytes": 11584,
+      "sha256": "6294ec8fddf6eccf8a2e510b98e30d6ea488e97daa3f2133c92a8a633d44ea0e"
+    },
+    {
+      "path": "assets/previews/isabellagreco1997__script-to-video.gif",
+      "bytes": 496201,
+      "sha256": "a9c0bafcd36fba7583894f453fd3d63a1860b72577496cdfd46ea02363e27ea7"
+    },
+    {
+      "path": "assets/previews/isabellagreco1997__script-to-video.jpg",
+      "bytes": 8165,
+      "sha256": "e1ab6c00632dcac448780e7e44b00c6c8bbe1b4e76ad1d934953028af6636ee8"
+    },
+    {
+      "path": "assets/previews/itwanger__one-minute-remotion.gif",
+      "bytes": 73208,
+      "sha256": "27664e670d2cf62a159e50fafa2230cfb3e929ae68f9b376d05ebe1b373753a3"
+    },
+    {
+      "path": "assets/previews/itwanger__one-minute-remotion.jpg",
+      "bytes": 12786,
+      "sha256": "2c10bd8d937461bad36bafe135f75d0dfb8414f5136b82791e00fd23f5128864"
+    },
+    {
+      "path": "assets/previews/itwanger__vibe-science.jpg",
+      "bytes": 16011,
+      "sha256": "c82dfdc190213da078d7480d2c1d20b51330efee6bfbb9f4e0bd50abaafdb94a"
+    },
+    {
+      "path": "assets/previews/jabbarlee__open-papertrail.jpg",
+      "bytes": 59824,
+      "sha256": "a15d68763da7fdabd60c4f1484eba68fa63afc121a567146cc77ca31af333f96"
+    },
+    {
+      "path": "assets/previews/jammaru__launch-video-craft.jpg",
+      "bytes": 13462,
+      "sha256": "a13ad360b2750f10a828e6a91e16d93caeeb63df714bc94d0f7f7996e60ab391"
+    },
+    {
+      "path": "assets/previews/jaxxchen003__book-video-factory.jpg",
+      "bytes": 52584,
+      "sha256": "e4ef3eccf9caace55d171d1f7726974a3cb2253bf56d49861918dbc1c7b7fbc2"
+    },
+    {
+      "path": "assets/previews/jjietay__clayducation.jpg",
+      "bytes": 13270,
+      "sha256": "63ca3121f27f959c38106c244b7b3f0e2cd12d95b27ae2703ab4cf46f5d85710"
+    },
+    {
+      "path": "assets/previews/jpooksy__remotion-claude-template.jpg",
+      "bytes": 24991,
+      "sha256": "7877fd1a482d8118bec87740ca4e5f81ad1fde4c8833202b9114f2eb4d0a0378"
+    },
+    {
+      "path": "assets/previews/kajisho5__remotion-ffmpeg-skill.gif",
+      "bytes": 717010,
+      "sha256": "48c4c8519f78b7275c378fc05d3537ab383336826f70fd76bf013a9329e67280"
+    },
+    {
+      "path": "assets/previews/kajisho5__remotion-ffmpeg-skill.jpg",
+      "bytes": 25539,
+      "sha256": "1fa5ba5a73a72f7b35ff63909af074fd4d0cfd79700ab46d082b318bf4cc54bf"
+    },
+    {
+      "path": "assets/previews/kaomei__stickman-video-director.gif",
+      "bytes": 994113,
+      "sha256": "e507e95ecdf6384574e540320c48250863b68bbab78acbb03657d3bf78328e9e"
+    },
+    {
+      "path": "assets/previews/kaomei__stickman-video-director.jpg",
+      "bytes": 17905,
+      "sha256": "aad3ff44fde0a2c1947e70751273ad8e774fe481f87efaf1001a7bbe420af04d"
+    },
+    {
+      "path": "assets/previews/klsoen__opus-js-animations.jpg",
+      "bytes": 34904,
+      "sha256": "b7abade35d7c84f9c8f903165de6db8a0620fe07b13c75c4e3889ecb36d18cd6"
+    },
+    {
+      "path": "assets/previews/krisyangdev__motionboard.gif",
+      "bytes": 821362,
+      "sha256": "3b00e574283b84a5df41d2fd9e4ca333c736adf57c357e2313772bc79c0ee493"
+    },
+    {
+      "path": "assets/previews/krisyangdev__motionboard.jpg",
+      "bytes": 16252,
+      "sha256": "02f62829169ea5d2b6489c016d4d145dadbfad727d0bd190512080d8f540e334"
+    },
+    {
+      "path": "assets/previews/kvrancic__cutroom.gif",
+      "bytes": 496051,
+      "sha256": "f71c45fef8f4f400ca460106fba2ac45eaafff2e8e66ce1aa3d78c7088b0fc7f"
+    },
+    {
+      "path": "assets/previews/kvrancic__cutroom.jpg",
+      "bytes": 28042,
+      "sha256": "8b55573166c56445929a628901244a17328649fdb521702df20ab7de95656bf5"
+    },
+    {
+      "path": "assets/previews/latent-variable__deep-learning-birthday.jpg",
+      "bytes": 52637,
+      "sha256": "e36a6108d542b6df06210ab2b4667df6a3b7a60063d01922117ec6bcc126bd9b"
+    },
+    {
+      "path": "assets/previews/lazypay__Archscribe.gif",
+      "bytes": 100775,
+      "sha256": "ce434053055d929f8573cf3cf36259fa42f645500bd08b4ef79838cc258e4d11"
+    },
+    {
+      "path": "assets/previews/lazypay__Archscribe.jpg",
+      "bytes": 35951,
+      "sha256": "2c2aa381c733aaaf295fc7f39a6af0c1f80734bc60946ddd51793061c7009b7b"
+    },
+    {
+      "path": "assets/previews/ledbetterljoshua__functional-emotions-video.jpg",
+      "bytes": 21829,
+      "sha256": "2a173982472b3384c349bdf7735738915b68bb92c591dfaa3acdab64e1dd868b"
+    },
+    {
+      "path": "assets/previews/lewislf__claude-code-video-studio.gif",
+      "bytes": 396726,
+      "sha256": "a124b5a121dc271f32d9f73271e4da54ecf182fe206ae045de6f5e7b3de3ec14"
+    },
+    {
+      "path": "assets/previews/lewislf__claude-code-video-studio.jpg",
+      "bytes": 18988,
+      "sha256": "deb41e65f53e1d5fe4aedc12275f2c846f896b02f3e0937f9750e7fdaf801fdc"
+    },
+    {
+      "path": "assets/previews/liaojianquan9-source__ljq-broll-video-generator.gif",
+      "bytes": 1197058,
+      "sha256": "e0d9e9de27965f1d48c9d3b093b591ed6186836191345d588e88f4137e332473"
+    },
+    {
+      "path": "assets/previews/liaojianquan9-source__ljq-broll-video-generator.jpg",
+      "bytes": 34935,
+      "sha256": "73d92bf7fbe8f9294002caaa3dcc8f20734b8e99eff05431683c5c7ab976d9fb"
+    },
+    {
+      "path": "assets/previews/lisamsung__agent-meme-forge.gif",
+      "bytes": 508326,
+      "sha256": "3e27eed798776273dc13961e79b6f2a3aa24c8f6fd75c0767baef5c268104456"
+    },
+    {
+      "path": "assets/previews/lisamsung__agent-meme-forge.jpg",
+      "bytes": 11243,
+      "sha256": "11e5c2e88f15b9035df4b6c274904b154d9341bf2735699fd909b2f39457b6d5"
+    },
+    {
+      "path": "assets/previews/mad-helpers__motion-harness.jpg",
+      "bytes": 13185,
+      "sha256": "7e2f987b6318b2503eb23dc50f35c448f82885adac047f332d0ead709450557a"
+    },
+    {
+      "path": "assets/previews/magichourhq__skills.jpg",
+      "bytes": 27386,
+      "sha256": "5b186db781a72b7b0f830a26dff42a7add65300df6598916e9633b1d951a7bf5"
+    },
+    {
+      "path": "assets/previews/manoletre__explainer-video.jpg",
+      "bytes": 17120,
+      "sha256": "1352be4c4f67b9690e16f0d95e77af1e0836cc49edc899c3a8aef19575fe68ec"
+    },
+    {
+      "path": "assets/previews/memex-lab__product-launch-video-skill.jpg",
+      "bytes": 14357,
+      "sha256": "ccf2c005076ba18f9f3d17d73c216bfa2a66f280a1eb64b33318b881527f6f24"
+    },
+    {
+      "path": "assets/previews/miguelcotrinaia__claude-skills-shorts-animados.jpg",
+      "bytes": 17710,
+      "sha256": "7e58e34de1b0fdc29cf26899e680d46145b7b20931a88b7c47ab928c21dce3ab"
+    },
+    {
+      "path": "assets/previews/mikelix__gstack-tutorial-5-agi-race-v2.jpg",
+      "bytes": 16780,
+      "sha256": "8185031bc87273fe221f105d3ef21d9d96cd823ec158b49e192612c904528169"
+    },
+    {
+      "path": "assets/previews/mografy__mografy.gif",
+      "bytes": 73196,
+      "sha256": "a7f52f1e54f9591f74c68a79d3b1a5177621d21d87250e6142bcd79f4fda1a10"
+    },
+    {
+      "path": "assets/previews/mografy__mografy.jpg",
+      "bytes": 6904,
+      "sha256": "ed24c7f1e3f11045ee832ba1af484d2669b3eea4ef45aa85cf7361a5af2b6c4e"
+    },
+    {
+      "path": "assets/previews/motalim-ai__motion-starter-kit.jpg",
+      "bytes": 20571,
+      "sha256": "6df5b09f2e9b0fe1214171ab80803b5765e44a57b26f23508d5bf02e29e0bf0e"
+    },
+    {
+      "path": "assets/previews/mrieck__demoday-claude-plugin.jpg",
+      "bytes": 11864,
+      "sha256": "a1f4e0ced415ab762fe9efe80ebe12746dd1ca1844c38cac40e0c39b344d5cc6"
+    },
+    {
+      "path": "assets/previews/mromidev__claude-blender-skills.jpg",
+      "bytes": 21972,
+      "sha256": "57c5fd3919a397dd193e75bb6490c99c0ad6c7bf97ca2e2b55422d1d44f89404"
+    },
+    {
+      "path": "assets/previews/murathany7__reel-studio.jpg",
+      "bytes": 13477,
+      "sha256": "1688047afd81ca126f1a5892f3911bb7957fb39991486dffaf4637f6d4eea4be"
+    },
+    {
+      "path": "assets/previews/neurolena1__video-effects-pack.jpg",
+      "bytes": 27022,
+      "sha256": "d72aad569497b0953b2659b67f2f01b945df2c2fbb6b7b7e3f1d8fccd4e19250"
+    },
+    {
+      "path": "assets/previews/new-xp__ultrademo.gif",
+      "bytes": 30884,
+      "sha256": "02d0d0f3258ad580d09a364c2f35cb9cbe13d92e563a245aa736ac6918020d5f"
+    },
+    {
+      "path": "assets/previews/new-xp__ultrademo.jpg",
+      "bytes": 9543,
+      "sha256": "6bad27e035a929d66124c7dde601ac08b262bbc10943f06471cf64e29dc6644d"
+    },
+    {
+      "path": "assets/previews/noamdorr__saas-product-demo-video.jpg",
+      "bytes": 15419,
+      "sha256": "4a1dbf9dab88c51bf1dd94d9e57932a14244978fdef13a97b172290061cb70e2"
+    },
+    {
+      "path": "assets/previews/nolangz__pixel2motion.gif",
+      "bytes": 29824,
+      "sha256": "f5f84614fe21a125c59b1b3b1476332d08ca8a66e80d8d812c5a374a9b15ea1a"
+    },
+    {
+      "path": "assets/previews/nolangz__pixel2motion.jpg",
+      "bytes": 4771,
+      "sha256": "0d65d42b9c17f6c674baa23675ddbb99793d4e812cec1e4f769757713361b0eb"
+    },
+    {
+      "path": "assets/previews/ocepkejepintu-droid__claude-launch.gif",
+      "bytes": 425293,
+      "sha256": "6f80fbe5ad76a19176ebb5405ac4e2cf9d8ce1ac4685e0a57bc6626758471e0a"
+    },
+    {
+      "path": "assets/previews/ocepkejepintu-droid__claude-launch.jpg",
+      "bytes": 10797,
+      "sha256": "659bc7da2739d1333db211bef791e4405b95ea51dfcbfc95488483d2be196287"
+    },
+    {
+      "path": "assets/previews/ops120__video-recap-skills-plus.jpg",
+      "bytes": 35560,
+      "sha256": "6afe15aee28a81dcb8b07187c622432d8fd638238c295084754580b67a96eac1"
+    },
+    {
+      "path": "assets/previews/oxygenframe__oxframe-sdk.gif",
+      "bytes": 22132,
+      "sha256": "ca63a9beef54a2c7c4f58e1f2d463e57342ad4f5ce5b39241cf03db4de76acb7"
+    },
+    {
+      "path": "assets/previews/oxygenframe__oxframe-sdk.jpg",
+      "bytes": 8664,
+      "sha256": "8a84f91b9df077dbe107de4facc617471977d31f0b0df5ae3dee5fd1d89d088a"
+    },
+    {
+      "path": "assets/previews/patryk-penczek__ship-video.jpg",
+      "bytes": 15733,
+      "sha256": "662094e811db95cb5b7d7999a1f473bddcabad416da982fba4d40d6806beefa8"
+    },
+    {
+      "path": "assets/previews/pedroxcardoso__maquina-cortes-gta.jpg",
+      "bytes": 25026,
+      "sha256": "2007077ab68fd1589ed176575d14427fff9a721891d03d830b6834bbb7851e07"
+    },
+    {
+      "path": "assets/previews/pjecuacion__script-to-video-skill.jpg",
+      "bytes": 25868,
+      "sha256": "4c952c25c0761461a463bd5aff1a74bc9ec3c7a585a2ef48c4e3df7bb0a705cd"
+    },
+    {
+      "path": "assets/previews/precious112__demo-director.gif",
+      "bytes": 662227,
+      "sha256": "6bde8dce375c9fa50031b287e6738653d086937f33b3936bd1ed0fc63d84956b"
+    },
+    {
+      "path": "assets/previews/precious112__demo-director.jpg",
+      "bytes": 33494,
+      "sha256": "d0ee452e29e1a6fb968b91dc7f2bd3006fdc98ffd340ba9ed8c35c1e95d414d4"
+    },
+    {
+      "path": "assets/previews/pyang5166__gbro-collage-broll.jpg",
+      "bytes": 13189,
+      "sha256": "1ca19ea598265a4a44abff6b582b6547143262227c64c6eef045cb9278d01b87"
+    },
+    {
+      "path": "assets/previews/pyang5166__gbro-collage-info.gif",
+      "bytes": 237363,
+      "sha256": "b84786ad4f9ea6b0072e2030fb3670260f3b919ee08fcaa31f11af381e6409a6"
+    },
+    {
+      "path": "assets/previews/pyang5166__gbro-collage-info.jpg",
+      "bytes": 13904,
+      "sha256": "6108e8407f541e1325d35836f9844abea15f216b832862cb9086141200e037de"
+    },
+    {
+      "path": "assets/previews/qualixar__brief2mp4.jpg",
+      "bytes": 7375,
+      "sha256": "a188c4514d3b126a5e32d30f1363063c05df31a33d7bee3c729ae29ddf45f00d"
+    },
+    {
+      "path": "assets/previews/rafiimanggala__paper-collage-skill.gif",
+      "bytes": 887982,
+      "sha256": "f5d3be0277cd334c8e8bbd046f3e65e53e39d75df893f009b76c633494d062e2"
+    },
+    {
+      "path": "assets/previews/rafiimanggala__paper-collage-skill.jpg",
+      "bytes": 33002,
+      "sha256": "23fa82b754b0226cb2ed6a34b0382f376ee49519a84579c6288e24dbcb976ec1"
+    },
+    {
+      "path": "assets/previews/reedodev__explainer-studio.gif",
+      "bytes": 84353,
+      "sha256": "c845a328b6c1a1d7af8e6b1769750e1146758f0741d38c44feb07c15b0445f8e"
+    },
+    {
+      "path": "assets/previews/reedodev__explainer-studio.jpg",
+      "bytes": 18214,
+      "sha256": "b374e3964a87a29112b7932a7dba6d15edc5364cd68b3522151eeb44e05f027d"
+    },
+    {
+      "path": "assets/previews/renthelautomations__app-launch-video.gif",
+      "bytes": 91494,
+      "sha256": "d20db30fcd9d1e9d21ea5760b120eb42d2916c65b606e2fa3a75f0016f57b81a"
+    },
+    {
+      "path": "assets/previews/renthelautomations__app-launch-video.jpg",
+      "bytes": 3965,
+      "sha256": "2aa61cb7fc38dae01f50fadf9ccad0cdc78bf863af91158140f72e66b250c07f"
+    },
+    {
+      "path": "assets/previews/revfactory__showreel.gif",
+      "bytes": 570081,
+      "sha256": "247bd918e12f7854cc617c80adfa8ff498596395bcd4210d211e69b57b28a93b"
+    },
+    {
+      "path": "assets/previews/revfactory__showreel.jpg",
+      "bytes": 22219,
+      "sha256": "39b4abb4ae9d96cba070855cc15fc6e5aacf19d716a4c137bbab78d9e6bb7bc9"
+    },
+    {
+      "path": "assets/previews/rjmahesh__ui-redline-walkthrough.jpg",
+      "bytes": 11146,
+      "sha256": "df4d6541bb0fb179d5ea3c348adaa3ae27e4de2618e6e8410c74bf1413635c49"
+    },
+    {
+      "path": "assets/previews/rock3r__cav.jpg",
+      "bytes": 28500,
+      "sha256": "cd96c0016fe187bcc6f4791887d4ef072ebf929ace3efc67fc9c3e69054fc0aa"
+    },
+    {
+      "path": "assets/previews/rocketmandrey__stickman-director.jpg",
+      "bytes": 37780,
+      "sha256": "ee4a7655cdbc439169dd221b78cc822b78101f2a000b35838ce0f4edb177934d"
+    },
+    {
+      "path": "assets/previews/rocksstarcode__hyperframes-video-polish.gif",
+      "bytes": 166552,
+      "sha256": "e931f49bdec1b6496f6ef711bdd646d2556c574465a71238c3e996879a8a7cdc"
+    },
+    {
+      "path": "assets/previews/rocksstarcode__hyperframes-video-polish.jpg",
+      "bytes": 11575,
+      "sha256": "f728ebb95b5a5f61c2eb0a2f80ce378d864a3213b54f402a12758ddbc7f951d0"
+    },
+    {
+      "path": "assets/previews/samuelstroschein__opus-video-generator.jpg",
+      "bytes": 21997,
+      "sha256": "33638e63eefafa2f9f6814ed5aa774645535188ee6fdb30683e358054618450f"
+    },
+    {
+      "path": "assets/previews/sepi2p__research-explainer-skill.jpg",
+      "bytes": 15168,
+      "sha256": "7060fbce0bd1023674ae74cfa4cef4f2709df1d0c069ca03af0cfbdfd8e97720"
+    },
+    {
+      "path": "assets/previews/sevenevesai__riso-windowseat.jpg",
+      "bytes": 123550,
+      "sha256": "cbf3fc732cf984ff72b82bc9159a4392a2ffa12fb8825ddd39e71a8e129a79c8"
+    },
+    {
+      "path": "assets/previews/sharon-laicc__viral-video-decomposer.jpg",
+      "bytes": 20709,
+      "sha256": "aa09e396eb6231083c97bcec70a86ebdeec21278bee8a274b5c49243290cbd13"
+    },
+    {
+      "path": "assets/previews/skailabinfo__claude-video-harness.jpg",
+      "bytes": 34232,
+      "sha256": "685f41b020ee2c9adabc318ffd9c26c2a02edcb64452aaa66e7b0ba851b678fb"
+    },
+    {
+      "path": "assets/previews/smit-vanani__claude-promo-video.jpg",
+      "bytes": 5510,
+      "sha256": "f783759425b0286cdf474e911adeeaf12e7c421d30ebc100132806eef58f2848"
+    },
+    {
+      "path": "assets/previews/smwbev__framewright.jpg",
+      "bytes": 29037,
+      "sha256": "38b1ee440ef0d4dcf13a64f96c7513b2bfe4c16be16fc466dc592d25da4bbbb8"
+    },
+    {
+      "path": "assets/previews/social-media-skills__remotion-shorts-skill.jpg",
+      "bytes": 16841,
+      "sha256": "5fa44c94b4de98bcdfaaf1ec4eb9c7c606fb5d4fd6662cbc60d54378d5875ca4"
+    },
+    {
+      "path": "assets/previews/soundza__soundkit.jpg",
+      "bytes": 12988,
+      "sha256": "7d795aff75eef3de318161d90940001c4fac21b254e2c34d2a3e65770cca0567"
+    },
+    {
+      "path": "assets/previews/staryone__motlab.jpg",
+      "bytes": 12971,
+      "sha256": "9b99f188f59cf29c6ab8446041548595a970bdb3cc2cf00390ef414143c2330e"
+    },
+    {
+      "path": "assets/previews/sub-level__marketing-videos.jpg",
+      "bytes": 25848,
+      "sha256": "46aceeb5ccfb73e0ce4b59faecaa0a222d9ec34295465ef16b170d2496663a4d"
+    },
+    {
+      "path": "assets/previews/sudadom__arabic-motion-graphics-skill.gif",
+      "bytes": 312354,
+      "sha256": "e93bb002159f34ea27ca6c36c894725e725ac8bde3507ba768201fd32b7f2c73"
+    },
+    {
+      "path": "assets/previews/sudadom__arabic-motion-graphics-skill.jpg",
+      "bytes": 11210,
+      "sha256": "6e9b5a68e6381da98eaaf1c1071f672eab0b3c78bf490e5d8b41bf26bc2a4ce0"
+    },
+    {
+      "path": "assets/previews/suiyang-meta__sui-motion-graphic-reel.jpg",
+      "bytes": 49978,
+      "sha256": "31deb73810a340321855369d4e35327bc9881b3d4c35a68b06a9c24c8e43c049"
+    },
+    {
+      "path": "assets/previews/surajshetty3416__demo-video-skill.jpg",
+      "bytes": 17932,
+      "sha256": "92ac7af59f7333b3459a9fc85141bc20de070c8dbbad1ca7024e214609fb2fb3"
+    },
+    {
+      "path": "assets/previews/threeaus__creator-style-kit.gif",
+      "bytes": 125226,
+      "sha256": "5edbbb36142a2261d3ac72227b65ab75bf856ab7b96ba20e08d86646dd0873fd"
+    },
+    {
+      "path": "assets/previews/threeaus__creator-style-kit.jpg",
+      "bytes": 11944,
+      "sha256": "7288ce95dd672ee549b37ab6f33611413ec15210733ad5e773eb2a4762edba15"
+    },
+    {
+      "path": "assets/previews/threerocks__sweety-statechart-video.jpg",
+      "bytes": 78719,
+      "sha256": "d7b6555ea1f3eadf4a07eb2492aaf52226413c7813aa4879baf84f619fc46049"
+    },
+    {
+      "path": "assets/previews/timscheuerai__launch-video-kit.gif",
+      "bytes": 257675,
+      "sha256": "394ae8fd474db5a002b7fc3d4374d429d95099a9fde9ff5bc9a8f060925855f9"
+    },
+    {
+      "path": "assets/previews/timscheuerai__launch-video-kit.jpg",
+      "bytes": 11488,
+      "sha256": "35385136212b2ea3356d649da04fe0d35adfbf507745cbba653e57647ebeb584"
+    },
+    {
+      "path": "assets/previews/tmoody1973__pasteup.jpg",
+      "bytes": 18182,
+      "sha256": "930bb37073aede381a15759a2e6e0d084ec57c95630a83c0f69f699380cd2752"
+    },
+    {
+      "path": "assets/previews/trunghaiy__appshot.gif",
+      "bytes": 412948,
+      "sha256": "bcefe8e3cc1883dcd5ab4186ec8851f0d82ef9b0d29818239d9cf8c90b749912"
+    },
+    {
+      "path": "assets/previews/trunghaiy__appshot.jpg",
+      "bytes": 31586,
+      "sha256": "5e9668247dc9a09c202399ba051518cee9618af4ac501ae1f357f8368bd0f50b"
+    },
+    {
+      "path": "assets/previews/vawe-hq__vawe.gif",
+      "bytes": 18464,
+      "sha256": "ae1e9bad10f619c0c6cb7b7e1b24fcf92e071605851aff6eb0499abaa455d347"
+    },
+    {
+      "path": "assets/previews/vawe-hq__vawe.jpg",
+      "bytes": 5062,
+      "sha256": "15b30be1ebbef539946439ed89ba91d31f03edb5cfb5a27b7d198fc08d5ddd5a"
+    },
+    {
+      "path": "assets/previews/vibe-motion__remotion-code-motion-explainer.gif",
+      "bytes": 333311,
+      "sha256": "0be4d66de9169903fd054213b5a4ee42d5445fd4fd69830d4217eb83be2e7002"
+    },
+    {
+      "path": "assets/previews/vibe-motion__remotion-code-motion-explainer.jpg",
+      "bytes": 14986,
+      "sha256": "81cc845730016c83e3a66571fb8056acf1fb812af289361e04339f70a5f22be7"
+    },
+    {
+      "path": "assets/previews/video-db__skills.jpg",
+      "bytes": 8308,
+      "sha256": "57e7ab9101bf9ea77847eaf9eec26961548b790e32a617de5fbdbdb274e1fb03"
+    },
+    {
+      "path": "assets/previews/vincentsch__explainroo.jpg",
+      "bytes": 22464,
+      "sha256": "cd522bb6d597320f3a8454dea5c3def61b8e86c9d8a364aeddffacf84c7f50c0"
+    },
+    {
+      "path": "assets/previews/whystrohm__shotkit.jpg",
+      "bytes": 32233,
+      "sha256": "a03c9d261390a20149d146adf0b5728b38e198824caa3e061461797f97e40188"
+    },
+    {
+      "path": "assets/previews/wocha-xiaoli__video-shot-analysis-feishu.jpg",
+      "bytes": 36789,
+      "sha256": "9b1cfe0021186f84c0167c5f205682de21c4df10ad2d76ec46066923d986b3ad"
+    },
+    {
+      "path": "assets/previews/y-wi__horizon-montage-generic.jpg",
+      "bytes": 40666,
+      "sha256": "36b5994725e3578553f605246eee67cd1c8dccb34443d041f479bf295c975693"
+    },
+    {
+      "path": "assets/previews/yenceesanjeev__2d-character-sketch.gif",
+      "bytes": 89872,
+      "sha256": "d85b3e99b683f22e6e4a26cd2e4b99e8c52b35198bcf297f5442826ab2b84ea0"
+    },
+    {
+      "path": "assets/previews/yenceesanjeev__2d-character-sketch.jpg",
+      "bytes": 11218,
+      "sha256": "f7c276f2f58eedec946e2ca4d046a55f3206a0c434dc97378aa8bb67d6d31f93"
+    },
+    {
+      "path": "assets/previews/yerinsabraham__video-edit-skill.jpg",
+      "bytes": 18273,
+      "sha256": "18892b0b8a3af9092513ddfb0bd37eec105137f7ec4a6408567b2199fe74e1d5"
+    },
+    {
+      "path": "assets/previews/ymybxx__SoloMCN.jpg",
+      "bytes": 28605,
+      "sha256": "0edddb296c4af2cee729c992db4c707437e5702a01623f3b1f3f3ab607dad7af"
+    },
+    {
+      "path": "assets/previews/yoruuuchan__create-blender-story-video.gif",
+      "bytes": 807532,
+      "sha256": "402413313d725a315d5084adc76da66dbd6d5c27d003d74464b2200b1bbad410"
+    },
+    {
+      "path": "assets/previews/yoruuuchan__create-blender-story-video.jpg",
+      "bytes": 20922,
+      "sha256": "eceec06fb289f6a3d9b87ab9284250f22d94f4947efeba0d804a6325c7dd0b3d"
+    },
+    {
+      "path": "assets/previews/yubraaj11__ffmpeg-mcp.jpg",
+      "bytes": 10841,
+      "sha256": "2decd565e4e36f6419d2b0becf1f8e7e2d3d815dba744bc1e62035961fb508e2"
+    },
+    {
+      "path": "assets/previews/zakariaf__cinecode.jpg",
+      "bytes": 20023,
+      "sha256": "62d287abab355c2f09424fe5afe0deca82df70b0261cc06ac98e3f5e73b405f3"
+    },
+    {
+      "path": "assets/previews/zenitlab__video-as-code.gif",
+      "bytes": 838788,
+      "sha256": "daaf250d8b7f71ff7166222a48a1d269f4bd504bca10c8bfab8d0925ad131570"
+    },
+    {
+      "path": "assets/previews/zenitlab__video-as-code.jpg",
+      "bytes": 23896,
+      "sha256": "8ca08fcf45124be24d1c24e831dfaa99b36bf07bdeecdc9fc9aa7867e57e3edf"
+    },
+    {
+      "path": "assets/previews/zenstory-ai__video-recap-skills.jpg",
+      "bytes": 34880,
+      "sha256": "c23b4312aff982b5d890c887c49271350f9f0c6aa65b073821de4621499cbb87"
+    },
+    {
+      "path": "assets/previews/zhenwusw__orca-motion-skill.gif",
+      "bytes": 158365,
+      "sha256": "ebdfbd80f59115bb7457f8be5f880029b56895c8eecc7f107415b92e8848531a"
+    },
+    {
+      "path": "assets/previews/zhenwusw__orca-motion-skill.jpg",
+      "bytes": 13624,
+      "sha256": "7679cfa3d7bc3ad99a83bdab860b445343e0fe037fbb0156e8584c485ce1ade6"
+    },
+    {
+      "path": "assets/previews/znyupup__knowledge-explainer-skill.gif",
+      "bytes": 99386,
+      "sha256": "b2817cc5c3ed07d5a48aef0571c9ab33fc52a6d32cea624893e219b1095c9e65"
+    },
+    {
+      "path": "assets/previews/znyupup__knowledge-explainer-skill.jpg",
+      "bytes": 8803,
+      "sha256": "dfacad0eaebba424f977a80d47f78891a2ebbfba66a1b7cc84aeb865b5786a9e"
+    },
+    {
+      "path": "data/skills.json",
+      "bytes": 209645,
+      "sha256": "a78c83f4d9ca768bb7bd7bf050c2b7f2f10ce99676a1e9dc2e0d0e299093fa77"
+    }
+  ],
+  "supplied_archive": "awesome-claude-video-skills-main.zip",
+  "supplied_archive_sha256": "6b27a1b3f0af13e129970405dd635d242080d42d37991e40abaf647024871e98",
+  "supplied_file_count": 385,
+  "supplied_vs_current_differences": []
+}

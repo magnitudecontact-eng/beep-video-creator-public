@@ -1,0 +1,1 @@
+Skill, API, all 240 elements, ten kits and required pack/gallery assets are included. README preview GIFs and illustrative make-your-own example videos/screenshots are omitted to keep this shared package small. The complete upstream snapshot is preserved in the private full edition.

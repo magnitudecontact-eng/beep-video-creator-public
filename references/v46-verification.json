@@ -1,0 +1,39 @@
+{
+  "integration": {
+    "bundled_files_hash_verified": 2131,
+    "all_source_files_accounted_for": 4374,
+    "imported_entries": 777,
+    "archive_path_traversal_rejected": true,
+    "wrong_checksum_rejected": true,
+    "anonymous_fresh_fetch": "ffmpeg-skill",
+    "verified_cache_reused": true,
+    "modified_cache_preserved": true,
+    "source_pins": 4,
+    "fonts_included": 10
+  },
+  "selector": {
+    "passed": true,
+    "styles": 171,
+    "editing_tools": 42,
+    "community": 564,
+    "persistence": true,
+    "stable_selection_link": true,
+    "mobile_no_overflow": true,
+    "page_errors": []
+  },
+  "shotcraft_unit_tests": 23,
+  "stickman_portable_tests": 7,
+  "stickman_route_tests": 51,
+  "public_preview_urls_checked": 150,
+  "public_preview_urls_ok": 150,
+  "ffmpeg_minimum_python": "3.10",
+  "ffmpeg_minimum_version": "6.1",
+  "archived_shotcraft_demos": 66,
+  "rendered": "Shotcraft neon-triple-marquee native 150-frame composition",
+  "not_claimed": [
+    "all 150 variants freshly rendered",
+    "all A-model styles generated",
+    "all 564 community engines installed",
+    "native Windows test"
+  ]
+}

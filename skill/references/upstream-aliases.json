@@ -1,0 +1,230 @@
+[
+  {
+    "source": "stickman-video-director",
+    "path": "README.en.md",
+    "target": "README.md",
+    "sha256": "82537673d947824ae383eac122b03486f2e987ca82cbd4b1dd0eb34e8b33e782"
+  },
+  {
+    "source": "ffmpeg-skill",
+    "path": "tests/fixtures/ffmpeg_filters_7.1_constructed.txt",
+    "target": "tests/fixtures/ffmpeg_filters_6.1.txt",
+    "sha256": "2916dc58c6b9753633e832a0047c1b4c372b707404205a489cef8789981e215f"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-cipher/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-hitman/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-morning/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-carefree/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-merry-go/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-bit-quest/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-decisions/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-bossabossa/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-easy-lemon/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-quirky-dog/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-five-armies/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-darkest-child/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-heartbreaking/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-sneaky-snitch/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-investigations/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "skills/directing-stickman-videos/examples/b8/assets/fonts/NotoSans.ttf",
+    "target": "skills/directing-stickman-videos/assets/fonts/NotoSans.ttf",
+    "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-fluffing-a-duck/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-getting-it-done/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-impact-moderato/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-jaunty-gumption/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-meatball-parade/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-classic-horror-1/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-sneaky-adventure/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-8bit-dungeon-boss/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-marty-gots-a-plan/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-volatile-reaction/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-teller-of-the-tales/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-temple-of-the-manes/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/incompetech/expansion-licenses.html.txt",
+    "target": "docs/audio-license-archive/evidence/incompetech/licenses.html.txt",
+    "sha256": "479019ed42fd8384c63c04bd95dc6d0e0e0da505ddd6f567a13018c724f8416d"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "skills/directing-stickman-videos/assets/b5/example/assets/fonts/Anton-0.ttf",
+    "target": "skills/directing-stickman-videos/assets/fonts/Anton.ttf",
+    "sha256": "fd9301f2837c99df2be07cc7f0be66e9470f5354d8fcf1606027c67fcd637a53"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-scheming-weasel-faster/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-local-forecast-elevator/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "docs/audio-license-archive/evidence/bgm-monkeys-spinning-monkeys/source.html.txt",
+    "target": "docs/audio-license-archive/evidence/bgm-ambler/source.html.txt",
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "skills/directing-stickman-videos/assets/b5/local-baselines/jensen-v13/scene/assets/fonts/Anton-0.ttf",
+    "target": "skills/directing-stickman-videos/assets/fonts/Anton.ttf",
+    "sha256": "fd9301f2837c99df2be07cc7f0be66e9470f5354d8fcf1606027c67fcd637a53"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "skills/directing-stickman-videos/assets/b5/local-baselines/jensen-v13/scene/assets/rig/spider-approved.svg",
+    "target": "skills/directing-stickman-videos/assets/b5/example/assets/rig/spider-approved.svg",
+    "sha256": "10c7aa42249a9a35867828027374efba8446fbb06836b43658bc4363ec5858a2"
+  },
+  {
+    "source": "stickman-video-director",
+    "path": "skills/directing-stickman-videos/assets/b5/local-baselines/jensen-v13/scene/assets/fonts/Instrument-Sans-1.ttf",
+    "target": "skills/directing-stickman-videos/assets/b5/example/assets/fonts/Instrument-Sans-1.ttf",
+    "sha256": "d25efe5b0dcf3b36607d9a0fb046932547a5dfec407ea17162ca126d63b33d42"
+  }
+]

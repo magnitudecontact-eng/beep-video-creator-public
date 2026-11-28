@@ -1,0 +1,4 @@
+interface:
+  display_name: "Beep Video Creator"
+  short_description: "People reels, product demos, animation and complete video tools"
+  default_prompt: "Use $beep-video-creator to create or edit my video using the bundled style library and the best fitting engine."

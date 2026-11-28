@@ -1,0 +1,7 @@
+{
+  "schema": "beep-story-plan-1", "note": "Planning record, not a native engine render schema",
+  "brief": {"audience": "", "outcome": "", "duration_seconds": 0, "aspect_ratio": "16:9", "language": "en", "approved_style_ids": [], "required_evidence": []},
+  "story": {"premise": "", "question_or_problem": "", "stakes": "", "action": "", "visible_consequence": "", "resolution": ""},
+  "continuity": {"characters": [], "props": [], "locations": [], "voice": {}, "music_master": ""},
+  "shots": [{"id": "shot-01", "final_in": 0, "final_out": 0, "source_file": "", "source_in": 0, "source_out": 0, "purpose": "", "narration": "", "caption": "", "subject": "", "action": "", "visible_result": "", "camera": "", "style_id": "", "recipe_variant": "", "native_source": "", "assets": [], "timing_and_holds": "", "continuity_in": "", "continuity_out": "", "audio_cues": [], "review_frames": [], "review_status": "not-reviewed"}]
+}
