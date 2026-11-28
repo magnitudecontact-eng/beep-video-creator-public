@@ -7,6 +7,10 @@ manifest=ROOT/'references/upstream-manifests'/(a.source+'.json')
 if not manifest.is_file():p.error('Unknown source; use upstream.py list')
 if a.destination.exists():p.error('Destination exists; preserving it')
 src=ROOT/'assets/upstream'/a.source
+if not a.full:
+ from beep_runtime import resolve_runtime
+ ROOT=resolve_runtime(ROOT)
+ src=ROOT/'assets/upstream'/a.source
 if a.full:
  spec=importlib.util.spec_from_file_location('beep_upstream',ROOT/'scripts/upstream.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);src=m.fetch(json.loads(manifest.read_text(encoding='utf-8')),a.cache)
 shutil.copytree(src,a.destination)

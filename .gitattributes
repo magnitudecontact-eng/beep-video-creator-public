@@ -4,3 +4,5 @@ skill/assets/upstream/** -text
 skill/assets/supplied-revisions/** -text
 
 skill/assets/bundles/motion-prompt/** -text
+
+runtime-assets/** -text

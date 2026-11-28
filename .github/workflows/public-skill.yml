@@ -12,6 +12,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
+      - run: python scripts/check-upload.py --skill skill
       - run: python skill/scripts/check-public.py
       - run: python skill/scripts/check-language.py
       - run: python skill/scripts/discover.py --inventory

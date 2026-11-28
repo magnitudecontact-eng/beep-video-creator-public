@@ -2,7 +2,7 @@
 name: beep-video-creator
 description: Create and refine videos with Beep's production engines, style previews and quality standards. Browse the live gallery, compare visual directions, produce project-specific references, use Motion Prompt, and review the encoded film before delivery. Also use to update the Beep gallery UI and its interaction quality.
 metadata:
-  version: "4.7.1"
+  version: "4.7.2"
 ---
 
 # Beep Video Creator
@@ -16,6 +16,11 @@ Make project-specific styleframes or short motion studies when existing previews
 Read [production-quality.md](skill/references/production-quality.md) before building, alongside the chosen engine's native guide. Match its actual drawing, typography, palette, materials, timing and sound contracts. Keep the content factual and use real product/person evidence. Review proof frames and the actual encoded film, including typography/glyphs, safe framing, motion/mattes, audio and the ending.
 
 The objective checker is skill/scripts/quality-check.py; invoke it with --video FILE --width W --height H --fps FPS --audio required --report REPORT.json. Use the portable Docker environment when the host lacks FFmpeg. A passing measurement/decode check does not complete manual creative, factual or subjective audio review. Preserve editable source, style IDs, successful commands and concise evidence.
+
+## Prepare the production files
+This upload contains the complete catalogue, English guides, all 264 Motion Prompt examples and the runtime installer. Large public production source files download separately. Run `python skill/scripts/beep_runtime.py prepare`; use the returned directory as PUBLIC_RUNTIME_ROOT for native public-source guides and code. The downloader verifies the archive and every file, uses a writable cache, and never changes this installed skill folder. `prepare-public.py` and `check-public.py` resolve the runtime automatically. Existing complete installations are reused. No owner GitHub account is required.
+
+Read [runtime setup](skill/references/runtime-installation.md) for offline setup, cache reuse and the upload size checks. Legacy engine resolution is separate and retains existing installations.
 
 ## Resolve engines without disrupting working devices
 SKILL_ROOT is this installed small skill; LIBRARY_ROOT is the complete engine library. Run skill/scripts/bootstrap.py --deep --doctor to reuse a compatible installation. For a recipient's new installation, use skill/scripts/bootstrap.py DEST --source-archive COMPLETE.skill --deep --install-container --doctor. Invoke Python scripts with Python 3. The archive route does not require the owner's GitHub account. Python/Docker, public dependency downloads and any chosen external provider account remain prerequisites. Read [installation](skill/references/public-installation.md). Read this quality layer from SKILL_ROOT even when the complete native engine bundle is v4.4.

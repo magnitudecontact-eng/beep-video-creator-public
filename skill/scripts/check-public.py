@@ -3,6 +3,8 @@
 from pathlib import Path
 import hashlib,json
 ROOT=Path(__file__).resolve().parents[1]
+from beep_runtime import resolve_runtime
+ROOT=resolve_runtime(ROOT)
 rows=json.loads((ROOT/'references/upstream-delivery-inventory.json').read_text(encoding='utf-8'));checked=0
 for r in rows:
  if r['delivery'] in ['bundled-core','bundled-alias']:

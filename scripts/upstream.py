@@ -90,6 +90,10 @@ def main():
    part.rename(output)
   print(output);return
  if a.command=='fetch':print(fetch(record,a.cache,a.archive));return
+ if a.command=='path' and not (ROOT/'assets/upstream'/a.id).exists():
+  from beep_runtime import resolve_runtime
+  complete=resolve_runtime(ROOT)
+  print(complete/'assets/upstream'/a.id);return
  if a.command=='path':
   print(dest if dest.exists() and verify(dest,record) else ROOT/'assets/upstream'/a.id);return
  print(json.dumps({'source':a.id,'bundled_core':str(ROOT/'assets/upstream'/a.id),'complete_cache':str(dest),'verified_complete':dest.exists() and verify(dest,record)},indent=2))

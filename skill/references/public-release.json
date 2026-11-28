@@ -8,11 +8,13 @@
   },
   "public_source_publication": "Complete production bundle supplied separately; existing compatible installations are reused.",
   "gallery": "https://magnitudecontact-eng.github.io/beep-video-styles/",
-  "skill_version": "4.7.1",
+  "skill_version": "4.7.2",
   "library_version": "4.4.0",
   "new_style_tests": 171,
   "motion_references": 264,
   "motion_prompt_records": 264,
   "indexed_records": 676,
-  "display_language": "en"
+  "display_language": "en",
+  "runtime_delivery": "verified-public-download",
+  "upload_expanded_limit_bytes": 30000000
 }

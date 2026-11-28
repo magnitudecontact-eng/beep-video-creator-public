@@ -3,7 +3,7 @@
 import argparse,hashlib,json,os,shutil,stat,subprocess,sys,tempfile,urllib.request,zipfile
 from pathlib import Path,PurePosixPath
 ROOT=Path(__file__).resolve().parents[1]
-LAUNCHER_VERSION='4.7.1'
+LAUNCHER_VERSION='4.7.2'
 VERSION='4.4.0';BASE='https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v'+VERSION
 STATE=Path(os.environ.get('BEEP_DATA_HOME',str(Path.home()/'.local/share/beep-video-creator')))
 def digest(p):

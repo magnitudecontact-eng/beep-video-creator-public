@@ -1,5 +1,7 @@
 # Beep Video Creator
 
+Current release: **4.7.2**. The installer is about **6.2 MB compressed / 16.3 MB extracted**, below Claude’s 30 MB extracted-upload limit. Production source trees download once as a verified public runtime; every style, guide and source file remains available.
+
 Browse, compare and choose a direction in the [live style gallery](https://magnitudecontact-eng.github.io/beep-video-styles/), then use the small skill to create and review the video.
 
 [Download the latest skill](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/latest) · [Twelve narrated looks](https://magnitudecontact-eng.github.io/beep-video-styles/?collection=explainers)
@@ -63,3 +65,7 @@ Install Docker Desktop on Mac/Windows or Docker Engine on Linux first. The publi
 ## English gallery update (4.7.1)
 
 All 264 current Motion Prompt examples across eleven packs are included, with English gallery names, descriptions, prompts and animated labels. This adds #241–#264 from the third landing-page effects pack. All 150 Shotcraft shots have curated English guides with component paths and reproduction commands. Previously non-English community descriptions are also readable in English; their discovery-only status is unchanged. Original source bytes and notices remain intact. The skill stays below 20 MB; optional original example media is fetched with scripts/motion-source.py and checked against its pinned source manifest.
+
+## Upload-compatible runtime
+
+Run `python skill/scripts/beep_runtime.py prepare` to obtain the complete public production files in a writable cache. Both archive and file hashes are checked; existing complete installations are reused. The repository retains the deferred source trees in runtime-assets/. The uploaded skill contains no nested archives. All 264 Motion Prompt examples and eleven kits remain embedded.
