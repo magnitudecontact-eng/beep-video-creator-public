@@ -1,0 +1,10 @@
+{
+  "payload_file_hashes_verified": 257,
+  "changed_cache_rejected_without_overwrite": true,
+  "B6_adapter_missing_bytecode_probe_ignored": true,
+  "B6_adapter_actual_undeclared_image_rejected": true,
+  "B6_adapter_actual_bytecode_rejected": true,
+  "existing_project_preserved": true,
+  "model_prompts_prepared_in_Linux": 13,
+  "provider_credentials_embedded": false
+}

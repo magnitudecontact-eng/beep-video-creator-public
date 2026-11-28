@@ -15,7 +15,10 @@ def native(cache,key):
  if not repo.exists():run([sys.executable,ROOT/'scripts/prepare-public.py','stickman-video-director',repo])
  prefixes={'B1':['skills/directing-stickman-videos/assets/b1/'],'B5':['skills/directing-stickman-videos/examples/b5-causal-interruption/'],'B6':['skills/directing-stickman-videos/assets/b6/'],'B8':['skills/directing-stickman-videos/assets/b8/midas-replay-v1/']}.get(key,[])
  if prefixes:
-  selected=[r for r in record['files'] if any(r['path'].startswith(s) for s in prefixes) and not (repo/r['path']).exists() and (key!='B1' or r['path'].endswith('.png')) and (key!='B6' or '/hong-kong-v90/' not in r['path'])]
+  for r in record['files']:
+   target=repo/r['path']
+   if any(r['path'].startswith(s) for s in prefixes) and target.is_file() and mod().digest(target)!=r['sha256']:raise RuntimeError('Native cache changed; preserving '+str(target))
+  selected=[r for r in record['files'] if any(r['path'].startswith(s) for s in prefixes) and not (repo/r['path']).exists() and (key!='B1' or r['path'].endswith('.png'))]
   def fetch_asset(r):
    run([sys.executable,ROOT/'scripts/upstream.py','asset','stickman-video-director','--file',r['path'],'--output',repo/r['path']])
   with ThreadPoolExecutor(max_workers=8) as pool:list(pool.map(fetch_asset,selected))
@@ -41,7 +44,7 @@ def docker_run(a):
   inspected=json.loads(subprocess.check_output(d+['container','inspect',container],text=True))[0]
   if inspected['Config']['Image']!=image:raise RuntimeError('Container name belongs to another image; preserving it')
  run(d+['start',container]);run(d+['exec',container,'mkdir','-p','/opt/beep/skill','/work/projects'])
- fingerprint=hashlib.sha256((ROOT/'scripts/style-test.py').read_bytes()+(ROOT/'references/style-test-payload.json').read_bytes()).hexdigest()
+ fingerprint=hashlib.sha256(b''.join((ROOT/name).read_bytes() for name in ['scripts/style-test.py','scripts/upstream.py','scripts/prepare-public.py','references/style-test-payload.json'])).hexdigest()
  prior=subprocess.run(d+['exec',container,'cat','/opt/beep/skill/.beep-copy'],capture_output=True,text=True)
  if prior.returncode or prior.stdout.strip()!=fingerprint:
   run(d+['cp',str(ROOT)+'/.',container+':/opt/beep/skill']);run(d+['exec',container,'python3','-c',"from pathlib import Path;import sys;Path('/opt/beep/skill/.beep-copy').write_text(sys.argv[1])",fingerprint])

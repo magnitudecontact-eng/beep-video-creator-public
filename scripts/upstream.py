@@ -77,7 +77,15 @@ def main():
   output.parent.mkdir(parents=True,exist_ok=True)
   with tempfile.TemporaryDirectory(prefix='.beep-asset-',dir=output.parent) as td:
    part=Path(td)/'asset'
-   with urllib.request.urlopen(url,timeout=90) as response,part.open('wb') as out:shutil.copyfileobj(response,out)
+   # Retry transport failures through a public mirror of the same pinned commit.
+   # Content must still match the original per-file size and SHA-256.
+   urls=[url,'https://cdn.jsdelivr.net/gh/'+record['repository']+'@'+record['commit']+'/'+urllib.parse.quote(a.file,safe='/')]
+   for index,candidate in enumerate(urls):
+    try:
+     with urllib.request.urlopen(candidate,timeout=30) as response,part.open('wb') as out:shutil.copyfileobj(response,out)
+     break
+    except OSError:
+     if index==len(urls)-1:raise
    if part.stat().st_size!=row['bytes'] or digest(part)!=row['sha256']:raise ValueError('Asset checksum mismatch')
    part.rename(output)
   print(output);return

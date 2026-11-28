@@ -17,3 +17,21 @@ jobs:
       - run: python skill/scripts/upstream.py list
       - run: python skill/scripts/style-test.py list
       - run: python skill/scripts/style-test.py show stickman:B7
+  fresh-linux-docker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: python skill/scripts/style-test.py render stickman:B7 --project test-results/fresh-b7 --docker
+      - run: python skill/scripts/style-test.py render shotcraft:blur-slide --project test-results/fresh-shotcraft --frame 30 --docker
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: fresh-linux-docker-renders
+          path: test-results/
+          retention-days: 14
