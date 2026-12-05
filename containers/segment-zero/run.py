@@ -17,6 +17,7 @@ status=json.loads(subprocess.check_output(['python3',H,'status']));assert status
 catalog=json.loads(subprocess.check_output(['python3',H,'catalog']));assert len(catalog)==309
 P=W/'channel';run(['python3',H,'setup','--project',P,'--font','--dependencies'])
 project=get('Beep-Segment-Zero-30s-editable-project.zip')
+assert hashlib.sha256(project.read_bytes()).hexdigest()=='d81a7a71336cf93aca122e421486bd99e58588f7e01cdfef75e2e7ee07db89fc'
 with zipfile.ZipFile(project) as z:
  for f in z.infolist():
   p=Path(f.filename)
