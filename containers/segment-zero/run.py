@@ -1,14 +1,19 @@
 from pathlib import Path
-import os,subprocess,json,zipfile,urllib.request,hashlib,time,shutil
+import os,subprocess,json,zipfile,urllib.request,hashlib,time,shutil,re
 Q=os.environ.get('BEEP_RENDER_QUALITY','s=2&mb=6&mbmax=32&sh=.7')
 W=Path('/work');O=Path('/out');O.mkdir(exist_ok=True);base='https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.8.2/'
 def run(args,cwd=W):
  print('+',' '.join(map(str,args)),flush=True)
  subprocess.run(list(map(str,args)),cwd=cwd,check=True)
-def get(name):
- run(['curl','--disable','--fail','--location','--retry','3',base+name,'-o',W/name]);return W/name
-skill=get('beep-video-creator-v4.8.2.skill')
-expected=get('beep-video-creator-v4.8.2.skill.sha256').read_text().split()[0]
+def get(name,origin=base):
+ run(['curl','--disable','--fail','--location','--retry','3',origin+name,'-o',W/name]);return W/name
+request=urllib.request.Request('https://api.github.com/repos/magnitudecontact-eng/beep-video-creator-public/releases/latest',headers={'User-Agent':'Beep-Full-Quality-Docker'})
+with urllib.request.urlopen(request,timeout=60) as response:release=json.load(response)
+tag=release['tag_name'];assert re.fullmatch(r'v[0-9]+\.[0-9]+\.[0-9]+',tag) and not release.get('prerelease') and not release.get('draft')
+skill_base='https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/'+tag+'/'
+skill_name='beep-video-creator-'+tag+'.skill'
+skill=get(skill_name,skill_base)
+expected=get(skill_name+'.sha256',skill_base).read_text().split()[0]
 assert hashlib.sha256(skill.read_bytes()).hexdigest()==expected
 with zipfile.ZipFile(skill) as z:z.extractall(W/'installed')
 S=W/'installed/beep-video-creator';H=S/'scripts/segment-zero.py'
@@ -70,5 +75,5 @@ subprocess.run(['ffmpeg','-v','error','-xerror','-i',video,'-f','null','-'],chec
 h='/work/installed/beep-video-creator/scripts/segment-zero.py';status=json.loads(subprocess.check_output(['python3',h,'status']));catalog=json.loads(subprocess.check_output(['python3',h,'catalog']));visual=Path(status['pack_root'])/'plugin/skills/sz-visual';assert all((visual/'engine'/row['module']).is_file() and (not row.get('preview') or Path(row['preview']).is_file()) for row in catalog);api=json.loads(subprocess.check_output(['python3',h,'api']));assert len(catalog)==309 and len(api)==232
 loud=subprocess.run(['ffmpeg','-hide_banner','-i',video,'-af','loudnorm=I=-14:TP=-2:LRA=9:print_format=json','-f','null','-'],capture_output=True,text=True,check=True).stderr;metrics=json.loads(loud[loud.rfind('{'):]);(O/'encoded-audio.json').write_text(json.dumps(metrics,indent=2)+'\n')
 for t in [.5,10,15,20,29.8]:subprocess.run(['ffmpeg','-y','-v','error','-ss',str(t),'-i',video,'-frames:v','1',O/f'encoded-{t}.jpg'],check=True)
-r.update({'sha256':hashlib.sha256(video.read_bytes()).hexdigest(),'branded':True,'full_decode_passed':True,'all_catalogue_paths_verified':309,'native_module_headers_readable':232,'skill_sha256':hashlib.sha256(Path('/work/beep-video-creator-v4.8.2.skill').read_bytes()).hexdigest(),'native_internal_resolution':[round(1080*scale),round(1920*scale)],'output_resolution':[1080,1920],'diagnostic_preview_quality':not r['final_quality'],'full_quality_render_passed':r['final_quality'],'encoded_audio_lufs':float(metrics['input_i']),'encoded_audio_true_peak_db':float(metrics['input_tp']),'host_mounts':[],'tools':{'node':subprocess.check_output(['node','--version'],text=True).strip(),'python':subprocess.check_output(['python3','--version'],text=True).strip(),'chromium':subprocess.check_output(['chromium','--version'],text=True).strip(),'ffmpeg':subprocess.check_output(['ffmpeg','-version'],text=True).splitlines()[0]}})
+r.update({'sha256':hashlib.sha256(video.read_bytes()).hexdigest(),'branded':True,'full_decode_passed':True,'all_catalogue_paths_verified':309,'native_module_headers_readable':232,'skill_sha256':hashlib.sha256(skill.read_bytes()).hexdigest(),'native_internal_resolution':[round(1080*scale),round(1920*scale)],'output_resolution':[1080,1920],'diagnostic_preview_quality':not r['final_quality'],'full_quality_render_passed':r['final_quality'],'encoded_audio_lufs':float(metrics['input_i']),'encoded_audio_true_peak_db':float(metrics['input_tp']),'host_mounts':[],'tools':{'node':subprocess.check_output(['node','--version'],text=True).strip(),'python':subprocess.check_output(['python3','--version'],text=True).strip(),'chromium':subprocess.check_output(['chromium','--version'],text=True).strip(),'ffmpeg':subprocess.check_output(['ffmpeg','-version'],text=True).splitlines()[0]}})
 (O/'docker-verification.json').write_text(json.dumps(r,indent=2)+'\n');(O/'ffprobe.json').write_text(json.dumps(probe,indent=2)+'\n');print(json.dumps(r,indent=2))
