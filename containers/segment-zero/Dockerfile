@@ -1,5 +1,5 @@
 FROM node:22-bookworm-slim
-RUN apt-get update && apt-get install -y --no-install-recommends python3 python3-pip python3-venv chromium ffmpeg curl ca-certificates fonts-liberation && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y --no-install-recommends python3 python3-pip python3-venv chromium ffmpeg git curl ca-certificates fonts-liberation && rm -rf /var/lib/apt/lists/*
 RUN useradd -m -u 10001 beep && mkdir /work /out && chown beep:beep /work /out
 COPY chromium-wrapper /usr/local/bin/beep-chromium
 ENV CHROME_PATH=/usr/local/bin/beep-chromium

@@ -23,6 +23,9 @@ with zipfile.ZipFile(project) as z:
   p=Path(f.filename)
   assert not p.is_absolute() and '..' not in p.parts
  z.extractall(W/'demo')
+run(['python3','-m','venv',P/'.venv'])
+run([P/'.venv/bin/python','-m','pip','install','-r',W/'demo/channel/requirements-demo.txt'])
+run(['python3',H,'doctor','--project',P])
 # Only authored source and reusable audio; never copy old rendered frames or videos.
 source=W/'demo/channel/episodes/beep-clear-signal';target=P/'episodes/beep-clear-signal';shutil.copytree(source,target)
 assert not list(P.rglob('*.mp4'))
