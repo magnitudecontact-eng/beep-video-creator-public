@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "fresh_linux_container": true,
+  "anonymous_actual_github_upgrade": true,
+  "seed_version": "4.9.0",
+  "active_version": "4.9.1",
+  "active_core_file_verification": true,
+  "old_installation_unchanged": true,
+  "private_github_access": false,
+  "user_supplied_original_zip": false,
+  "lazy_pack_download": true,
+  "verified_pack_files": 462,
+  "verified_catalogue_paths": 309,
+  "readable_native_modules": 232,
+  "selection_and_english_gallery_link": true,
+  "offline_fallback_passed": true,
+  "skill_sha256": "8b412790e7253a819c8618ef7737612356c14a52645624d67e9df06eca0acd0d"
+}
