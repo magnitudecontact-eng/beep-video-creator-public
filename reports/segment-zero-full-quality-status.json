@@ -1,1 +1,33 @@
-{"status": "in_progress", "full_film_verified": false, "native_frames_verified": 21, "required_frames": 900, "native_query": "s=2&mb=6&mbmax=32&sh=.7", "internal_resolution": [2160, 3840], "output_resolution": [1080, 1920], "fps": 30, "private_github_required": false, "separately_supplied_zip_required": false, "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 16.0.0) (0x0000C0DE)), SwiftShader driver)", "checked_at": "2026-12-05T09:23:48.870831+00:00"}
+{
+  "status": "verified",
+  "full_film_verified": true,
+  "native_frames_verified": 900,
+  "required_frames": 900,
+  "duration": 30,
+  "fps": 30,
+  "native_query": "s=2&mb=6&mbmax=32&sh=.7",
+  "internal_resolution": [
+    2160,
+    3840
+  ],
+  "output_resolution": [
+    1080,
+    1920
+  ],
+  "minimum_native_blur_samples": 6,
+  "renderers": [
+    "ANGLE (NVIDIA, Vulkan 1.4.357 (NVIDIA NVIDIA L40S (0x000026B9)), NVIDIA)"
+  ],
+  "capture_runtime": "udocker 1.3.17 P2, direct single-process Chromium, connected native capture",
+  "encoding_runtime": "Fresh Linux Docker Engine container; transferred GPU frames, included audio and branding only",
+  "transport_frame_hashes_verified": 900,
+  "full_decode_passed": true,
+  "private_github_required": false,
+  "separately_supplied_zip_required": false,
+  "rental_stopped": true,
+  "video_sha256": "a154f942ba4aee9c8dfb57b12744346b6a5a07af83be9b678a24025d6b042913",
+  "video_url": "https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.9.2/Beep-Segment-Zero-GPU-Full-Quality-30s.mp4",
+  "encoded_audio_lufs": -14.16,
+  "encoded_audio_true_peak_db": -2.58,
+  "checked_at": "2026-12-05T11:07:11.979570+00:00"
+}

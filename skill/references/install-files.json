@@ -1,10 +1,10 @@
 {
-  "version": "4.9.1",
+  "version": "4.9.2",
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 9914,
-      "sha256": "89d02a1328bd621bfc53f451a76eab317f1a5613c48c7d9f4de9a5699a24a023"
+      "bytes": 10059,
+      "sha256": "c0b0cdd94c791c23dfe48203721609004e42820332f32d524f1b132f726b3121"
     },
     {
       "path": "agents/openai.yaml",
@@ -69,7 +69,7 @@
     {
       "path": "references/gallery.json",
       "bytes": 1389,
-      "sha256": "5fd5abe5a844b7873de075304adc206c123ca678ed66b810a39bdd9ca3e1d336"
+      "sha256": "f82703881fd9da1567ec40cbc02393da34ae2874b571a06d1fdf31ec41e8f3fd"
     },
     {
       "path": "references/integrated-catalogue.json",
@@ -170,6 +170,11 @@
       "path": "references/segment-zero-docker.md",
       "bytes": 1443,
       "sha256": "8986fa1a3c00e875aab2e63165c5f485bcb5584e37ec237c0412319f1cf1eed2"
+    },
+    {
+      "path": "references/segment-zero-gpu.md",
+      "bytes": 4968,
+      "sha256": "6750d82d0d41a1cfa22d8b071aa73dd57368d04a0b2c5d2f3b24b587e4e9843a"
     },
     {
       "path": "references/segment-zero-manifest.json",

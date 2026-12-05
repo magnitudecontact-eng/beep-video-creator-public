@@ -1173,15 +1173,15 @@
   {
     "uid": "sample/fresh/segment-zero",
     "name": "Segment Zero — 30-second Beep demo",
-    "file_name": "Beep-Segment-Zero-30s.mp4",
+    "file_name": "Beep-Segment-Zero-GPU-Full-Quality-30s.mp4",
     "group": "Fresh machine checks",
-    "media": "https://magnitudecontact-eng.github.io/beep-video-styles/media/segment-zero-beep-30s.mp4",
-    "poster": "https://magnitudecontact-eng.github.io/beep-video-styles/media/segment-zero-beep-30s.jpg",
+    "media": "https://magnitudecontact-eng.github.io/beep-video-styles/media/segment-zero-gpu-full-30s.mp4",
+    "poster": "https://magnitudecontact-eng.github.io/beep-video-styles/media/segment-zero-gpu-full-30s.jpg",
     "style_uids": [
       "segment-zero/story"
     ],
     "runtime_key": "segment-zero",
-    "preview_note": "New authored 30-second Beep demo. Native full-quality source render; lighter gallery encode. Local narration and synthesized sound; word timings estimated.",
-    "requirements": "Your own Segment Zero 1.2.0 ZIP; Python 3.11+, Node 20+, Chrome and FFmpeg. No private Beep GitHub access."
+    "preview_note": "Verified 900-frame NVIDIA capture from the public Docker image; final film encoded and decoded in fresh Linux Docker. 720p gallery preview of the full-quality 1080p delivery. Included demo narration and sound reused.",
+    "requirements": "Public source pack downloads automatically; Python 3.11+, Node 20+, Chrome and FFmpeg. No original ZIP or private Beep GitHub access required."
   }
 ]
