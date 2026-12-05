@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 9183,
-      "sha256": "c0fa4b5276b36f8bc338d6f0c885f006722e0036538daa1650b2c056d0ee7639"
+      "bytes": 9256,
+      "sha256": "94c0b54fc5df16a49a34ded30482f02267523eb20bca67049386e6485b1e1aa7"
     },
     {
       "path": "agents/openai.yaml",
@@ -68,8 +68,8 @@
     },
     {
       "path": "references/gallery.json",
-      "bytes": 1281,
-      "sha256": "6344df3ccdb5defc04061f7ff9d9617564c185b4f898a26a3abb8572dcd9e40e"
+      "bytes": 1301,
+      "sha256": "b8d14dde6e4c0b07fee20ae4b0623a1ba9d5386e6aefde0bfdbc4c51698a63f6"
     },
     {
       "path": "references/integrated-catalogue.json",
@@ -167,14 +167,19 @@
       "sha256": "f4b92460f07ae836a6e60b90662592590012a6387b8543b06b1c86f31c2a5e32"
     },
     {
+      "path": "references/segment-zero-docker.md",
+      "bytes": 1443,
+      "sha256": "8986fa1a3c00e875aab2e63165c5f485bcb5584e37ec237c0412319f1cf1eed2"
+    },
+    {
       "path": "references/segment-zero-manifest.json",
       "bytes": 85067,
       "sha256": "255ac731c7f4d3e65fc86e35edda7291e83af1a19644aa827eb5ca9f2defb7cd"
     },
     {
       "path": "references/segment-zero.md",
-      "bytes": 8732,
-      "sha256": "42428806b9ebff80376f7a74683e237706cf558718b161729ed8647104ceff8b"
+      "bytes": 9220,
+      "sha256": "99e91047c9f80697d17618f57018fabcef00112c0ff96127c53d7f1975389856"
     },
     {
       "path": "references/sharing-and-handoff.md",
@@ -378,8 +383,8 @@
     },
     {
       "path": "scripts/segment-zero.py",
-      "bytes": 8970,
-      "sha256": "fb67fbd740903873835cf7f0921e59db63b0a66a1a06406de3fff5780ed08671"
+      "bytes": 9648,
+      "sha256": "553412d6edd9d6ec637f05e9c876bfbe4346dc2555171f93e3d58da1ae8dbc06"
     },
     {
       "path": "scripts/style-test.py",
