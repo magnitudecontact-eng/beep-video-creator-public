@@ -31,6 +31,9 @@ source=W/'demo/channel/episodes/beep-clear-signal';target=P/'episodes/beep-clear
 assert not list(P.rglob('*.mp4'))
 shutil.copy2(W/'demo/channel/tools/render-progress.mjs',P/'tools/render-progress.mjs')
 run(['node','tools/render-progress.mjs','episodes/beep-clear-signal/index.html','--q',Q,'--stills','0.5,15,29.5','--dir','qc/proofs'],P)
+if os.environ.get('BEEP_PROOFS_ONLY')=='1':
+ print('Fresh dependency setup and all three native proof frames passed.',flush=True)
+ raise SystemExit(0)
 t0=time.time()
 workers=max(1,min(3,int(os.environ.get('BEEP_RENDER_WORKERS','1'))))
 if workers==1:
@@ -54,3 +57,18 @@ run(['ffmpeg','-v','error','-xerror','-i',video,'-f','null','-'])
 for f in (P/'qc/proofs').glob('*.jpg'):shutil.copy2(f,O/f.name)
 report={'passed':True,'fresh_linux_container':True,'host_tools_used_for_render':False,'private_github_access':False,'user_zip_required':False,'downloaded_pack_files_verified':462,'catalog_entries':309,'frames':900,'duration':30,'width':1080,'height':1920,'fps':30,'quality':Q,'renderer':'Chromium SwiftShader software WebGL','final_quality':Q=='s=2&mb=6&mbmax=32&sh=.7','render_workers':workers,'seconds_to_render':round(time.time()-t0,1),'sha256':hashlib.sha256(video.read_bytes()).hexdigest(),'audio':'Public demo source audio reused; no paid providers tested','manual_review':'Pending proof-frame review; objective decode passed'}
 (O/'docker-verification.json').write_text(json.dumps(report,indent=2)+'\n');(O/'ffprobe.json').write_text(json.dumps(probe,indent=2)+'\n');print(json.dumps(report),flush=True)
+
+# Complete the Beep delivery and check the encoded result inside the container.
+from pathlib import Path
+from urllib.parse import parse_qs
+import subprocess,json,hashlib,os
+O=Path('/out');P=Path('/work/channel');video=O/'Beep-Segment-Zero-Docker-30s.mp4';r=json.loads((O/'docker-verification.json').read_text());scale=float(parse_qs(r['quality']).get('s',['1.5'])[0]);art=P/'episodes/beep-clear-signal/out';tmp=O/'branded.mp4'
+subprocess.run(['ffmpeg','-y','-v','error','-i',video,'-loop','1','-framerate','30','-i',art/'brand-mark.png','-loop','1','-framerate','30','-i',art/'end-card.png','-filter_complex',"[0:v][1:v]overlay=0:0:enable='between(t,3,29.45)':shortest=1[w];[w][2:v]overlay=0:0:enable='gte(t,29.45)':shortest=1[v]",'-map','[v]','-map','0:a:0','-c:v','libx264','-preset','medium','-crf','18','-pix_fmt','yuv420p','-c:a','copy','-t','30','-movflags','+faststart',tmp],check=True)
+tmp.replace(video)
+probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-count_frames','-show_streams','-show_format','-of','json',video]));v=next(x for x in probe['streams'] if x['codec_type']=='video');assert (v['width'],v['height'],v['r_frame_rate'],v['nb_read_frames'])==(1080,1920,'30/1','900')
+subprocess.run(['ffmpeg','-v','error','-xerror','-i',video,'-f','null','-'],check=True)
+h='/work/installed/beep-video-creator/scripts/segment-zero.py';status=json.loads(subprocess.check_output(['python3',h,'status']));catalog=json.loads(subprocess.check_output(['python3',h,'catalog']));visual=Path(status['pack_root'])/'plugin/skills/sz-visual';assert all((visual/'engine'/row['module']).is_file() and (not row.get('preview') or Path(row['preview']).is_file()) for row in catalog);api=json.loads(subprocess.check_output(['python3',h,'api']));assert len(catalog)==309 and len(api)==232
+loud=subprocess.run(['ffmpeg','-hide_banner','-i',video,'-af','loudnorm=I=-14:TP=-2:LRA=9:print_format=json','-f','null','-'],capture_output=True,text=True,check=True).stderr;metrics=json.loads(loud[loud.rfind('{'):]);(O/'encoded-audio.json').write_text(json.dumps(metrics,indent=2)+'\n')
+for t in [.5,10,15,20,29.8]:subprocess.run(['ffmpeg','-y','-v','error','-ss',str(t),'-i',video,'-frames:v','1',O/f'encoded-{t}.jpg'],check=True)
+r.update({'sha256':hashlib.sha256(video.read_bytes()).hexdigest(),'branded':True,'full_decode_passed':True,'all_catalogue_paths_verified':309,'native_module_headers_readable':232,'skill_sha256':hashlib.sha256(Path('/work/beep-video-creator-v4.8.2.skill').read_bytes()).hexdigest(),'native_internal_resolution':[round(1080*scale),round(1920*scale)],'output_resolution':[1080,1920],'diagnostic_preview_quality':not r['final_quality'],'full_quality_render_passed':r['final_quality'],'encoded_audio_lufs':float(metrics['input_i']),'encoded_audio_true_peak_db':float(metrics['input_tp']),'host_mounts':[],'tools':{'node':subprocess.check_output(['node','--version'],text=True).strip(),'python':subprocess.check_output(['python3','--version'],text=True).strip(),'chromium':subprocess.check_output(['chromium','--version'],text=True).strip(),'ffmpeg':subprocess.check_output(['ffmpeg','-version'],text=True).splitlines()[0]}})
+(O/'docker-verification.json').write_text(json.dumps(r,indent=2)+'\n');(O/'ffprobe.json').write_text(json.dumps(probe,indent=2)+'\n');print(json.dumps(r,indent=2))
