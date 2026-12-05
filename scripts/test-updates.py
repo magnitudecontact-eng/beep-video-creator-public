@@ -31,6 +31,13 @@ class Updates(unittest.TestCase):
  def test_upgrade_is_isolated_cached_and_delegated(self):
   before={f.relative_to(self.old).as_posix():u.sha(f) for f in self.old.rglob('*') if f.is_file()};self.release();r=u.prepare(self.old,self.cache,fetch=self.fetch);self.assertEqual(r['active_version'],'1.1.0');self.assertEqual(u.validate(Path(r['active_skill_root']),strict=True),'1.1.0');self.assertEqual(before,{f.relative_to(self.old).as_posix():u.sha(f) for f in self.old.rglob('*') if f.is_file()});count=len(self.calls);u.prepare(self.old,self.cache,fetch=self.fetch);self.assertEqual(len(self.calls),count)
   env=dict(os.environ,BEEP_UPDATE_CACHE=str(self.cache));out=subprocess.check_output([sys.executable,'-B',str(self.old/'scripts/beep.py'),'--no-update','gallery'],env=env,text=True);self.assertEqual(out.strip(),'latest')
+ def test_lazy_install_keeps_catalogue_stdout_valid_json(self):
+  helper=self.new/'scripts/segment-zero.py';helper.write_text("import os,sys,json\nfrom pathlib import Path\np=Path(os.environ['BEEP_TEST_ASSET_CACHE'])\ncmd=sys.argv[1]\nif cmd=='status':raise SystemExit(0 if p.exists() else 1)\nif cmd=='install':p.write_text('ready');print(str(p))\nelif cmd=='select':print(json.dumps({'ready':p.exists()}))\nelif cmd=='catalog':print(json.dumps([{'id':'native-test'}]))\n",encoding='utf-8')
+  rows=[{'path':f.relative_to(self.new).as_posix(),'bytes':f.stat().st_size,'sha256':u.sha(f)} for f in self.new.rglob('*') if f.is_file() and f.name!='install-files.json'];(self.new/'references/install-files.json').write_text(json.dumps({'version':'1.1.0','files':rows}),encoding='utf-8')
+  self.data=archive(self.new);self.release();u.prepare(self.old,self.cache,fetch=self.fetch);env=dict(os.environ,BEEP_UPDATE_CACHE=str(self.cache),BEEP_TEST_ASSET_CACHE=str(self.p/'asset-ready'))
+  cmd=[sys.executable,'-B',str(self.old/'scripts/beep.py'),'--no-update','segment-zero']
+  before=subprocess.run([*cmd,'select'],env=env,text=True,capture_output=True,check=True);self.assertFalse(json.loads(before.stdout)['ready']);self.assertFalse((self.p/'asset-ready').exists())
+  after=subprocess.run([*cmd,'catalog'],env=env,text=True,capture_output=True,check=True);self.assertEqual(json.loads(after.stdout),[{'id':'native-test'}]);self.assertTrue((self.p/'asset-ready').exists())
  def test_check_only_does_not_install(self):
   self.release();r=u.prepare(self.old,self.cache,check_only=True,fetch=self.fetch);self.assertTrue(r['newer_release_available']);self.assertFalse((self.cache/'active.json').exists());self.assertEqual(self.calls,[u.API])
  def test_bad_checksum_preserves_current(self):

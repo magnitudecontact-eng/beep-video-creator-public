@@ -2,7 +2,7 @@
 name: beep-video-creator
 description: Create and refine videos with Beep's production engines, style previews and quality standards. Browse the live gallery, compare visual directions, produce project-specific references, use Motion Prompt, and review the encoded film before delivery. Also use to update the Beep gallery UI and its interaction quality.
 metadata:
-  version: "4.9.0"
+  version: "4.9.1"
 ---
 
 # Beep Video Creator

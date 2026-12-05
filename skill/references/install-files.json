@@ -1,10 +1,10 @@
 {
-  "version": "4.9.0",
+  "version": "4.9.1",
   "files": [
     {
       "path": "SKILL.md",
       "bytes": 9914,
-      "sha256": "f7ce6d056fe33950a539f9fb65099977c0c4928e307027852cc820b942d2af64"
+      "sha256": "89d02a1328bd621bfc53f451a76eab317f1a5613c48c7d9f4de9a5699a24a023"
     },
     {
       "path": "agents/openai.yaml",
@@ -69,7 +69,7 @@
     {
       "path": "references/gallery.json",
       "bytes": 1389,
-      "sha256": "bbc7c2a41d1d63716bb4304b1c61d7400bfe1f6dacc2b33462f87594e8a1d5ca"
+      "sha256": "5fd5abe5a844b7873de075304adc206c123ca678ed66b810a39bdd9ca3e1d336"
     },
     {
       "path": "references/integrated-catalogue.json",
@@ -328,8 +328,8 @@
     },
     {
       "path": "scripts/beep.py",
-      "bytes": 1571,
-      "sha256": "308a04942ae3885da309b516e02cd04f947b534eadb347c4abca886a5486ee0e"
+      "bytes": 1740,
+      "sha256": "3a6349afa2d08facd5c4dd1851517b10444df7e4c93dee55445b05fe1ce2351e"
     },
     {
       "path": "scripts/beep_runtime.py",
