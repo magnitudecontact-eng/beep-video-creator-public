@@ -2,10 +2,13 @@
 name: beep-video-creator
 description: Create and refine videos with Beep's production engines, style previews and quality standards. Browse the live gallery, compare visual directions, produce project-specific references, use Motion Prompt, and review the encoded film before delivery. Also use to update the Beep gallery UI and its interaction quality.
 metadata:
-  version: "4.8.2"
+  version: "4.9.0"
 ---
 
 # Beep Video Creator
+
+## Stay current before work
+Run `python scripts/beep.py prepare` when this skill is invoked. It checks the public GitHub release (with a five-minute metadata cache), validates updates, and returns `active_skill_root`. If that differs from this folder, read its SKILL.md and run its scripts for this task. Use `beep.py gallery`, `discover`, `runtime`, `segment-zero`, or `style-test` for automatic checking and lazy asset preparation. Existing installations and projects stay intact; no private GitHub account or user-supplied ZIP is required. See [updates and verified downloads](references/updates.md) for offline fallback, caching and integrity behavior.
 
 ## Choose and show the direction
 For a new film, identify the goal, audience, required media and existing approvals. Show 3–5 meaningful suitable directions with actual previews, needed inputs and rough build time; recommend one. Include the [live gallery](https://magnitudecontact-eng.github.io/beep-video-styles/) and a useful selection link from scripts/gallery.py --ids ID... or --query WORDS. The main gallery retains its 676 entries, full-size previews, comparison, saved selections and forty fresh render tests.

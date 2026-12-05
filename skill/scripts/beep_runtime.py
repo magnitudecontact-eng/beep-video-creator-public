@@ -15,7 +15,13 @@ def checked(base,rows):
   if rel.is_absolute() or '..' in rel.parts or '\\' in row['path']:raise ValueError('Unsafe runtime manifest path')
  return all((base/r['path']).is_file() and (base/r['path']).stat().st_size==r['bytes'] and digest(base/r['path'])==r['sha256'] for r in rows)
 def resolve_runtime(root=ROOT,cache=None,archive=None):
- root=Path(root).resolve();record=load(root/'references/runtime-payload.json')
+ root=Path(root).resolve()
+ if os.environ.get('BEEP_UPDATE_MANAGED')!='1' and (root/'scripts/update.py').is_file():
+  spec=importlib.util.spec_from_file_location('beep_skill_update',root/'scripts/update.py');up=importlib.util.module_from_spec(spec);spec.loader.exec_module(up)
+  state=up.prepare(root=root)
+  if state.get('warning'):print(state['warning'],file=__import__('sys').stderr)
+  root=Path(state['active_skill_root'])
+ record=load(root/'references/runtime-payload.json')
  # Existing complete installations keep their native location and every installed engine.
  if checked(root,record['files']):return root
  cache=Path(cache or os.environ.get('BEEP_RUNTIME_CACHE',str(Path.home()/'.cache/beep-video-creator/runtime'))).resolve();cache.mkdir(parents=True,exist_ok=True)

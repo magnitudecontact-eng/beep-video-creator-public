@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Locate, verify and prepare the complete personal Segment Zero companion."""
-import argparse,hashlib,json,os,shutil,subprocess,tempfile,zipfile,re,urllib.request
+"""Locate, verify and prepare the complete publicly downloadable Segment Zero companion."""
+import argparse,hashlib,json,os,shutil,subprocess,tempfile,zipfile,re,urllib.request,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]/'skill'
 MAN=json.loads((ROOT/'references/segment-zero-manifest.json').read_text())
@@ -8,6 +8,10 @@ MAN=json.loads((ROOT/'references/segment-zero-manifest.json').read_text())
 PUBLIC_ARCHIVE_URL='https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.8.2/segment-zero-style-1.2.0.zip'
 
 def download_install(dest):
+ if dest.exists():
+  bad=verify(dest)
+  if bad:raise RuntimeError('Existing companion changed; preserving it. Choose another --destination.')
+  return dest
  dest.parent.mkdir(parents=True,exist_ok=True)
  with tempfile.TemporaryDirectory(dir=dest.parent) as tmp:
   archive=Path(tmp)/'segment-zero.zip'
@@ -30,6 +34,8 @@ def verify(root):
 def candidates():
  if os.environ.get('BEEP_SEGMENT_ZERO_ROOT'):yield Path(os.environ['BEEP_SEGMENT_ZERO_ROOT']).expanduser()
  yield ROOT/'assets/packs/segment-zero'
+ for host in ['.codex','.claude']:
+  yield Path.home()/host/'skills/beep-video-creator/assets/packs/segment-zero'
  yield Path.home()/'.cache/beep-video-creator/segment-zero/1.2.0'
 def locate():
  for r in candidates():
@@ -137,5 +143,7 @@ def main():
   if a.final:run(['node',w/'tools/render.mjs',f'episodes/{a.slug}/index.html','--q','s=2&mb=6&mbmax=32&sh=.7','--out',ep/'out/final-picture.mp4'])
   else:run(['node',w/'tools/render.mjs',f'episodes/{a.slug}/index.html','--q','s=1','--stills',a.stills,'--dir',w/'qc'/a.slug/'preview'])
 if __name__=='__main__':
+ if os.environ.get('BEEP_UPDATE_MANAGED')!='1':
+  raise SystemExit(subprocess.call([sys.executable,'-B','-X','utf8',str(ROOT/'scripts/beep.py'),'segment-zero',*sys.argv[1:]]))
  try:main()
  except (RuntimeError,subprocess.CalledProcessError) as e:raise SystemExit(str(e))

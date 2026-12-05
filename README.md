@@ -92,3 +92,9 @@ Run `python skill/scripts/beep_runtime.py prepare` to obtain the complete public
 When piping Segment Zero catalogue/API JSON on Windows, use `python -X utf8 skill/scripts/segment-zero.py catalog` (or `api`) so both producer and reader use UTF-8. The cross-platform verifier uses that explicit mode. Docker uses its own UTF-8 Linux environment.
 
 The [complete clean-Docker Segment Zero verification](reports/segment-zero-docker.md) records all 900 rendered frames, zero missing required tools, anonymous downloads, full-file decoding and exact diagnostic quality. The [live guide](https://magnitudecontact-eng.github.io/beep-video-styles/segment-zero/) plays both the full-quality reference and the separate Docker test.
+
+## Automatic stable updates (4.9.0)
+
+Start with `python skill/scripts/beep.py prepare`. It checks the public GitHub release, validates and caches newer skills without overwriting an installed library or projects, and returns the active instruction folder. The command wrapper automatically delegates to that verified version and fetches the selected engine’s assets only when missing. `--force-check` refreshes GitHub metadata; `--no-update` keeps verified local instructions. Offline/update failures retain the verified version and report a warning. See skill/references/updates.md.
+
+The full-quality Docker test is a separate route under containers/segment-zero-full. Its result is not certified from the existing preview-quality video. See the latest verification report and gallery for actual completion status.

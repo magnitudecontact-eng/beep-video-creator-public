@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/chromium --no-sandbox --enable-gpu --ignore-gpu-blocklist --use-gl=angle --use-angle=vulkan --use-vulkan=native --disable-software-rasterizer --disable-dev-shm-usage "$@"

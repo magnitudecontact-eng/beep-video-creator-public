@@ -1,10 +1,10 @@
 {
-  "version": "4.8.2",
+  "version": "4.9.0",
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 9256,
-      "sha256": "94c0b54fc5df16a49a34ded30482f02267523eb20bca67049386e6485b1e1aa7"
+      "bytes": 9914,
+      "sha256": "f7ce6d056fe33950a539f9fb65099977c0c4928e307027852cc820b942d2af64"
     },
     {
       "path": "agents/openai.yaml",
@@ -68,8 +68,8 @@
     },
     {
       "path": "references/gallery.json",
-      "bytes": 1301,
-      "sha256": "b8d14dde6e4c0b07fee20ae4b0623a1ba9d5386e6aefde0bfdbc4c51698a63f6"
+      "bytes": 1389,
+      "sha256": "bbc7c2a41d1d63716bb4304b1c61d7400bfe1f6dacc2b33462f87594e8a1d5ca"
     },
     {
       "path": "references/integrated-catalogue.json",
@@ -212,6 +212,11 @@
       "sha256": "968abda65fbfd3610ea6c975e064246e1cc40f99254e9183aa4b12a49edab4b5"
     },
     {
+      "path": "references/updates.md",
+      "bytes": 3570,
+      "sha256": "c80d4c29383d5265eeb9acc21c3e54f21c77048c2c1222495352668a1d7f8961"
+    },
+    {
       "path": "references/upstream-aliases.json",
       "bytes": 11256,
       "sha256": "389b7284f5fa93b4dfda6ed1b9059af48f4e6826b5ce29e01d9074b3ad917112"
@@ -322,9 +327,14 @@
       "sha256": "5bf516ae4dce62b0ccfe2571ab7bf61b18058ab289c57eeebb4d5d31c42feaf5"
     },
     {
+      "path": "scripts/beep.py",
+      "bytes": 1571,
+      "sha256": "308a04942ae3885da309b516e02cd04f947b534eadb347c4abca886a5486ee0e"
+    },
+    {
       "path": "scripts/beep_runtime.py",
-      "bytes": 4247,
-      "sha256": "b29da016c7b4f97b2ae318b4767020b64f8f3f8162939df51c8c7cb583a9b042"
+      "bytes": 4648,
+      "sha256": "e1313eef7a1c43e538db9de59aab197f44dfc990cb75ab2dd0bd28e37b5ca73a"
     },
     {
       "path": "scripts/bootstrap.py",
@@ -383,13 +393,18 @@
     },
     {
       "path": "scripts/segment-zero.py",
-      "bytes": 9648,
-      "sha256": "553412d6edd9d6ec637f05e9c876bfbe4346dc2555171f93e3d58da1ae8dbc06"
+      "bytes": 10111,
+      "sha256": "09aff0ff4a65df06b2b0dd02635452c92f0da406a8414fb803c534a47a428ea6"
     },
     {
       "path": "scripts/style-test.py",
       "bytes": 10322,
       "sha256": "c6e7de71cb665edbc9f52f05cb1baa953b308be6e628b6aade9dd8bd71f17d08"
+    },
+    {
+      "path": "scripts/update.py",
+      "bytes": 8448,
+      "sha256": "80773740f882338c2443c2e3921a29295a9d60d98c2ef5eec84422ca899dd04d"
     },
     {
       "path": "scripts/upstream.py",
