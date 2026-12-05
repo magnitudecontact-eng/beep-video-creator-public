@@ -90,3 +90,5 @@ All 264 current Motion Prompt examples across eleven packs are included, with En
 Run `python skill/scripts/beep_runtime.py prepare` to obtain the complete public production files in a writable cache. Both archive and file hashes are checked; existing complete installations are reused. The repository retains the deferred source trees in runtime-assets/. The uploaded skill contains no nested archives. All 264 Motion Prompt examples and eleven kits are available through automatic verified runtime setup.
 
 When piping Segment Zero catalogue/API JSON on Windows, use `python -X utf8 skill/scripts/segment-zero.py catalog` (or `api`) so both producer and reader use UTF-8. The cross-platform verifier uses that explicit mode. Docker uses its own UTF-8 Linux environment.
+
+The [complete clean-Docker Segment Zero verification](reports/segment-zero-docker.md) records all 900 rendered frames, zero missing required tools, anonymous downloads, full-file decoding and exact diagnostic quality. The [live guide](https://magnitudecontact-eng.github.io/beep-video-styles/segment-zero/) plays both the full-quality reference and the separate Docker test.

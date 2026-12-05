@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "fresh_linux_container": true,
+  "host_tools_used_for_render": false,
+  "private_github_access": false,
+  "user_zip_required": false,
+  "downloaded_pack_files_verified": 462,
+  "catalog_entries": 309,
+  "frames": 900,
+  "duration": 30,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "quality": "s=.25&sm=512&pcss=0&mb=1&mbmax=2&sh=0",
+  "renderer": "Chromium SwiftShader software WebGL",
+  "final_quality": false,
+  "render_workers": 3,
+  "seconds_to_render": 1520.4,
+  "sha256": "c95724a740a6e8b27a2e0cd897f70af52748b2d0e9b19b108e81779487ee1311",
+  "audio": "Public demo source audio reused; no paid providers tested",
+  "manual_review": "Encoded opening, middle and ending frames reviewed. Subjective audio/pronunciation review and exact word alignment remain unverified.",
+  "branded": true,
+  "full_decode_passed": true,
+  "all_catalogue_paths_verified": 309,
+  "native_module_headers_readable": 232,
+  "skill_sha256": "44f0c565106cea13485f5ac8b0675e00978218e13f5a0a512c7352e0ebad668c",
+  "native_internal_resolution": [
+    270,
+    480
+  ],
+  "output_resolution": [
+    1080,
+    1920
+  ],
+  "diagnostic_preview_quality": true,
+  "full_quality_render_passed": false,
+  "encoded_audio_lufs": -14.46,
+  "encoded_audio_true_peak_db": -2.58,
+  "host_mounts": [],
+  "tools": {
+    "node": "v22.23.5",
+    "python": "Python 3.11.2",
+    "chromium": "Chromium 156.0.8078.129 built on Debian GNU/Linux 12 (bookworm)",
+    "ffmpeg": "ffmpeg version 5.1.9-0+deb12u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "native_doctor_required_missing": 0,
+  "native_doctor_warnings": 7,
+  "owner_github_credentials": false,
+  "separately_supplied_zip_required": false,
+  "catalogue_paths_checked_on": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "editable_project_sha256": "d81a7a71336cf93aca122e421486bd99e58588f7e01cdfef75e2e7ee07db89fc",
+  "architecture": "linux/arm64",
+  "full_quality_test_status": "Not completed in Linux; full-quality benchmark stopped because of software rendering speed."
+}
