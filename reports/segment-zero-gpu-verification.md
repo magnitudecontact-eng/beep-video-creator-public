@@ -16,7 +16,7 @@ The complete frame/source/audio bundle was transferred to Higgsfield CDN with th
 - Native frame transport hashes verified: 900/900.
 - Internal native target: 2160×3840; minimum recorded blur samples: 6.
 - Encoded audio: −14.16 LUFS, −2.58 dBTP.
-- Branding and ending are included. Encoded proof frames at 0.5, 5, 10, 15, 20, 25 and 29.8 seconds were inspected for captions, framing and ending.
+- Branding and ending are included. Encoded proof frames at 0.5, 5, 10, 15, 20, 25 and 29.8 seconds were inspected for captions, framing and ending. The English live gallery played through the 30-second ending without a media error; style selection and its generated production brief were verified.
 - Video SHA-256: `a154f942ba4aee9c8dfb57b12744346b6a5a07af83be9b678a24025d6b042913` (45,146,281 bytes).
 - The existing demo narration and synthesized sound were reused; no paid voice or generation provider was tested. Word timing remains estimated.
 
@@ -27,3 +27,7 @@ This is a full-quality user-space Docker-image GPU capture plus Docker Engine en
 [Full-quality 1080p film](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.9.2/Beep-Segment-Zero-GPU-Full-Quality-30s.mp4) · [complete editable capture and source](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.9.2/Beep-Segment-Zero-Full-Quality-Editable.zip) · [Docker/GPU reproduction tools](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.9.2/Segment-Zero-Full-Quality-Reproduction.zip) · [machine-readable verification](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.9.2/gpu-verification.json) · [all per-frame evidence](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.9.2/full-frame-evidence.json).
 
 The [English live gallery](https://magnitudecontact-eng.github.io/beep-video-styles/segment-zero/) uses a lighter 720p preview and retains the earlier Mac reference and reduced Docker diagnostic under separate labels. All native source assets remain publicly downloadable through the small auto-updating skill.
+
+## Fresh install and updates
+
+A new empty-home Linux Docker container anonymously downloaded v4.9.1, upgraded through the actual public GitHub updater to v4.9.2, verified the new core, preserved the old installation and fetched the complete public native pack. All 462 source files, 309 catalogue paths and 232 readable native module headers passed. Selection and the English gallery link passed; simulated offline fallback retained the verified version. See [the fresh-install evidence](fresh-install-v4.9.2.json).

@@ -30,7 +30,7 @@
   "audio_scope": "Included public demo narration and sound mix reused; no paid voice provider tested",
   "video_sha256": "a154f942ba4aee9c8dfb57b12744346b6a5a07af83be9b678a24025d6b042913",
   "video_bytes": 45146281,
-  "manual_review": "Encoded proof frames inspected; live playback check pending.",
+  "manual_review": "Encoded proof frames inspected; English live gallery playback reached the full 30-second ending without a media error; style selection and generated production brief verified.",
   "ffmpeg_version": "ffmpeg version 5.1.9-0+deb12u1 Copyright (c) 2000-2026 the FFmpeg developers",
   "manual_visual_review": {
     "proof_frames_seconds": [
@@ -44,6 +44,14 @@
     ],
     "caption_glyphs_readable": true,
     "brand_and_end_card_visible": true,
-    "composition_inspected": true
-  }
+    "composition_inspected": true,
+    "live_gallery_playback_seconds": 30,
+    "live_gallery_playback_ended": true,
+    "live_gallery_media_error": null,
+    "style_selection_verified": true,
+    "english_production_brief_verified": true
+  },
+  "fresh_install_verification": "https://github.com/magnitudecontact-eng/beep-video-creator-public/blob/main/reports/fresh-install-v4.9.2.json",
+  "cdn_video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2xK4fBaKbbkkUBDkXAJNabNEkKA/bbcd761f-7dd0-4c38-91f2-7b2e5720a114.mp4",
+  "cdn_editable_bundle_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2xK4fBaKbbkkUBDkXAJNabNEkKA/60ed2b36-e192-469a-8549-95f57e312f2a.zip"
 }
