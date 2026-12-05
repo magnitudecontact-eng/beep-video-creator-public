@@ -1,0 +1,2319 @@
+{
+  "id": "segment-zero-style",
+  "version": "1.2.0",
+  "archive_sha256": "6e464aacbfd7ffafc21406176c1464fbff8a33cc9f93f9f6902270e9377caf71",
+  "file_count": 462,
+  "expanded_bytes": 14211771,
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "bytes": 591,
+      "sha256": "0f892f506331e207d8cb1536eb9df55ba44d331dc2a5f9c24cc69c5b352e08f5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 17217,
+      "sha256": "0e7efbbadee553a1fc3df2c2729216cc42dc8d2e4869621a0b076c928af0354f"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 3652,
+      "sha256": "b9a1d1ab951e6b2de2a499dd72ed688feee29acd66c018ad132c87ae21ea7730"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7502,
+      "sha256": "6f1148d37ec77cf872b0e338941bb337cebeb11d6b4ed50a78bc95eee328586b"
+    },
+    {
+      "path": "plugin/.claude-plugin/plugin.json",
+      "bytes": 596,
+      "sha256": "264f510f414d2ab345cc14361856107da2f69c3d71bf57b34f6e11fbd48ef8e9"
+    },
+    {
+      "path": "plugin/LICENSE.md",
+      "bytes": 3652,
+      "sha256": "b9a1d1ab951e6b2de2a499dd72ed688feee29acd66c018ad132c87ae21ea7730"
+    },
+    {
+      "path": "plugin/skills/sz-niche/SKILL.md",
+      "bytes": 4888,
+      "sha256": "464b0bffff9446e8287867507a83fb39dae523dd224da13e3d8beda8850a1759"
+    },
+    {
+      "path": "plugin/skills/sz-niche/references/brand-kit.md",
+      "bytes": 5225,
+      "sha256": "ead8aeb389c350243540ec36f13c6dddf437856934e656f303331100006ebd0b"
+    },
+    {
+      "path": "plugin/skills/sz-niche/references/character-style.md",
+      "bytes": 4682,
+      "sha256": "bcf9d55886a1ad75db7f7d3847d0c54e35853abbab314604d5d143077de18958"
+    },
+    {
+      "path": "plugin/skills/sz-niche/references/interview.md",
+      "bytes": 1706,
+      "sha256": "ff49fe7be2f85ac971499b22eccd4081bccecada629f75d911b239113bae7948"
+    },
+    {
+      "path": "plugin/skills/sz-niche/references/research-and-scoring.md",
+      "bytes": 3134,
+      "sha256": "6229222c100b8549dadd294deb888cb27d403b38d9bea11ba5298a5c56740ed3"
+    },
+    {
+      "path": "plugin/skills/sz-niche/templates/CHANNEL.md",
+      "bytes": 1398,
+      "sha256": "4bce951866cf22eaf68f791b1c86ea92cb2b956325f12b1dbc72cffc90850f84"
+    },
+    {
+      "path": "plugin/skills/sz-niche/templates/topics.md",
+      "bytes": 538,
+      "sha256": "c6cbb66f1d2a71e52c4b9ca914a2a87345dc1593c7882d8d3be2e8cb754e7243"
+    },
+    {
+      "path": "plugin/skills/sz-publish/SKILL.md",
+      "bytes": 2293,
+      "sha256": "926ddcef443de3f777e9e07b2193064292cb64f931c4b7949d2a48a2a21f43d6"
+    },
+    {
+      "path": "plugin/skills/sz-publish/references/after-publishing.md",
+      "bytes": 1708,
+      "sha256": "1a2a24cfbad41cabd23c2a8e0edaa88dec77f6d729ab28eeffc8a3e80ddc20d2"
+    },
+    {
+      "path": "plugin/skills/sz-publish/references/final-checks.md",
+      "bytes": 3163,
+      "sha256": "ed1f97883ae790a6dc8b37df43dc7aa9a943bb0a4b9f4eb029704180e0f7eda3"
+    },
+    {
+      "path": "plugin/skills/sz-publish/references/packaging-and-seo.md",
+      "bytes": 2737,
+      "sha256": "93213cb094607ddbcf1ba1e989ca81b5906ebc1b099a0bc3e71c51d70f8b3787"
+    },
+    {
+      "path": "plugin/skills/sz-publish/references/policies.md",
+      "bytes": 1604,
+      "sha256": "4b008fdcef1ea92bc741cc1536213680e2185011b59f63d718d195c0d87cc75a"
+    },
+    {
+      "path": "plugin/skills/sz-publish/references/post-layer-and-thumbnail.md",
+      "bytes": 2848,
+      "sha256": "8364ebbedb5d1c13f4be98ef86dbdce6d7bd559c72342eab05bc4614c9512a38"
+    },
+    {
+      "path": "plugin/skills/sz-publish/references/upload-api.md",
+      "bytes": 2884,
+      "sha256": "59d6bdcf3fb00d0da133543f0ba53d13d634a4fe4651da4d886e32ebd187c0f5"
+    },
+    {
+      "path": "plugin/skills/sz-publish/references/upload.md",
+      "bytes": 1944,
+      "sha256": "0b01a0e43c521f9374107e89c7e21d4ee34caa3261171d7680593f7bfc09f0d3"
+    },
+    {
+      "path": "plugin/skills/sz-publish/templates/UPLOAD.md",
+      "bytes": 792,
+      "sha256": "53d40e236f299f041f6cf519185679b7a8f58016aeef1af993aefac4d5f833c5"
+    },
+    {
+      "path": "plugin/skills/sz-setup/SKILL.md",
+      "bytes": 13441,
+      "sha256": "8719c2faab849119157e6532d1e9b4a89edfafa844cec9e717011d8aa9f87be1"
+    },
+    {
+      "path": "plugin/skills/sz-setup/references/connectors.md",
+      "bytes": 8437,
+      "sha256": "a615422806dec792c1e5191540cae230fe54dc3ebefa7c9c179e5838a578d9c8"
+    },
+    {
+      "path": "plugin/skills/sz-setup/references/install-macos.md",
+      "bytes": 2965,
+      "sha256": "f27b4085dbf1921e7226e0a1546903f998282f62a2799d561a4f7bc0b1f2c8d3"
+    },
+    {
+      "path": "plugin/skills/sz-setup/references/install-windows.md",
+      "bytes": 2768,
+      "sha256": "5064497f2b6f8969d84b4bd6200bafc6ae493d3649a9131cd75061b8a9f1d0fe"
+    },
+    {
+      "path": "plugin/skills/sz-setup/references/troubleshooting.md",
+      "bytes": 6567,
+      "sha256": "c94564dcb7b17f384222d51bcc57566fe72feec84fb8691122d923d0ee5c90fd"
+    },
+    {
+      "path": "plugin/skills/sz-setup/references/workspace.md",
+      "bytes": 3167,
+      "sha256": "23d6e6e67006a5aa5a994e8824a4ae78c61efcdfdde76d6f92faca697a10f9cf"
+    },
+    {
+      "path": "plugin/skills/sz-setup/scripts/doctor.mjs",
+      "bytes": 13644,
+      "sha256": "122b101fba91b6926441bc71719efe03a60c354dd7aaa1c6fce91ed48000eb24"
+    },
+    {
+      "path": "plugin/skills/sz-setup/scripts/engine-history.json",
+      "bytes": 25989,
+      "sha256": "2b4d1a2beba9eff59188d65e266a9647e0b7a2a02747348797fa2f632c0ce07a"
+    },
+    {
+      "path": "plugin/skills/sz-setup/scripts/install-engine.mjs",
+      "bytes": 6357,
+      "sha256": "1c22285e463115e0a33cf778ea33ee0a66efb135a096dd6b0d787d264a38dfed"
+    },
+    {
+      "path": "plugin/skills/sz-setup/scripts/test-render/package.json",
+      "bytes": 292,
+      "sha256": "3ed848d288e957c077f6665176f5f19667ccf2738c5d3e948c9c0c97aa46d759"
+    },
+    {
+      "path": "plugin/skills/sz-setup/scripts/test-render/page.html",
+      "bytes": 3715,
+      "sha256": "f792f8d1044dfc0a95e235002ab3350ce55cf0ac5c4c947230c052b944906f51"
+    },
+    {
+      "path": "plugin/skills/sz-setup/scripts/test-render/render.mjs",
+      "bytes": 5814,
+      "sha256": "66aebb032610f41090f90f176fa4271685aecddb56ec565af3020c2260885cc6"
+    },
+    {
+      "path": "plugin/skills/sz-sound/SKILL.md",
+      "bytes": 2659,
+      "sha256": "246129c17c710abc0472d89a5819c9e1ac209a560bc8ed38db6c02ea89548f8e"
+    },
+    {
+      "path": "plugin/skills/sz-sound/references/mix.md",
+      "bytes": 2792,
+      "sha256": "770845edb70d43db67b91cacc8b241f38dce545c726074a6c40c68369a7c40a3"
+    },
+    {
+      "path": "plugin/skills/sz-sound/references/music.md",
+      "bytes": 2846,
+      "sha256": "f8a341e03a3d0375e2f854b301bf1935caff9076cf585eb1d585350e0ab9a8b6"
+    },
+    {
+      "path": "plugin/skills/sz-sound/references/sfx.md",
+      "bytes": 2907,
+      "sha256": "d671a79373ecf361b3c1f03306099b97759ffce99913c72251df3702f549bb3f"
+    },
+    {
+      "path": "plugin/skills/sz-sound/templates/KIT.md",
+      "bytes": 649,
+      "sha256": "e235c2ce106db16ccf971c87f3f88db4247977d2aeb7b9567bdbe4604f1f989b"
+    },
+    {
+      "path": "plugin/skills/sz-sound/templates/events.json",
+      "bytes": 394,
+      "sha256": "5edc8a47d3e3a824eaed5eb59ec6af8c3e1c8963b4a8c01350332d265f75d88b"
+    },
+    {
+      "path": "plugin/skills/sz-start/SKILL.md",
+      "bytes": 16717,
+      "sha256": "e2c692750b7b821feaee3a32884fb36d81728f7597cc60bebfe4cb6268e112bc"
+    },
+    {
+      "path": "plugin/skills/sz-start/references/models-and-usage.md",
+      "bytes": 3624,
+      "sha256": "9646f1ab706d41350ada02b563e184a856ad568e69f6d6d883b5f8e57fd53743"
+    },
+    {
+      "path": "plugin/skills/sz-start/references/workspace-state.md",
+      "bytes": 2029,
+      "sha256": "20563194673f576f62a5aa587018e82ab424568926b79ef964c2324a1e6324c7"
+    },
+    {
+      "path": "plugin/skills/sz-story/SKILL.md",
+      "bytes": 4260,
+      "sha256": "339ef443d281f3066c5ad0369c8e6ec1dc99985f59318d388874ded57b75b75f"
+    },
+    {
+      "path": "plugin/skills/sz-story/references/script.md",
+      "bytes": 5368,
+      "sha256": "ac3347706147876164c45ebf6145f531b945e014fb0098989e1594d4f5ea8da8"
+    },
+    {
+      "path": "plugin/skills/sz-story/references/timeline.md",
+      "bytes": 4239,
+      "sha256": "49e3e778d7ac7b42ac924bb90ffb2f4ae423f181b0e6b9072525e1c25fa77739"
+    },
+    {
+      "path": "plugin/skills/sz-story/references/topics-and-design.md",
+      "bytes": 3600,
+      "sha256": "4516327d44c96804866c8e12b98fc0e636488f234a49ec84a7bb7a13db37bd08"
+    },
+    {
+      "path": "plugin/skills/sz-story/references/voice.md",
+      "bytes": 3831,
+      "sha256": "a4d01f784abbc002806c1c0dc8924967f5173b6503f73d96f504a0576715684e"
+    },
+    {
+      "path": "plugin/skills/sz-story/templates/design.md",
+      "bytes": 875,
+      "sha256": "b95ac1d19786ad5a1455b45cd1c28219266ebf03bdcb89e7142ed900901ad0a5"
+    },
+    {
+      "path": "plugin/skills/sz-story/templates/lines.json",
+      "bytes": 139,
+      "sha256": "e969d413aaf423c368ede94fbfb34552842f90b4570dbe622b567d0ad5a8f92d"
+    },
+    {
+      "path": "plugin/skills/sz-story/templates/script.md",
+      "bytes": 585,
+      "sha256": "eeb62e9a3cab061bce5425226881e24b27041e3254a3e4169635fb3b827ff7d2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/CATALOG.md",
+      "bytes": 37947,
+      "sha256": "1cf1ae4e895ea0c36f15979990b1b0bd35ebc3e5fc9401c2538d6159ca802f99"
+    },
+    {
+      "path": "plugin/skills/sz-visual/SKILL.md",
+      "bytes": 20104,
+      "sha256": "7a82980992a34f536f65cb060946d6edb44340b6d7d27844474fef13ce83f59d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/acting_props.jpg",
+      "bytes": 7937,
+      "sha256": "c3feb47e9f21c7468d44f1982c124402a6d7a7e609b82ed23570325c7c35ace2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/alpine_dress.jpg",
+      "bytes": 29459,
+      "sha256": "11d5c029c7c08ecb09323cfbdd57ebf507150df7ab129edf7a59012ec3c00063"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/alpine_massif.jpg",
+      "bytes": 26534,
+      "sha256": "5867bd5df25830a5f76f59dcc1134e2719e80f9c5b0afd3d0c69ded3ea875236"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/alpine_peak2.jpg",
+      "bytes": 22651,
+      "sha256": "11f14242dd15f074c06ab62d21902c324b765c092041ab49c1c10fd4d85229bc"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/alpine_peaks.jpg",
+      "bytes": 16621,
+      "sha256": "8636e22eaa4da2a9c3276277f96dd7c80106fd831c3fbb6ac02188f4c788784e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/alpine_valley.jpg",
+      "bytes": 27553,
+      "sha256": "e74d2522f3194fea51c4f92bbd02052888250b35a751742f5d950863557af596"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/atrium.jpg",
+      "bytes": 19873,
+      "sha256": "7506a7d8dbb8535e4d38d961cee783724583efc38920d536c574771b36123e89"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/barn.jpg",
+      "bytes": 17293,
+      "sha256": "b8d7bd0265d26993a425f9bd990f4e85be786cc26b2338056edc0b51d7650b58"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/bat_bomb.jpg",
+      "bytes": 8724,
+      "sha256": "497a835c0d2db6a3799948e12a93822164bd7eb03f7b9b084650aca98e2fcfcf"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/bats.jpg",
+      "bytes": 14303,
+      "sha256": "a705c53f135b19644967c0ca77bb520aaa95c895fc2b31ae4d90e1d07dae4f0a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/bicycle.jpg",
+      "bytes": 12759,
+      "sha256": "5e160c89f97154630c153940723aaf29479e119ea2af58d1e2de05162907d0d5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/bismarck.jpg",
+      "bytes": 16612,
+      "sha256": "5903959002172f5f15fbcd4951f033dab7e3cbbf7510a0b3dad52f651fcedb70"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/boardroom.jpg",
+      "bytes": 16808,
+      "sha256": "454649925f462d57371f30baff8f02372884b643a3fb21639a7df6dcc3b94a45"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/cab.jpg",
+      "bytes": 16728,
+      "sha256": "5ab62f28093e869a24e260fd033b2d88799fd60dfc544b381f0663c2933d15ef"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/car.jpg",
+      "bytes": 10789,
+      "sha256": "0cc1c99bbaf6c46575c441f32e2bd3fb240ff1895bc4b2fc15b8a37466401a84"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/cars.jpg",
+      "bytes": 9978,
+      "sha256": "b1716fd044ff7594c443b292a5897cf0ac6cefb2a937814c982356ccd2bc4990"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/cartridge.jpg",
+      "bytes": 5618,
+      "sha256": "0f8a4a9b2f672ecd1608a5ff165f479b5241461f447b9b33a00d5a80ad8b63e2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/cast_civil.jpg",
+      "bytes": 20621,
+      "sha256": "f64718d9398835d2b13c827447fdd66d7bff06b78e307bf2451962d68b91488a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/cast_military.jpg",
+      "bytes": 20757,
+      "sha256": "3f8f62f68e94bc85e010028c90e2d3e6dc923b1c7390c5c38a338a35a43ddabf"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/cast_pack.jpg",
+      "bytes": 18571,
+      "sha256": "25d6f9afb6e8f39e37d737a4d0fa7cfaaab42fe44d8c083efcab50f59d0a38fb"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/cellar_dress.jpg",
+      "bytes": 14035,
+      "sha256": "6e3ca056526696e32382d4fac921908b71ab725268b05d6d5b42d68bf73b15d5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/ceo_office.jpg",
+      "bytes": 24306,
+      "sha256": "2dca1ac3a7ae29a497482c2062d405733ab8c25229e8cecead202056ef469571"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/coach.jpg",
+      "bytes": 11208,
+      "sha256": "562b3155a2a1d2bc59352f71bfe1da3d16b30aed7573dc2e579002a1ac916fca"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/coffee_pot.jpg",
+      "bytes": 13392,
+      "sha256": "f9d15dde9faf73f9b99a4d1140d22e45c4d9c61f8cbfd47657e4b24196464576"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/crawler_tractor.jpg",
+      "bytes": 10978,
+      "sha256": "c7c057cb577dc60d25cefc861d5b9ae1f959ba45ec5075187e16ef4be7b37353"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/crowd.jpg",
+      "bytes": 21051,
+      "sha256": "b06c6db26b42de881f7ecfec68b567ae683e3404f983c11ba9635fa36eec00a1"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/datacenter.jpg",
+      "bytes": 30615,
+      "sha256": "2aa2cbf6ffd19585aaf7414735efef7d952cd492381bf123dbfd75ee8b983adc"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/depot.jpg",
+      "bytes": 23401,
+      "sha256": "8e9d3fe736a2421f710f7488fad3188c32ea0c28d6bd96cc8b11105ba9f25d0a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/desert_cave.jpg",
+      "bytes": 14466,
+      "sha256": "1d30a44d94702c8d99d15256dca7e8b3c45e0e7b676c4a91a79bba3f59368656"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/desert_flora.jpg",
+      "bytes": 28347,
+      "sha256": "0349c34396c8c73b3e75e3552b0ba561daaee51a757f95b71a783c3e0626413d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/desert_range.jpg",
+      "bytes": 16274,
+      "sha256": "168071dd52d41a2601fa246737bcd6f7e05120a4318fcc72f87ee935f885c387"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/dugout.jpg",
+      "bytes": 17189,
+      "sha256": "b243f60c6fb87b45aa0aabc778b863e8fba5d054e951a6f4255cf8be10a4aacd"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/explain_loops.jpg",
+      "bytes": 25614,
+      "sha256": "1a1418e6d69942c5e6765b8e71e5a5557d4838559ea2587cae96d073058b8efc"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/explain_wedges.jpg",
+      "bytes": 30219,
+      "sha256": "186304fa423b4fdbd7d9e50d8ac1e4b5271f4c3aa1612cc24f9d94a5f4b19ea6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/factory_yard.jpg",
+      "bytes": 18436,
+      "sha256": "a35ae0060f12fca46048a60f92fd86887cac6550a6170731129b1686fd442142"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/fleet.jpg",
+      "bytes": 17463,
+      "sha256": "4ee624f5e7983cc2beaa573ade4eb25c585ba097681976880f19d40b45af58e3"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/fort_barracks.jpg",
+      "bytes": 14102,
+      "sha256": "a394eb8004c6a21c1603bfdb607bddd4957729b04b3db0332c84bbbd5b4c9e34"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/fort_chamber.jpg",
+      "bytes": 15813,
+      "sha256": "f5c6ac68e74ff5899971cc4e60c3312198fd52ebe6d2674f11a98463cd81faaa"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/fort_fortress.jpg",
+      "bytes": 27741,
+      "sha256": "14b543d084aab7d6f2fee7082b0de52c62b6d1abba577d8df309415025c3676f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/fort_office.jpg",
+      "bytes": 19091,
+      "sha256": "9da3a79814ee315da1d4488f6681836fc23d27c25e6550bf7846d51fb75dff54"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/fort_tunnel.jpg",
+      "bytes": 15213,
+      "sha256": "02711e493c088ac1954b890f581f0e94e1ef41b0654e944b50a2162a12f46b9f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/freight.jpg",
+      "bytes": 7736,
+      "sha256": "9a8c7ff34d74d271252dcf3ee90201f542915c880707c5511fc802ba6f647586"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/guard_post.jpg",
+      "bytes": 13020,
+      "sha256": "d3f32c3ce6d09e4025ce7ce68ca879e9a00ad0041f74946b9f0f23f08f3d7b64"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/harbour.jpg",
+      "bytes": 34470,
+      "sha256": "93939d9c89a259d80e4bb4831e6cc236bff017d3443802988fa7a8e9b19de1ee"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/harbour_life.jpg",
+      "bytes": 19276,
+      "sha256": "c288eb07db1e9b34b77ea9160832a6221d9feb1f7163678827fa674f5f10d65c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/hill_line.jpg",
+      "bytes": 23333,
+      "sha256": "4129488176e56aa344c7160a83043c1a361cd62c59b5c8e3ba3b1e4a7065d5c8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/hill_meadow.jpg",
+      "bytes": 21278,
+      "sha256": "9a4b89ad3b8b43094990dc94894d6b0be6769209d939c577d5abaeb686cb1606"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/hill_race.jpg",
+      "bytes": 29297,
+      "sha256": "270b96fce274c4c6c22273da17018c57cc42fb42361c2446b5d06d8c0b394927"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/hill_signs.jpg",
+      "bytes": 22073,
+      "sha256": "08cbe4409b09b0adebdd59fea9a3f78386276db99298c6810cb1002ffd8aa591"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/hill_town.jpg",
+      "bytes": 24263,
+      "sha256": "29e3e4787c597cb18179f8813b35879595319ce4585a2883e07eb58399d1f81f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/hill_valley.jpg",
+      "bytes": 13738,
+      "sha256": "53f14183b5b7cfe9b79c35099cf43a2fe568d51d68cfb1f26ef451c8627f7831"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/hq.jpg",
+      "bytes": 19541,
+      "sha256": "f2214488014eaed5f13592d425f6883dc49d26e259e16093d5993bcfd0131e5b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/kitchen.jpg",
+      "bytes": 19420,
+      "sha256": "178dc0781a23b645aea5afe6d762aec4e7630f03b4d28513a56722f6d94e8c8d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/kv2.jpg",
+      "bytes": 9702,
+      "sha256": "525b44edac766f88f46ca38c92d9662429237c6658c4d7a4b74c98f6bff29eff"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/lab.jpg",
+      "bytes": 18191,
+      "sha256": "dca913c465656e4438d8723e288fe1743555f3f76f7bb5ff79c3036446ec610a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/lantern.jpg",
+      "bytes": 10997,
+      "sha256": "fcb178db4845c50a2e18b35ab997e07b232512103ccc960a6544ee355bcf62eb"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/loco.jpg",
+      "bytes": 7624,
+      "sha256": "b607c5b36aafcc7c57ae25f3c3ae5626b13a76af21a6d66dad0cf04fb0a6d7fa"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/map_table.jpg",
+      "bytes": 22044,
+      "sha256": "52e3f77961cb89a38668662a1e34459320f7b9621d6d744d668c4d86ac2da90a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/money_bag.jpg",
+      "bytes": 9350,
+      "sha256": "8b513a8b4843a0442824a2db7a732afa046790e571f41fda1a08ea17d97bda11"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/news_board.jpg",
+      "bytes": 18064,
+      "sha256": "380a37c2d02c8126c43faca6752319c4533f23e17718e403ecab033555662186"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/news_street.jpg",
+      "bytes": 36209,
+      "sha256": "812a80e6a3093a0885346edb62ede89cebb8b9b3ccedd172989c2ccbeca33c35"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/newspaper.jpg",
+      "bytes": 25685,
+      "sha256": "8444e2dff8daff116959f168cb392a89c1a5279220a6d69122a68caf99e8c1ea"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/newsroom.jpg",
+      "bytes": 11778,
+      "sha256": "bf0032b969a5bf46599a17ce93f8f55462fb18190e9b19ee068eaaf90122b127"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/office_props.jpg",
+      "bytes": 17465,
+      "sha256": "87a48135d6dd26ee81e6bdedca47a5dbe071ca660ed8ff2d7886bb7f4608eb43"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/old_key.jpg",
+      "bytes": 10803,
+      "sha256": "524556dcc4e50508f9fa636955249098baf48ad2f0b81e64e175f9571321356b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/old_loco.jpg",
+      "bytes": 9219,
+      "sha256": "8c129340d2d8ebb07b43706836c1e67d4b686ed2218c351c00abe08e4dcf13e8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/outhouse.jpg",
+      "bytes": 14137,
+      "sha256": "e395aba6f2eeafcb80940897e84254d59e7082b094e40a796dd2de35e48f3f7c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/panzer4.jpg",
+      "bytes": 11499,
+      "sha256": "b18fe3aa026d7ae22236c424a7a5902ebc996e46cf5d3dfbc06d2757de898c68"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/parking_lot.jpg",
+      "bytes": 26931,
+      "sha256": "9eb0fdc04d5edfe9cb344287be05c113ee794888ea77ff1bd13f439f8a7237b5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/polder_buildings.jpg",
+      "bytes": 27931,
+      "sha256": "356795c3f3f36228971f1c8cd2e9e750bfa76b9a9a1548977162e89f57b9d7d0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/polder_sluice.jpg",
+      "bytes": 32697,
+      "sha256": "d1aad34aba7cc940edfce8ab7c27101bf5e0d1640d74b408112f253b4a839d3d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/polder_world.jpg",
+      "bytes": 30096,
+      "sha256": "dc19b872a6fc6e1305d661f9435416be8da8a38d165649396f840297d993cac2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/portal.jpg",
+      "bytes": 24781,
+      "sha256": "bfcc9d270fa39d6e2df5b187e5e5c2ff6cfabdabbf2d0554e3fe30364e954cdd"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/press_hall.jpg",
+      "bytes": 22802,
+      "sha256": "ca2a320b8fa6724380c2d1ad6b97d4ce7cee62783fa868194ef2fc8aeda84f1b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/rifle.jpg",
+      "bytes": 5460,
+      "sha256": "ffab1d2bb4904ae072840c719f9e83aa989a745d413d4bebc3f369df20c551ea"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/rival_loco.jpg",
+      "bytes": 10572,
+      "sha256": "c3e3d393659882ec20efa639dbb53af4e77b47aaa03ebefeb97cfa71e51e67e0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/road_vehicles.jpg",
+      "bytes": 9642,
+      "sha256": "d932c925c6f9dd349cfa916acffcf5c4763361a05f9a58a6d8d2437fe692b91c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/sail_kit.jpg",
+      "bytes": 5885,
+      "sha256": "7e03510e08dcbfa268f822e32e4f31fea60dd8f1bb1e61f65ee51969eed6437a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/sea.jpg",
+      "bytes": 15000,
+      "sha256": "3469071f42429bcc30ff7b0e1b10743ad253c02e7816e342adcffcbd51bda8f7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/skyline.jpg",
+      "bytes": 33437,
+      "sha256": "aca2bc71ce6d24447d373abcec4a88a2e0941bb812ab5ab4fb01f9af31fb53ed"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/soviet_kit.jpg",
+      "bytes": 8848,
+      "sha256": "0498591163e7411986f19989f834f3b6e0c284c1961c6066971ab0113ceeeae9"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/staff_car.jpg",
+      "bytes": 9134,
+      "sha256": "95e158f49e99c4ef5176a5b456a1c3348a8955fb6998f4ee678275e98fdcb3e8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/steppe.jpg",
+      "bytes": 22601,
+      "sha256": "28b50fcdb906c6b6720ea7706f455c2584e87f166b4ec1c93a91fba57ff83d20"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/street_furniture.jpg",
+      "bytes": 16193,
+      "sha256": "f6d6518a246d1001cb127c3a37c2a0d15fe6edb23979cb5a2cc8d1b076c59f00"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/strike.jpg",
+      "bytes": 13079,
+      "sha256": "f3449c5fa4379b86f74e6032c6bbfccad8eac2b9319408722362722e50f0ab89"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/swordfish.jpg",
+      "bytes": 9231,
+      "sha256": "a9a2cfc335a66ed60131d2631d267cb9e4a100855943d0bdd385e5f2deb783ae"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/t34.jpg",
+      "bytes": 8882,
+      "sha256": "9cb0c831dbd7c128d0af668383d29abc8d311bb33765ec8874175dcd05029a1b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/ticker_wall.jpg",
+      "bytes": 15376,
+      "sha256": "3b902b79edd13033a8aee32f14202ca66448c6415bd34c959a291416a5c71837"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/tiger.jpg",
+      "bytes": 12769,
+      "sha256": "e53d189a0c43541757af34a43eee009bfa22dc40da5569ca9d6b52be7dabfba7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/tiger_workshop.jpg",
+      "bytes": 11398,
+      "sha256": "7d3e7b0a02fca6e076b1e3067ff6bdb43f6cad2b5cab76c22b80ad14e111c1d1"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/town.jpg",
+      "bytes": 22271,
+      "sha256": "8c06da49d931d60999713229dcdf59a2c58b795d1b5b5d633d21f424a9f17084"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/town_boards.jpg",
+      "bytes": 23967,
+      "sha256": "9689703285d705b58bf0fa36388cad3632e9f87c4ddec3a98132b770d872b95e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/town_office.jpg",
+      "bytes": 15108,
+      "sha256": "411eb39e14614bd879dd95a96accf72b1840ae91d50e1d1e2e10a2693d3afb18"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/town_square.jpg",
+      "bytes": 24492,
+      "sha256": "56236ce45399ffdbf323a919881ee64c09933ba82a6dd693f30cfb8a97c4c094"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/town_traffic.jpg",
+      "bytes": 33016,
+      "sha256": "84e0292ea68a567842354666a4a56d271495b800629f27f7061c46416f4bb7e0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/train.jpg",
+      "bytes": 8057,
+      "sha256": "37a59259f3ce75092242c67ef337c9114e2a6fa9434c938d20a5a8748a4bc737"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/train_order.jpg",
+      "bytes": 13343,
+      "sha256": "8b8b02ff1bae967eb157b78b525c7ea711da27e7ce1b8e254529ad08f630edb8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/vault_door.jpg",
+      "bytes": 11158,
+      "sha256": "b3bacc1ca09022e15c5e9cdcc0b1814279e5501108cd4c31ab1bb80a5d777f8f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/war_fx.jpg",
+      "bytes": 9221,
+      "sha256": "454096b5a097f53248b78f257fd4ca0e14372678a8a1c352448a3a84ef1f816a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/war_kit.jpg",
+      "bytes": 13738,
+      "sha256": "2a7412e57ff900f470ff8db221d03cceec01f7737d248da95f35507f8c4d0faf"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/war_room.jpg",
+      "bytes": 30672,
+      "sha256": "415b7b6fda5fcb3f837093d1ca45cf274b1056544c4e63ecd1b89707c65c0b5a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/winter_farm.jpg",
+      "bytes": 28259,
+      "sha256": "f971cc5f4dc241c100c596c70bbcaa7f5d5a82201a6f2126a98f42d4b569b386"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/winter_front.jpg",
+      "bytes": 17536,
+      "sha256": "ab350b4302c1cb318ddf244df4ea5a45835af672d2a53ee79e94aba16819c0e9"
+    },
+    {
+      "path": "plugin/skills/sz-visual/catalog/winter_gear.jpg",
+      "bytes": 8723,
+      "sha256": "de3c8f508a865c999ff5f994bdfdece525fcebfa30570955abf9cef9758a0d26"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/VERSION",
+      "bytes": 6,
+      "sha256": "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/acting.js",
+      "bytes": 55580,
+      "sha256": "761c876180b7b25801d5adeb646b5b6518966d1eb35eb635a50ca33e7fad0f68"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/costumes.js",
+      "bytes": 91570,
+      "sha256": "398fcf932ca1508b312084921fa1f3717041d4a265b25aa84a602f19db81cc54"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/costumes_civil.js",
+      "bytes": 130362,
+      "sha256": "42b9f59715fb0b1b575c4827782fe528e44a3a7bc65c00e8b2fd3d37ef9c7fc6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/costumes_civil_demo.js",
+      "bytes": 8975,
+      "sha256": "6aff32b1e9c97cf2db06e7d0cbc5cebf25b876fb844b298abf19193888f20e35"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/costumes_demo.js",
+      "bytes": 4815,
+      "sha256": "0e1a066dc3d058bfeb4992144a67e0cb3044be37dffd750a87a4d32a3ab226a5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/costumes_military.js",
+      "bytes": 121885,
+      "sha256": "fd5dd7e36fd781bca7c1554dc16891da9b8f4219f61676a732e8c6534677a3d8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/costumes_military_demo.js",
+      "bytes": 8697,
+      "sha256": "749b39160e6d45af6f4102f01704ceea7ce86cfdcfbde56f76fe9931931956b0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/crowd.js",
+      "bytes": 18519,
+      "sha256": "7e77d45efb43bf18303c4c18e859a9ee3093cb160864918d76fc5de81b0f5440"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/figure.js",
+      "bytes": 70313,
+      "sha256": "de1839e363b2c7df423aaac1a9a4232919633ab0a9842526ab073842e57ff5b6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/figure_demo.js",
+      "bytes": 13374,
+      "sha256": "4d3b7e8fd6ec2880529fd64f6d0d9c9b390d6e6df7d7ab7dcbd84d9b9dadf9ff"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/props_demo.js",
+      "bytes": 6260,
+      "sha256": "5ced5d6180ad989ebb4dc36e98d5d4d862fb868f55c2fc0bfed56a28174c4d75"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/cast/strike_demo.js",
+      "bytes": 4953,
+      "sha256": "8b15f26f465606db98bdcebb628883a4d09db59d99242dfefa0089f1d9ad5898"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/core/cam.js",
+      "bytes": 6366,
+      "sha256": "98eb4b334181b8540b026697c4e4c96f927fef1131c0381052aceb66a292d5da"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/core/captions.js",
+      "bytes": 3056,
+      "sha256": "4ec9da943a251defb1f351dd2fa201aedd42b478ab428123a5920d93642ea0a0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/core/layout.js",
+      "bytes": 13936,
+      "sha256": "7e842959e650bc76ba5eb4647ed7abfbf7dbc4ff1264e1d72e3c4e9651f8c94d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/core/post.js",
+      "bytes": 17955,
+      "sha256": "6bc17d8cca2394c39c6d95653a22883389a69cf1be4ae8701ccfdeea17bf057d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/core/stage.js",
+      "bytes": 24298,
+      "sha256": "8c10d21d92b3a5397bb78932154457c3f9307ad36d1f2f6170f79db980c0ec00"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/core/take.js",
+      "bytes": 3345,
+      "sha256": "94b4f3ee0451aa3cda9c518b724347468ca0920a1eaaf6a64e36374dd32639c7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/core/util.js",
+      "bytes": 4120,
+      "sha256": "3854432c382efc548c8a25f3e3da395047fe65ec152826e9ea1fc0bca17978f5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/core/world.js",
+      "bytes": 6529,
+      "sha256": "9778dd4952ebe36c19dd1f9627374fe8baa87744d5ceda6ea4a377cecb387c7f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/golden-spike/cast/acting_ep.js",
+      "bytes": 5022,
+      "sha256": "69b540363e1309f29e2ec44dadf6a4ff596fbccdc9a577438431d4429a5a9245"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/golden-spike/cast/costumes_ep.js",
+      "bytes": 1457,
+      "sha256": "48686613e8173c4a9fd66cb798c073e1b46d98aa46c4895b8771ef0746b1030c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/golden-spike/example.json",
+      "bytes": 475,
+      "sha256": "beafa60c429e9329b581f49e37137a51a2c5637c897b8303cf707e7cce8cbb95"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/golden-spike/film.js",
+      "bytes": 20548,
+      "sha256": "9ebc49dc00e70dd24727326b1cf7a3ce4c3c3d414f4e9be6a09c327e508d428a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/golden-spike/plan.js",
+      "bytes": 1989,
+      "sha256": "6f7d28e5d6a2a57c102f2945db6f5336f548a00795e0a5fc6eea8dba1125f0c4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/golden-spike/props/golden_spike.js",
+      "bytes": 12617,
+      "sha256": "d126d0b53babd075d924a6cc04c5d4e07049c38c3a84aecc2ac5583beef2800a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/golden-spike/sets/promontory.js",
+      "bytes": 7551,
+      "sha256": "adb731f75f498cc375b87d643c7a2dbbd0e50de0ead24017c792e14a5fa8e1c6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/golden-spike/sets/promontory_flora.js",
+      "bytes": 17104,
+      "sha256": "c0011af24a1d455fea6b01d7c39095ce5cbb7c6771d52214ae2c5e08c5e3729e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/golden-spike/timeline.json",
+      "bytes": 5742,
+      "sha256": "0f1cb3cd0eac6d14d2f700e528b6c6743aafdbd56700b9f421031a759c5adaac"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/town-square/example.json",
+      "bytes": 460,
+      "sha256": "09daec0dbe940040e525a40d478cff351e994928232e38e9f6768f5fce53913c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/town-square/film.js",
+      "bytes": 7156,
+      "sha256": "267acb8e7259dfefc07dd50f912b9d21c428d7cdb6cc5bcbd5460118357d9648"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/examples/town-square/timeline.json",
+      "bytes": 2852,
+      "sha256": "44b906a2f20e3c2f129604e6831108936140865aec3c3279e37d50b49c7d2b64"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/film.js",
+      "bytes": 3931,
+      "sha256": "6abbcd799d8165fcbe12042ca1a9375e43de0c61e3dbfc9cbe705b14b86bacca"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/index.html",
+      "bytes": 502,
+      "sha256": "8b5b4e5d6256db267c1f86cdddc028982d3024cbb606b3954baa97b6acd0fcc3"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/dust.js",
+      "bytes": 17736,
+      "sha256": "aca35f52c0f3483918837597774a5a42124dcd9a8f5abcc443cd2f83b5768c88"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/foliage.js",
+      "bytes": 37607,
+      "sha256": "5f2139e1ad02816e49001001be018032b751e6d88566f285822e83d42c7fc0fa"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/impact_sparks.js",
+      "bytes": 5636,
+      "sha256": "0207d2115b1af343e40132004ac609ba771e5656510176ff37133136241a2920"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/letter.js",
+      "bytes": 30329,
+      "sha256": "b5f443f1746cfb3ba965633ec1a8cb73669151564bc9bc6824ed4151657ac096"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/light.js",
+      "bytes": 3499,
+      "sha256": "86d3f9dba671016d655022a28bf0a251835b67de1a11dff4b5729afe104e6b6c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/mat.js",
+      "bytes": 15477,
+      "sha256": "88841861084071a46185e1c1fba44c3f1b5d868ec5a9130f848dd4ad67f2efd4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/sparks.js",
+      "bytes": 3458,
+      "sha256": "0ced8a29009ce87bc28d9651582773cf4cd70758c75af7ad714897ada90cea3b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/steam.js",
+      "bytes": 10084,
+      "sha256": "0fd003c6708c9acd7816f6e53f2e33f848e0093116099eddb06b969142c2fbdc"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/transitions.js",
+      "bytes": 7209,
+      "sha256": "c4fe2016ad786e45a94292a1649ca0b238ca215fe90fbde63acfb2993d3b2d33"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/weather.js",
+      "bytes": 9196,
+      "sha256": "ba1be33e357c8e209daf9f16b25fa7511e9332f97380ed793025d4ac208ef24d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/winter_snow.js",
+      "bytes": 114501,
+      "sha256": "c2049b94a5a4aeea373fc5c7389f899248b99403afcdc1168ddd5772398817ed"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/winter_trees.js",
+      "bytes": 123720,
+      "sha256": "074ffc96906f78b4ee0be6d8471c91a3abbdf1efd5025947f361f6d3c22b9509"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/kit/xray.js",
+      "bytes": 6139,
+      "sha256": "70ef62079e8ca12b568b1f6bbe9b840da5f48daf7ab87d666f77cc7ade0bda5f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/main.js",
+      "bytes": 6114,
+      "sha256": "a1362bc2c6bc6fdc6092c851fa0403213d46d13119d5bbf82be52024c7c2fd2a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/materials/lib.js",
+      "bytes": 71427,
+      "sha256": "95c40d121b51a8864914f5284e13cd62d1453a214083d060a0be9ce5c80baaf0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/materials/swatch_demo.js",
+      "bytes": 5250,
+      "sha256": "068f62eb531827b637ee1226f0e28281bb6bb871237aa3169a1795734434a0f1"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/bat_bomb.js",
+      "bytes": 25928,
+      "sha256": "9a62a278bfe9420b61268b91a2d1d4189c2324a7bd91630bc3f0555275065dcb"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/bats.js",
+      "bytes": 33261,
+      "sha256": "dba536a6063b8a8ae8239b5f079e662a1811e5a5bd15d594cfc1a85ac7b18ca4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/bicycle.js",
+      "bytes": 13943,
+      "sha256": "597ca61499a45dd9241b4ea567a74874cfb17b5598b49a2e674b0485866f9020"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/bismarck.js",
+      "bytes": 75564,
+      "sha256": "6268cdb8a4a1629d12b24ff796b83730e51058ac2347d83e1cd407e300270a01"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/cab.js",
+      "bytes": 27841,
+      "sha256": "2acded3b3a66f30ddaf6ccf0f4f67cfc019abbdfae0943c3966fdce991db4dfd"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/car.js",
+      "bytes": 28031,
+      "sha256": "be381a8e16c391afef7877febce34a027048f164553591059b3a270b1941a45e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/cars.js",
+      "bytes": 48474,
+      "sha256": "6ef05f15b6f071e1d5f0153b572af47564cc7415501c23417758f433df01ee78"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/cartridge.js",
+      "bytes": 50874,
+      "sha256": "ed77bb2921ad7350eb6b5507718996899164b2cb4e2349007556f73d23e0b9a4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/cellar_dress.js",
+      "bytes": 7974,
+      "sha256": "1d340e4bf5d9d60d40b14712a013d38b24b9262ca4a52bc348320010eb9ca31b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/coach.js",
+      "bytes": 21171,
+      "sha256": "f5d52aa955ecfa50822fd9859e917531ffc07730936b52a1db4db86e4bf41c4e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/coffee_pot.js",
+      "bytes": 9279,
+      "sha256": "04d023981648aafdda2836a5fe593b42cba465b200a387dba6b8429dd8a54cfa"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/crawler_tractor.js",
+      "bytes": 22819,
+      "sha256": "9c2e1c105123015e4d331de1e4569f5fe51c38f949229af9bca49e28872c68d7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/express.js",
+      "bytes": 46060,
+      "sha256": "9f96da2f55cdc93d13f3a938aec144469a7cb77ac19bc83de6daea52cc2af77d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/fleet.js",
+      "bytes": 45013,
+      "sha256": "7d103b6931124c2f948a25a007514173abcb0fe153a49f873e189c8f67fa6f0b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/freight.js",
+      "bytes": 55114,
+      "sha256": "2b4232b1894c04895eb7a9b4cd3730caa5d40fb4d71d831681a559347f577f55"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/guard_post.js",
+      "bytes": 27945,
+      "sha256": "103d9fed49e2dfbc82f37c2dcc63ccb85ac1ea5fa364a59ef1af928c0bcdfe73"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/hammer.js",
+      "bytes": 2776,
+      "sha256": "19b1c0d4ffe84d999e79a3842b270d8d1ec3e57aa7ad44fc3d80c1a4ef385fa7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/hand_lantern.js",
+      "bytes": 5446,
+      "sha256": "550d3bad737e4eed67673e7028ab996d5f6d41bd278c78547465ad9c67a8bfec"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/harbour_life.js",
+      "bytes": 11731,
+      "sha256": "b992363956aef79bcd9ab6691dcc16316d43b05449fa295107059854d456881c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/kv2.js",
+      "bytes": 36015,
+      "sha256": "6d1a19cd62656147af5af06d4eac44cbf1730e6483ef13671c13fb33494161b5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/lantern.js",
+      "bytes": 9133,
+      "sha256": "3fcb3d797dfbf4c9414d62d5cd3cbd5b9b9be6185bff658af044f21931fe9eb0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/loco.js",
+      "bytes": 39943,
+      "sha256": "f556140fb957be47b63055464dc93333521bbe808d74da921f6da84b64c257e5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/money_bag.js",
+      "bytes": 8663,
+      "sha256": "246fee5f8073e51ee6d505cedb71529abb18618f144d965bf6129b6957dda75d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/news_board.js",
+      "bytes": 13716,
+      "sha256": "5925d97023cb940263b91a12a55ff1b6ad3d3930f21f1cf889ef743b4ef033b4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/newspaper.js",
+      "bytes": 27819,
+      "sha256": "23dc675d2d07089f1e349421ceb01399ea8dc3fc65014604c742639ff746cc03"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/office.js",
+      "bytes": 6939,
+      "sha256": "0f42c56618cafbbe9f730a94002747ff3bb701720a8c6e8f08a4d0d59a1f40c3"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/office_chair.js",
+      "bytes": 17846,
+      "sha256": "8c98be49722e4b91258d2f26bd5af35337d70c3d2908dd06dfeff536b1551cfd"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/office_demo.js",
+      "bytes": 1448,
+      "sha256": "df03037ae7aa4166e4b60679fe52456c2a975337e2c98dbc00ca1c7e97f1e7a8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/office_desk.js",
+      "bytes": 25402,
+      "sha256": "5adefd610d348661cd00d185923c1fddce469166fb1102e4d7c232e2c981acd7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/office_kit.js",
+      "bytes": 20620,
+      "sha256": "fdf704ff116cf224387a9fcd17107a8c530dea615556b635f1c6738dc3962bdb"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/office_laptop.js",
+      "bytes": 34841,
+      "sha256": "2e45269048dc12885964dd869ba8d593866e23f821011bbc4a84ecf0d48ec952"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/office_room.js",
+      "bytes": 24783,
+      "sha256": "233464755adcc1b7f2505efc3d391fa4d83813d1d1cfe9393b72305496e3deb0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/old_key.js",
+      "bytes": 28038,
+      "sha256": "2b9ace59a84010c45bb54d3b8fc6bb93f69f177bd7e095f9d066f1b440d564f7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/old_loco.js",
+      "bytes": 12166,
+      "sha256": "a8ba637b26bc2cb7350072bc2fc0989094c0c80da089257559beb09c8f2b5c51"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/panzer4.js",
+      "bytes": 39111,
+      "sha256": "631b373651c6db5e7487dd82dc49d66b0eb3604757f9a42fdb3456b877884d7d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/polder_buildings.js",
+      "bytes": 51724,
+      "sha256": "199ce8e0bfc1ecfa02a623204ac4f4a7ea56384b1458fb1f8320df5a0ab63197"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/polder_sluice.js",
+      "bytes": 39794,
+      "sha256": "61b452bfc4095147c7f5dc5b8e29dec83cb9b11683c82570ebbe1b86e453372f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/rifle.js",
+      "bytes": 82109,
+      "sha256": "6b26f843aeaaaf95bdfc75257a8c517fad5b73cc04ef3b16a680b126901838ed"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/rival_loco.js",
+      "bytes": 43452,
+      "sha256": "414c5a73db4226059c928458dade4c6da4ee0b03ebe15afc839ba9db69f80477"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/road_vehicles.js",
+      "bytes": 67386,
+      "sha256": "aef4e381c3e0b706ef1da04ed73d0efd2d53267aaaba5dd8c0e88d53a7e02926"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/sail_kit.js",
+      "bytes": 22259,
+      "sha256": "4869cb84675bde76e50cb5b5f1260ed6be69437b09d35369156c40dfe5729bde"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/soviet_kit.js",
+      "bytes": 49936,
+      "sha256": "f2de5d4ad0ce727bf25980bef3359aa3339b87f73521b44a89626a79205385c1"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/staff_car.js",
+      "bytes": 47207,
+      "sha256": "9b5e53cf8d271e950d87af733311adee2f2f02bdd3bd1e82c0e75912558df8c3"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/street_furniture.js",
+      "bytes": 55227,
+      "sha256": "85889db8861917f91ae73c1557631867254c43d1ac10b79e6d38a8b3c3eee956"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/swordfish.js",
+      "bytes": 82516,
+      "sha256": "1147cef26f4123f87412e469916f06eb08dc1483ea832ec262069031ce8c4302"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/t34.js",
+      "bytes": 109667,
+      "sha256": "3a35e648057a8b40216ef93f9f983dd4d1f0b81e8874d38dd567968a0fa44333"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/ticker_wall.js",
+      "bytes": 10360,
+      "sha256": "b6d379739007fcd1c62404b8f61680bb2af4b1c2a968d64ad84a49a8d18d469f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/tiger.js",
+      "bytes": 96710,
+      "sha256": "e8dd43ab4c2e6c2b27eac417e5e5172c7a782b0d6ed443f1adb7bbcbd7355db5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/tiger_workshop.js",
+      "bytes": 59917,
+      "sha256": "a02c4bd08c4bb22d2cd07f71914db6a9991bb934e640aa5435f27e813a2e7419"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/town_boards.js",
+      "bytes": 11103,
+      "sha256": "6968e989bddfd02e0d25bcc462b149144cefa908203e166e1781f792f5cdf4a6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/train.js",
+      "bytes": 6389,
+      "sha256": "97ab826c30b1ae16c0f5839f6716a39e7a37bb6a7689241a12234d5fa3919680"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/train_order.js",
+      "bytes": 5832,
+      "sha256": "291d2543d10326e4f1d93734a2639c03152d7181ad9ea0494f391087a4e69cd4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/vault_door.js",
+      "bytes": 16521,
+      "sha256": "7bcf6bd5b35a1d3e97b301fbbd6dc1bc33285564cc635573573462a336be6073"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/war_fx.js",
+      "bytes": 7284,
+      "sha256": "24c07364534058ddce06ae96255d8907fac88485b19d3d9cb47863ade0816f17"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/war_kit.js",
+      "bytes": 65311,
+      "sha256": "5bc822db58db570ba335722500c2b533e294bbef51c6f7cf48191441f3acb9c8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/props/winter_gear.js",
+      "bytes": 90442,
+      "sha256": "f6b6e68c47e3705a999917c21d3ddfaf8ab93218c56d224344d671e2c2c66188"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/alpine_dress.js",
+      "bytes": 45730,
+      "sha256": "3385d957eed36674bb124f5bfcd39c5ca160ab9e353c7d2df352dbeb335d4d4f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/alpine_dress_demo.js",
+      "bytes": 1811,
+      "sha256": "800f19bd1cb51f54c299971051f23617062c36a14c52ce769fd312c0a74a5358"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/alpine_massif.js",
+      "bytes": 67044,
+      "sha256": "eb73702899901872d0dcf10884bccbdf61cffd9ef4fab3793c0a80a59a53a540"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/alpine_massif_demo.js",
+      "bytes": 1788,
+      "sha256": "e1267d5b5e5f7841cc00426b37b311386ca14aa3371ada3ec900c678a060b495"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/alpine_peak2.js",
+      "bytes": 47594,
+      "sha256": "cdfec5f6abda79a2c93cc709ea73a9427938df8fdcb29d541885851960f1283b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/alpine_peak2_demo.js",
+      "bytes": 2312,
+      "sha256": "0eca091e53554fcac57213d05986c3e0492e891c0d4e65c33a153af73a3a3adf"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/alpine_peaks.js",
+      "bytes": 11982,
+      "sha256": "18f3e44005a0c0731855e54220ef90d7f36cbb3a0b34d2539603f25127e2892f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/alpine_peaks_demo.js",
+      "bytes": 1885,
+      "sha256": "c5167d52feaf7036500c9cdf19c46260ca784559f2974e18a200807f0deef939"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/alpine_valley.js",
+      "bytes": 126472,
+      "sha256": "3a851736d44ec5f08e9c8a5c2055424fd33750027baa371293997c8bb97ea9f8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/alpine_valley_demo.js",
+      "bytes": 2900,
+      "sha256": "8592b7c6e67a45643f96e3a38227c5cdd1f1811c2e6a7bb3b8d7e9be4580e2a6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/atrium.js",
+      "bytes": 57124,
+      "sha256": "407e089f77ff6147b73609448da1167c83cf205d021de54b607d4c49d6eabc2c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/atrium_demo.js",
+      "bytes": 1724,
+      "sha256": "f1cb794bed8035ab3d14a1bfbd476fe91dc77c2720d427856f2b0add47aa5f6c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/atrium_kit.js",
+      "bytes": 18830,
+      "sha256": "593f9fd5798dac032b1e074bc50962a4fbc4071ea2b7a4828f3ff51d8298ae08"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/barn.js",
+      "bytes": 58236,
+      "sha256": "0a38c32176500c68bd8a0c76fce0ccd9213bc34ea5a927d0f7b0227a2c172a55"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/boardroom.js",
+      "bytes": 35711,
+      "sha256": "cb855d1ab0dcb71a3c076e9dd1b0834166b34e0341da3eb2256cbec26bfa3de4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/boardroom_demo.js",
+      "bytes": 1894,
+      "sha256": "8e277f29eae67a6b5d7fe6ae9ec0585d69ff0d7ec0b83b8ab99ece68004ac941"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/datacenter.js",
+      "bytes": 36333,
+      "sha256": "93c29b7de719faac446e1b9fefcd09807c36f3f0c8de063ee0d1e9723fee0abf"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/depot.js",
+      "bytes": 10790,
+      "sha256": "4254acfefa32abe2f4b5205a3f325d591764e50480b9b1e3ecb3e479d3c071b1"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/depot_demo.js",
+      "bytes": 9204,
+      "sha256": "0c9db96c3c78179fd0c825ed0c04424f983cf8e97af9106dff2c7473cfa69cbe"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/depot_kit.js",
+      "bytes": 48070,
+      "sha256": "becc5ca3153c0f23be6075a8f9f49794b867ca4b79b8c812d291312a10a429f7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_cave.js",
+      "bytes": 5850,
+      "sha256": "4dbb4351cf3262e61cccdad74adb37e08df74b0b503b7a488eb180b618715d29"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_cave_demo.js",
+      "bytes": 2950,
+      "sha256": "5f5452a9f22ed1f0f6833a045957c6d0f18629fd2ac3bda45aeae7e35ba45b12"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_cave_kit.js",
+      "bytes": 24020,
+      "sha256": "0c6d3f147f5ca7707b77e907c420d3f59ca3fc36225c147a4606140459a98de7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_cave_layout.js",
+      "bytes": 12707,
+      "sha256": "74025637d9426f0ec2de9cbb0440d07ff187671d2900ae8fa6d024bb5706d3b5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_cave_rock.js",
+      "bytes": 19395,
+      "sha256": "2ab7bdf3686879738488f08d30c3ec4f169262766ac7763a36817723b2b9774e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_cave_shack.js",
+      "bytes": 17877,
+      "sha256": "a4510161084e4ca480180e4823b7bbad61404c31277f39202c5fc38bd16ea194"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_flora.js",
+      "bytes": 27905,
+      "sha256": "5938e2d731ddc27fa9d8706aa26d40524233376626a51d0ee1e04aec0f5786fe"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_flora_demo.js",
+      "bytes": 2012,
+      "sha256": "b2edf8143c2c2ee7890766d9b5661ba639a627a0b69695620bda7f0d0d108708"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_flora_kit.js",
+      "bytes": 16084,
+      "sha256": "035659cf6c58e169a775267f1d3ef15ccccbed17e3d8de988fc12679185e2b37"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_range.js",
+      "bytes": 9661,
+      "sha256": "6da2184ec9a76a835242533480bcaae9f5f02d347f233ec93d7e5ce65e72895c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_range_base.js",
+      "bytes": 35281,
+      "sha256": "55aa811ab1c10438ff4e1c484e5707e0f4081338df804539f7b46ecb768316a6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_range_deck.js",
+      "bytes": 17250,
+      "sha256": "f904872336d7de2f7391feef932612f71d462c1c16768baa9eae7a1597f1d037"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_range_demo.js",
+      "bytes": 3536,
+      "sha256": "5636d7823f30525eb366eb7d9667895687cf73dea672a0f494177b180bd51cd9"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_range_flora.js",
+      "bytes": 16671,
+      "sha256": "6bed9ac0b2fed0ef20dda680898b48b0a5f10df2b79a8d89ed5aa9d295f4142a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_range_fx.js",
+      "bytes": 10668,
+      "sha256": "3aa55f606b47799ad6a21782d7caadec4fe6cd76553c5c009595b8783e6a27e8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/desert_range_kit.js",
+      "bytes": 30726,
+      "sha256": "3566cd15a1f5113726d17684c320f71fc69f2143975fc6b6887ce462617622f8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/dock.js",
+      "bytes": 5907,
+      "sha256": "40e442c4054571adb80853435e666a4abd4620c2f4c19b31c2a5260e3c316553"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/dugout.js",
+      "bytes": 92034,
+      "sha256": "a8a86cd25188d9a5098a0401be1669c389069cee2d3e9940261e8c12c419116d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/explain_loops.js",
+      "bytes": 37806,
+      "sha256": "1c491a8a7709ae77e1ddad2a22153bf851b9375aaa14beb02bb3de1261f5c189"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/explain_loops_demo.js",
+      "bytes": 3201,
+      "sha256": "b1abf713f00d25a2ea8ac686551e4a83c53805436ca7e3f2a7b749220db99928"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/explain_wedges.js",
+      "bytes": 13436,
+      "sha256": "bcd23d8460569a07006a99b63bb33e9297a68afefff6e7a3d41956ad12cb8da0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/explain_wedges_demo.js",
+      "bytes": 2907,
+      "sha256": "70ee85e2e593821bd8d8cbd9a804a41f607598c96107a6af1544497c13491af8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/factory_yard.js",
+      "bytes": 76925,
+      "sha256": "784f245cc233ec8f783ba245dea22f547c0155154b2f83ba5c64d28f40259418"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/fort_barracks.js",
+      "bytes": 27063,
+      "sha256": "d1d0e7907c240c8462e8e341f2158515de1d77e7f5757a816bbfb32cc1d043b2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/fort_chamber.js",
+      "bytes": 41543,
+      "sha256": "9ca5e12f34e5808c52fc85251208d020b891339f131263584b73e5471e18d78e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/fort_fortress.js",
+      "bytes": 59026,
+      "sha256": "978b51aaf7c73bf7666a50ac6c8e586455899f98e9f28eb7456470da383024d2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/fort_layout.js",
+      "bytes": 10847,
+      "sha256": "ebdaa1c3b6dcfb46045704e5a5d1b7778a7de04a8b400da7051254574a444cf9"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/fort_light.js",
+      "bytes": 3065,
+      "sha256": "c3bc9f8dc0f3b53f8760db4071212ef32df870be5918794f93908f39b1e02bf5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/fort_office.js",
+      "bytes": 42395,
+      "sha256": "bf53145240b8e3b8a6453d0fcd27ce1c4002a289dda8822fbdd6155571afc7bf"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/fort_room.js",
+      "bytes": 7821,
+      "sha256": "62b5fa17cc59dfaf4bf07172840184703d3de85e429843e04731ab232ff71134"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/fort_stone.js",
+      "bytes": 13532,
+      "sha256": "f77fb9aacabce524e550dca68f6dd1ae76ab8f0378930528f80deb9325ac968b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/fort_tunnel.js",
+      "bytes": 32601,
+      "sha256": "efe76bb4db966f7f29d11361526e4da67a7b13c299b4f10a668cc0f459aea619"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/harbour.js",
+      "bytes": 64848,
+      "sha256": "a9738e25eebc27be85eaead726efcfcebccc3dc5ca83df6d894236aa7c9ba115"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_booth.js",
+      "bytes": 11432,
+      "sha256": "9bb22fa57ac769461f9f8086c6f64fd02124c46b50bd5dc6a1eca1ec7a634525"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_coaster.js",
+      "bytes": 14798,
+      "sha256": "a8923fc863a2d86183b4abd0d85c9f6ee8cbb0caccc9d33ebf716d47dda9ffb8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_dress.js",
+      "bytes": 11295,
+      "sha256": "4d34abbaf3a6a3d07c137ada27050bcc3a80b37f79be91b673e52feb7972d1fb"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_line.js",
+      "bytes": 46598,
+      "sha256": "90428142a9ebef1cb765f8f2a2aa5ca818afde12b2eb013baf1cef13d511aafb"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_line_demo.js",
+      "bytes": 2383,
+      "sha256": "acd8f9fa5ae74b643e8471ecba54bcfa47b2e3454c66dde1bedea220310e8ad2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_meadow.js",
+      "bytes": 12507,
+      "sha256": "0d18b417b84a25835302c9d5e3bb6a2af98a07f28954bbfabc7121cadf655722"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_race.js",
+      "bytes": 12950,
+      "sha256": "df559ef0b6dd1037de6a1e12445726a800cfdb0a36caf02271e6a42ad0fec374"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_signs.js",
+      "bytes": 36225,
+      "sha256": "3c54e60611295abbd73f449a4f2514fd7a8e62d5e9ffcdf8e0f4489d00680056"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_station.js",
+      "bytes": 5502,
+      "sha256": "10a034b9830c2d07ebd83baca776863842f169314185969695a93e81c84f8359"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_town.js",
+      "bytes": 16876,
+      "sha256": "7d96c74aea8a983cfd3f92a87761cd473e98d9f597d9b4f61373914815c773f5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_town_demo.js",
+      "bytes": 1934,
+      "sha256": "0cc07a20257bc1526e8c3bbd1144426da1c4a92620c1e0f2afc60d992d0477a2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hill_valley.js",
+      "bytes": 14062,
+      "sha256": "a5a05d84eb15f1ddc8ae980be4f7fe5a9f6870d088ef0b73632492cf59b9a10e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hq.js",
+      "bytes": 23176,
+      "sha256": "3961342120430006332b0ef43b7849c6fdab0f9d7b73487f0d5f35bc8eb214e2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hq_demo.js",
+      "bytes": 1455,
+      "sha256": "dea350e2ffe42ef0a0e67afb5e83acc9886f9f6f505345a787cf3dd63a313abb"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hq_kit.js",
+      "bytes": 15327,
+      "sha256": "dab961155f33933be1db706551fb627b413627ddcf5a2ece49ba2c324d9f6c28"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/hq_office_demo.js",
+      "bytes": 1491,
+      "sha256": "bac3b14ce0c3d97f76b3eced4e23da1b05e077dc58584ab90dc1326991cd52b8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/kitchen.js",
+      "bytes": 29749,
+      "sha256": "970bf73e58d03954cc7a71c40bfe31fc16a085d5f898301d08d22de11c06cc34"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/lab.js",
+      "bytes": 40226,
+      "sha256": "a53987227fbfd2dbda33b85f07174d53fe8858f8bcc20a826a2e53c81780ea2a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/lab_demo.js",
+      "bytes": 1968,
+      "sha256": "069758d3ce12713c055227dee5e280967f12375f4ec86173bafcb75c01904591"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/lab_kit.js",
+      "bytes": 10836,
+      "sha256": "36626940f2d8f4d265cbaaabf453775f04816ffe4f85c9c89656d16c9edfa3dc"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/map_table.js",
+      "bytes": 66476,
+      "sha256": "acc30a4acbd3b2b8fa0c96b6bf8f3edcc65ac22d9f7d4a2f2ecf66b94f37933c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/news.js",
+      "bytes": 31086,
+      "sha256": "abfdadc161a572d0b50f391bab697335fad74e7fa49f14e9597d11301c0e1f46"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/news_bldg.js",
+      "bytes": 20034,
+      "sha256": "56970ebcbe81ce5a3181bb8f623e161e3bbcbeb4e13bf86073d21e296ab6cbe4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/news_kit.js",
+      "bytes": 31090,
+      "sha256": "92e57cb2b041efa605818ea7a6efb1b415eaab5b9144380ff7312b57c5efa3cf"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/news_press.js",
+      "bytes": 33920,
+      "sha256": "dee7039379c84050d62121ceebf4e907a1516b99c5af9df99c15607fe82a9b90"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/news_room.js",
+      "bytes": 20834,
+      "sha256": "e948a3a51cd80b27df22daf183c006fe5274f40468eb0e193d4e4a8930406806"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/news_street.js",
+      "bytes": 36399,
+      "sha256": "a89f66bea265bb6dc667c9874341a17ad9858e0b936cac90eace318a79dedfaf"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/news_tex.js",
+      "bytes": 18788,
+      "sha256": "28b72575ea7e88df3e3c93217bc57a2f0e9631c3167106a70729b47e4724d239"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/outhouse.js",
+      "bytes": 72965,
+      "sha256": "ac56f1c9b85470a612eff74cc2aac97a3dcf511897aced21e24687b6654230cd"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/parking_lot.js",
+      "bytes": 40408,
+      "sha256": "3816b3250b72813bb21f04e8a70339431af21a1aa126bc47d3770a4ccde0c36a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/polder_demo.js",
+      "bytes": 1883,
+      "sha256": "5a37f9d8550a8df10b3a68ef04b4430ee9501e70c8467ed4e98142875871e737"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/polder_ground.js",
+      "bytes": 49069,
+      "sha256": "cfa2af6f74608536225e3e145cfce975ba46a02d4d90f077735c85177fe783c3"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/polder_map.js",
+      "bytes": 15517,
+      "sha256": "2030fe10163f5380cdccf799c925b27ea1f3bad979e2ad41090a53a21d538ee4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/polder_water.js",
+      "bytes": 38698,
+      "sha256": "7728344c65e0456ec81004f4eb01584ede4fa289407eb8af82074ec0242c6798"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/polder_world.js",
+      "bytes": 5475,
+      "sha256": "de07213056e690c9042d2de9f2e2c21ec4c7c8679191e98f18c58fbbbbf70594"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/portal.js",
+      "bytes": 103130,
+      "sha256": "48c9337ab7e007dca9f1c2690d560781fb3c99668a8cc52f622a94fff782a92c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/portal_demo.js",
+      "bytes": 2253,
+      "sha256": "00e44e75559a0b38f01de2763c0912905cfa3c6522d42d308d7d4c743a2dd881"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/sea.js",
+      "bytes": 56452,
+      "sha256": "f986ee51084e96f01ac2ff2166d36df45b00226574d037d8afdb77f4379bd6dd"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/skyline.js",
+      "bytes": 9026,
+      "sha256": "9995bb990e1536a08fe2ffb01d10fd0563889c71d3b917492ba4ab10e1d78b31"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/steppe.js",
+      "bytes": 61817,
+      "sha256": "ffb6bb2f68286835faff90ec40110d7d255c8c38f93a45f3ca904f4e63cc43b1"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/town.js",
+      "bytes": 57657,
+      "sha256": "08cd43ac3157c362a9d3f864945d8736ee3ec633f4d2d44a1066e9f246d772df"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/town_crossing.js",
+      "bytes": 62695,
+      "sha256": "b699e340e1565e6cc2cf0165838ff1e4e09fdfdc6e3253fed64e5c0b33032be7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/town_demo.js",
+      "bytes": 7357,
+      "sha256": "4296d6936e0fa4c14cfb2c3b9d04a2e8674e316da21a972f9b009107988834f6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/town_foliage.js",
+      "bytes": 36505,
+      "sha256": "2e7ab478a8ae0f1632e3eec86861aab93dab81c1e241ff0110401107aef77608"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/town_kit.js",
+      "bytes": 9639,
+      "sha256": "71a8b73705c8ef04909830e765bc90c4e86cde3a26487733bb5aca7f162f5b16"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/town_office.js",
+      "bytes": 31573,
+      "sha256": "c37ed8078df875f2d28e071fb3ac85f15427631aea1e3f32287ef1be13519d96"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/town_square.js",
+      "bytes": 80109,
+      "sha256": "96b85918f00125724393d2a34e9547b98bcde0f793e4b37a16a2cc3fa9657792"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/town_square_demo.js",
+      "bytes": 8786,
+      "sha256": "e80fe63778de95e6cfd2eed478703093b923a0c369be9aa679801f78f0b6e5b4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/town_traffic.js",
+      "bytes": 41718,
+      "sha256": "bb9c5496d1c45a2350e7fe600732330f9aa09f4f5c2646d0ce35efa0c5637135"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/war_room.js",
+      "bytes": 7715,
+      "sha256": "ea739c6eba12752d81893c36a7085eaff84d9213ef78c4c5542843c8edfc3825"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/war_room_city.js",
+      "bytes": 38679,
+      "sha256": "c60a29623fbbc2818fe1c7766c70c8e8bd9fd7fae73ebf023a99c6cc8dfe848a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/war_room_demo.js",
+      "bytes": 2472,
+      "sha256": "1ff28a7330893d2c9199d9ec776cfedf62393a30f725d48b726a5e86f81d6a7e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/war_room_kit.js",
+      "bytes": 19554,
+      "sha256": "c5d8d0eae865fe11f61071a8573b20ccde7547660664106896e45e8bfa85d6e8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/war_room_shell.js",
+      "bytes": 22943,
+      "sha256": "aa2cc1f7548ab107efa85c87811fadce242d9aef423029644e532ea88531ee06"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/war_room_table.js",
+      "bytes": 17048,
+      "sha256": "714b7fd0d407b26b488ef4f0d241803b054e980bb1077577df026224e324340d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/winter_farm.js",
+      "bytes": 79425,
+      "sha256": "04cb35653e50cc919df14f68385013f40a78959467ff4d19ede043252e9fbfbb"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/winter_front.js",
+      "bytes": 25871,
+      "sha256": "cadc8897bbeb21c5292c7d9a1b71fde2994af35b4952428806547f113eb49787"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/sets/yard.js",
+      "bytes": 24691,
+      "sha256": "678b70c15526c670fd76dce95ee52e0ca40bd565a3ac05afba700ec1d2946d9a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/timeline.json",
+      "bytes": 1533,
+      "sha256": "91b89b5f768c6f774e13f66d9d18a49ae3d1954311463c31f36147fede39ca05"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/showcase.js",
+      "bytes": 11327,
+      "sha256": "dfda4cb019d1cc522358fd6738a2967aa8495375ce7bd14aabf9594491ff8d40"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/skies.js",
+      "bytes": 15456,
+      "sha256": "f902c5f4b54962602bcaabca373e62d634a089b6911c6457fa40b319a632fa2d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/skies_demo.js",
+      "bytes": 5098,
+      "sha256": "65cf90d44de4a875103e59a89ebf5f7bf367dedc48d695ab47a2d043c3906b30"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/skies_sea.js",
+      "bytes": 15966,
+      "sha256": "63d2c37437299c7bfe5bfc5da76da10220be2dedead1b8d8c327d78639ecf485"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/skies_winter.js",
+      "bytes": 36321,
+      "sha256": "eae0efb1f00eb0a61f40d57f05a85be10036c5bfe4c74187b313386cbccd6c70"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/sky.js",
+      "bytes": 11374,
+      "sha256": "30d46ccf2e41398bbb71a15b8b5bb4fc479957ba2029996f567512122ccf91d0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/sky_city.js",
+      "bytes": 8285,
+      "sha256": "5fbf7fdc24c82561c8065c8bd9718092af731f5e3ef25b54be4e3c4e30dac388"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/sky_desert.js",
+      "bytes": 23682,
+      "sha256": "126df0fdebe7aa41e49894cf0dfefeb32de1ca4b84c6993348fe32d7efe8743a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/sky_kit.js",
+      "bytes": 3376,
+      "sha256": "bf8abf01383b312663cd2d3131713c4243b950a5c38afbc3adcf800094a97ea5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/sky_plain.js",
+      "bytes": 8298,
+      "sha256": "32d933717f7f41dd48fe0c64feb3885065d2a2a6b7568fb81a974b67b5f995e1"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/sky_sea.js",
+      "bytes": 16817,
+      "sha256": "617c9ef1219a1a2319108e3f8c5c5e4d4976cd8da20c2ba771d411d57b5d96d3"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/sky_simple.js",
+      "bytes": 15278,
+      "sha256": "7875886486cf1be0682087e689fe97fbe2d8db5c5dd7f5cbce005ee9abe1d56e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/sky_snow.js",
+      "bytes": 8937,
+      "sha256": "c2aef670b4a69c55951322a64c6d94c74a1b01eb74f06d8610462a0dc8656477"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/sky_torn.js",
+      "bytes": 18923,
+      "sha256": "e720e5f83454a6d28e2642fc909d0da802f523b4409c9b6632ac51fd6c83d328"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/sky_winter.js",
+      "bytes": 54845,
+      "sha256": "6a1d9ff56482273f32588a1928b4b41ccfb18121a322f83a42235cd8631dc3e6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/states_sea.js",
+      "bytes": 7875,
+      "sha256": "3ad5c21a8fe4c1cb4c457ec9216a5f5167594c34775f522c4594a447fc4db8d7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/states_town.js",
+      "bytes": 3926,
+      "sha256": "9f48053577a3a484c2aca8f8f64e203e166dae1884c8791b50a84be556fccceb"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/states_war.js",
+      "bytes": 7429,
+      "sha256": "ffa5d184b4051f0abd1ed90e0115579e0185b376c5a80c949f85491a11c2ee44"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/states_winter.js",
+      "bytes": 8370,
+      "sha256": "e5405c68b1d3d7bd20b077b3fdac5bec5681d4d31e9b4c981af6486b08c3d689"
+    },
+    {
+      "path": "plugin/skills/sz-visual/engine/world/studio.js",
+      "bytes": 4667,
+      "sha256": "87f0072d2b951666c62c67225d72add1c95042d8f2c5d7dacb84d98a4d61e570"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/REVIEW.md",
+      "bytes": 5947,
+      "sha256": "3b53892100e4227c6a208d6ead02ed804dcbd4b3d401282aaa0094fb15bdea06"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/char_01_hero.jpg",
+      "bytes": 80172,
+      "sha256": "8d51ed833ab00d858aec6e70c3fae6fee228006f5d02a17f15cd74a7fe0f7dd2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/char_02_hero_model_sheet.jpg",
+      "bytes": 135657,
+      "sha256": "84f048a8d9dda5fc0aa5eb42758a45518601af0873a18869582bfea14f590f7b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/char_03_hero_actions.jpg",
+      "bytes": 110476,
+      "sha256": "9f63a86f8bc99298b3e33a9b7751983ea9fe9b194a1e01644ceebd85ba84adbd"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/char_04_lineup_town.jpg",
+      "bytes": 148781,
+      "sha256": "316a90d0154435303b58ec98a767118d86ccd6ea61f299d3c1506448b07f0194"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/char_05_lineup_people.jpg",
+      "bytes": 137452,
+      "sha256": "4bc5d5760b948f68216317b0c8cad7aa1047eecd9b4bb56dea179df08fbd0cd2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/char_06_lineup_rail.jpg",
+      "bytes": 97160,
+      "sha256": "3a45733e24d558af35d7eab5cb562f7d0a5e0a7682b1545919d06588136872a2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/char_07_lineup_uniforms.jpg",
+      "bytes": 123402,
+      "sha256": "b6b98108d0cd44f38f7eca71bb27c43e462b1ec013d8fedd16b20ac6bde698e8"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/film_01_town_soldiers.jpg",
+      "bytes": 82970,
+      "sha256": "c5ff30926330a19dd414077945646a2e00ac93a7f00ad99f883decded57930b7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/film_02_train_sand.jpg",
+      "bytes": 115062,
+      "sha256": "111b868dbfb15486b8cb2169f0c2f292bbae5291b39503ba58cd0c4cd4bce72a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/film_03_hill_line.jpg",
+      "bytes": 102658,
+      "sha256": "da1b809e931697b902d59c778b99157eeab031813bed16a6361b81cfff31cb3f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/film_04_town_crossing.jpg",
+      "bytes": 202025,
+      "sha256": "ecebdb00725f74d47d0f2809c593708d790d06c30dbcb3952b75436f5cfaec9c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/film_05_tank_yard.jpg",
+      "bytes": 126746,
+      "sha256": "bd6303280c3158c3973f19bcc8150cc4538e729fadb4f11f7f95f1c471d6c557"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/film_06_ship_deck.jpg",
+      "bytes": 131782,
+      "sha256": "e9f4b0d231305b10e5c0ea5a5c44100d90b8819f9dd0201425b728345e3efec2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/key_01_lab.jpg",
+      "bytes": 146233,
+      "sha256": "6c09d6921ad99382d1b0a82741635b2a7d08fa50ca6240b79d32d22d2ff79568"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/key_02_tunnel_door.jpg",
+      "bytes": 116656,
+      "sha256": "095c7b962c8d0d5ad7711ea21e40e73207d85b2d29dbff50dd7e281a69327d95"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/key_03_engine_yard.jpg",
+      "bytes": 150571,
+      "sha256": "1a4d5e6015dfdd7743e221141caa64e31dc3f823aeaa82e715f0a51c198145e5"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/key_04_office_model.jpg",
+      "bytes": 132629,
+      "sha256": "163890aaedb7cdd07311291e07e6e412737fca4133b9fb559391a4ca0fb09789"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/key_05_workshop.jpg",
+      "bytes": 159838,
+      "sha256": "5060f0c4652f5b8daed4b615227fe6badf9bfed6166c259138d355787d33fc87"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/light_01_moods.jpg",
+      "bytes": 190779,
+      "sha256": "0d93fb7ad3ab41ab4904b9cb4d3c5129107e5e0f69e0f94e8e1196cbd9a7dc9d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/light_02_skies.jpg",
+      "bytes": 63596,
+      "sha256": "86e5c866aa8cabf02af0b3b22d315c52590972a68046dd0fe9874f576fb4ce4d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/model_01_door.jpg",
+      "bytes": 103616,
+      "sha256": "bc9604b2a005a6aca211c73471c79efb69bde2697f1a3c5ee3a12817fb663f4e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/model_02_tank_views.jpg",
+      "bytes": 105230,
+      "sha256": "0ef9748fd56e99b41afdb679f4096c70c92a08360eae4aad0910bc145eb57ba7"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/model_03_cab_interior.jpg",
+      "bytes": 113769,
+      "sha256": "6b2648272462b48becfdfd76b7ee0caed928d8e21f12b5e2c058fe131fcc23e0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/model_04_camp_kit.jpg",
+      "bytes": 132421,
+      "sha256": "28076b375239ec63b11da5ad99051aa9b4f1ca90b65b21abaebd3034b93cce36"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/world_01_mountain_line.jpg",
+      "bytes": 210512,
+      "sha256": "ad21083ccef6ab9b668ed060703729c974465e8c300f995b90b148640971cbef"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/world_02_kitchen.jpg",
+      "bytes": 92054,
+      "sha256": "50046fa3d265c75286374976203647b9a585045e8c8c1f46508158b85efc4b5f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/world_03_factory_spring.jpg",
+      "bytes": 168774,
+      "sha256": "f938a3d114c559227ea85e25523e9e0ea650aa47369b9b73c3102bbeae88b33d"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/world_04_steppe.jpg",
+      "bytes": 169020,
+      "sha256": "bfa5edc5e08477d0efa7cbf29da8be5492ae4f510f2a0a24010df257278b0495"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/world_05_snow_farm.jpg",
+      "bytes": 177938,
+      "sha256": "1d6be7480d89f2fb89a9f88a3f4601dc7dad01f1ec2704eec3bf1f9fab51d856"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/world_06_night_mountain.jpg",
+      "bytes": 164977,
+      "sha256": "b425135b083c1bf01935646e3eb60e64748fd37395f357e5dd85a9113aa6dc62"
+    },
+    {
+      "path": "plugin/skills/sz-visual/look_pack/world_07_day_valley.jpg",
+      "bytes": 205893,
+      "sha256": "be07d75440b886e68d7b95bbe6600393eeafa7a2b4041bc74683280132b14d0a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/assets.md",
+      "bytes": 13431,
+      "sha256": "267134c5cb9897164662cab51c979df3ca358aebe8915d32702a3ebe48fbad8e"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/builders-and-models.md",
+      "bytes": 3772,
+      "sha256": "27bb9ca5d3c2d634ce7d11c3b3b539047ed81b0dae6b13360e476358021e4d11"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/camera.md",
+      "bytes": 20494,
+      "sha256": "767e0e543030cd64ab81317a695688cc09701a2d269ecd26c869b2b81236567f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/characters.md",
+      "bytes": 9269,
+      "sha256": "95bb1310bde10b0985586830ef51b4735c976cdc85d3acf37d144db17bca88e4"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/checks.md",
+      "bytes": 6801,
+      "sha256": "709262cebdb9e8e53ad6766859bb9723db0ee51c3cf8ea511fc3daa2da836d17"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/engine.md",
+      "bytes": 13875,
+      "sha256": "8db12df86e3faa107785e48dafabbd870b52a997cdd5fc7e4878c4485325c61f"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/expressions-and-acting.md",
+      "bytes": 11847,
+      "sha256": "dc9096a394f7bdb91bd6cc202f39fbadd74dc448a026d9282804d2fafe5b33da"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/feedback.md",
+      "bytes": 9390,
+      "sha256": "02ffeda2442e8d883e5344ba15a42ee535cde08324c1944a806823fe85bd29a6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/light-and-grade.md",
+      "bytes": 10210,
+      "sha256": "7d2795c2e937887aec8a8fd83e4e8243438eeedd4503958baaa04fbef74e7bfb"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/look-targets.md",
+      "bytes": 19189,
+      "sha256": "acaf012b8f46c06c43c0f461e7f56cef7a1b9a01ec69209f5b52e8d9a69bc00b"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/notes-checklist.md",
+      "bytes": 9489,
+      "sha256": "0e0e8a2a5265e0df762ebc6e7b68ce55ba978808363cfcb1fb6d43146a34dff9"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/polish.md",
+      "bytes": 2434,
+      "sha256": "70f650b4980c6a610cb2b1da82801309c8fec54c03689631ef30f42b09290f04"
+    },
+    {
+      "path": "plugin/skills/sz-visual/references/remix-demo.md",
+      "bytes": 6972,
+      "sha256": "8ad503707c5e9ad741e4612d3ee12d08d670b18332f8d7c928dc944cde2319d2"
+    },
+    {
+      "path": "plugin/skills/sz-visual/stages/00_demo_shot.jpg",
+      "bytes": 70211,
+      "sha256": "05ddc81aff537322f5c586ce3713e5f5a271a2a27c61262f5e1118ee63b7e726"
+    },
+    {
+      "path": "plugin/skills/sz-visual/stages/01_references.jpg",
+      "bytes": 160807,
+      "sha256": "ee955d9a6a17135c1698daa2d8d0a308cee1d54fa0ae8bf4097ffd671ad55153"
+    },
+    {
+      "path": "plugin/skills/sz-visual/stages/02_cast_sheet.jpg",
+      "bytes": 125588,
+      "sha256": "0fd8246fb7af821163f591aa6c9289ab583025306ef632db515db5dd872f9d5c"
+    },
+    {
+      "path": "plugin/skills/sz-visual/stages/03_look_frame.jpg",
+      "bytes": 141875,
+      "sha256": "bfd0f154de06ba7d8cbd9aadf66924a67a393322f3e2277d00c79df60399d0c1"
+    },
+    {
+      "path": "plugin/skills/sz-visual/stages/04_animatic.jpg",
+      "bytes": 58680,
+      "sha256": "802ec156a01a930b74785757bd51122aa1e1f192e8b61e9485cfb2b9f828694a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/stages/05_final_frame.jpg",
+      "bytes": 64260,
+      "sha256": "9d1a73e1c60d6c0658c0f10a635ae184b5cb8156667d255e2cb305077db186d3"
+    },
+    {
+      "path": "plugin/skills/sz-visual/stages/06_strip_6fps.jpg",
+      "bytes": 466621,
+      "sha256": "de75be1b165349f94886ec9228712561af00e56847db1191c95d0d43e685a269"
+    },
+    {
+      "path": "plugin/skills/sz-visual/stages/README.md",
+      "bytes": 1768,
+      "sha256": "50906268b9dfcd7d5fecb48c86b2fd12e63166f266981a7a0d57a86c7cb99e05"
+    },
+    {
+      "path": "plugin/skills/sz-visual/stages/route_c_upload.jpg",
+      "bytes": 212998,
+      "sha256": "9ff467a6cde278a09daa8f4995e1d3e015a6896b99dce5e5dc70720c790d2620"
+    },
+    {
+      "path": "plugin/skills/sz-visual/templates/brief.md",
+      "bytes": 1306,
+      "sha256": "a8b949ae76b2c034039ef73b39ce7c668be0ab7440a70c4ce1e17ddf9e3c96b6"
+    },
+    {
+      "path": "plugin/skills/sz-visual/templates/camera-plan.md",
+      "bytes": 1135,
+      "sha256": "81e95ae6c30f1dbbe34bc9f930ef2b808f42aa5211605a03319e1984408af50a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/templates/notes.md",
+      "bytes": 800,
+      "sha256": "47331dc9d582b63669ff9164c19e17fde41f9f07d109cb7e45a1908a83385c88"
+    },
+    {
+      "path": "plugin/skills/sz-visual/tools/diff.mjs",
+      "bytes": 1380,
+      "sha256": "b5c73c09383cd2bf489f6d76b007135af9afcfb58bdf28c4cdfb1ac1d394f833"
+    },
+    {
+      "path": "plugin/skills/sz-visual/tools/framecheck.mjs",
+      "bytes": 2209,
+      "sha256": "305dc3d58793c4f9123fea7b5a5676a7ebce56857465fb5324468aa7e32a6f14"
+    },
+    {
+      "path": "plugin/skills/sz-visual/tools/gate.mjs",
+      "bytes": 2264,
+      "sha256": "4447f16572e953b35d985e8afe7a890975e32a81e97e1e94cf471eb8489fe078"
+    },
+    {
+      "path": "plugin/skills/sz-visual/tools/grid.mjs",
+      "bytes": 1916,
+      "sha256": "8757697a976be878c5ae23ab4156646c090c027a0ea0fc9947380cc6e6068382"
+    },
+    {
+      "path": "plugin/skills/sz-visual/tools/lookcheck.mjs",
+      "bytes": 4116,
+      "sha256": "29c5acf1b70f99925cc915396b34b8441017c79e5a5507aa973ae64947b34009"
+    },
+    {
+      "path": "plugin/skills/sz-visual/tools/nb.mjs",
+      "bytes": 4357,
+      "sha256": "29203bf5e98ae20721b74340c317202f0f367c6c22f9959cf61c28cdd92b63e0"
+    },
+    {
+      "path": "plugin/skills/sz-visual/tools/new-episode.mjs",
+      "bytes": 7102,
+      "sha256": "d80b9908fce4f50a9404422c3a769ae588ff8d09b7cd5faa70774c4a71275f4a"
+    },
+    {
+      "path": "plugin/skills/sz-visual/tools/render.mjs",
+      "bytes": 32151,
+      "sha256": "26664315147befc190cd819977634a3ac990737c462201b6f1873fe82a5cad41"
+    },
+    {
+      "path": "plugin/skills/sz-visual/tools/sheet.mjs",
+      "bytes": 3233,
+      "sha256": "feaaf24adecd526597cfcfe8bf0850436b6d16d7300db74c069a6693778cb96e"
+    }
+  ]
+}

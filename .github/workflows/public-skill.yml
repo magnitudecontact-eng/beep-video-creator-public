@@ -19,6 +19,8 @@ jobs:
       - run: python skill/scripts/upstream.py list
       - run: python skill/scripts/style-test.py list
       - run: python skill/scripts/style-test.py show stickman:B7
+      - run: python skill/scripts/segment-zero.py select
+      - run: python skill/scripts/gallery.py --ids segment-zero/story
   fresh-linux-docker:
     runs-on: ubuntu-24.04
     timeout-minutes: 20

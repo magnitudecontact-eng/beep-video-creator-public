@@ -1,0 +1,14 @@
+[
+  {
+    "id": "segment-zero/local-assets",
+    "name": "Segment Zero local asset library",
+    "source": "segment-zero-style",
+    "role": "asset-library",
+    "asset_groups": 104,
+    "characters": 87,
+    "materials": 76,
+    "skies": 42,
+    "needs": "Install your original archive, then use segment-zero.py catalog to discover all 309 assets locally.",
+    "selection_link": "https://magnitudecontact-eng.github.io/beep-video-styles/?view=selected&ids=segment-zero%2Fstory"
+  }
+]

@@ -1,6 +1,6 @@
 # Upload-compatible installer and complete runtime
 
-The previous 4.7.1 archive was 19 MB compressed but about 50 MB expanded; Claude rejected it because its extracted files exceeded 30 MB. Claude also limits an upload to 200 files. This edition keeps both sizes within explicit limits and uses 73 files; the build budget rejects more than 180. Production source files are a separate public release asset, downloaded only when needed. They are not nested inside the skill archive. No styles or source files are discarded.
+The previous 4.7.1 archive was 19 MB compressed but about 50 MB expanded; Claude rejected it because its extracted files exceeded 30 MB. Claude also limits an upload to 200 files. This edition keeps both sizes within explicit limits and uses fewer than 100 files; the build budget rejects more than 180. Production source files are a separate public release asset, downloaded only when needed. They are not nested inside the skill archive. No styles or source files are discarded.
 
 ```
 python scripts/beep_runtime.py status

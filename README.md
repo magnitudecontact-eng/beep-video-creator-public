@@ -1,5 +1,24 @@
 # Beep Video Creator
 
+## Segment Zero and the new 30-second demo (4.8.1)
+
+[Select Segment Zero](https://magnitudecontact-eng.github.io/beep-video-styles/?view=selected&ids=segment-zero%2Fstory) · [English setup/demo guide](https://magnitudecontact-eng.github.io/beep-video-styles/segment-zero/) · [Installable skill](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.8.1/beep-video-creator-v4.8.1.skill)
+
+The public skill contains Beep's selector, original-archive installer, full file verification and local catalog/API readers. Supply your own Segment Zero 1.2.0 ZIP once. It verifies all 462 files and exposes 104 asset groups, 87 characters, 76 materials and 42 skies from that local pack. Native pack files, source comments, catalog prose and editable copies of that source are not redistributed here. The finished Beep demo and its poster are public.
+
+```
+python skill/scripts/segment-zero.py select
+python skill/scripts/segment-zero.py install --archive /path/to/segment-zero-style-1.2.0.zip
+python skill/scripts/segment-zero.py status
+python skill/scripts/segment-zero.py catalog --query railway
+python skill/scripts/segment-zero.py setup --project /path/to/channel --font --dependencies
+```
+
+Selection works before asset setup and reports that requirement honestly. Setup uses a versioned writable companion cache and bundled caption font, with no owner GitHub login. Existing customized channel engines and episodes use the native additive update route. Node 20+, Python 3.11+, Chrome and FFmpeg are prerequisites. The native Mac rendering route was tested; Windows setup documentation is included, and fresh Windows/Linux execution of this new engine is not certified by that Mac result.
+
+The gallery now has 677 main references and 41 fresh render-test entries. Existing product-demo, talking-head, animation and motion routes are retained. All 264 Motion Prompt references remain available through the existing verified public runtime.
+
+
 Current release: **4.7.2**. The installer is about **1.2 MB compressed / 5.7 MB extracted, 73 files**, below Claude’s 30 MB extracted-upload limit. Production source trees download once as a verified public runtime; every style, guide and source file remains available.
 
 Browse, compare and choose a direction in the [live style gallery](https://magnitudecontact-eng.github.io/beep-video-styles/), then use the small skill to create and review the video.
@@ -34,7 +53,7 @@ The same test package is included in the skill's assets/gallery-ui folder. Previ
 
 [Browse and select the new styles](https://magnitudecontact-eng.github.io/beep-video-styles/extensions/) · [Watch the new recipe test](https://magnitudecontact-eng.github.io/beep-video-styles/extensions/examples/)
 
-Includes all 124 Shotcraft recipe cards/150 variants, Stickman A1–A9 and B1–B8 plus four explicit variants, all 42 FFmpeg tools, and all 564 Awesome community listings across ten categories. Community listings are discovery references, not installed or tested engines. Every instruction/script/schema/font is embedded in skill/; heavy source media is available through pinned anonymous public downloads with archive and per-file verification. All 4,374 tracked files are accounted for, with 2,131 core files embedded. Changed files from the supplied FFmpeg archive are also preserved. Original component notices remain intact.
+Includes all 124 Shotcraft recipe cards/150 variants, Stickman A1–A9 and B1–B8 plus four explicit variants, all 42 FFmpeg tools, and all 564 Awesome community listings across ten categories. Community listings are discovery references, not installed or tested engines. The small skill carries the catalogue and installers; complete public production sources are available through the verified runtime and pinned anonymous downloads. All 4,374 tracked files are accounted for, with 2,131 core files embedded. Changed files from the supplied FFmpeg archive are also preserved. Original component notices remain intact.
 
 Story, direction, camera/action, visual continuity, sound timelines, real-product capture and final encoded-film review are connected through [the production guide](references/directing-and-story.md). Setup is documented in [the source guide](references/public-source-extensions.md). The Dockerfile in skill/assets/public-runtime supplies the public runtime prerequisites. Route-specific native packages and provider accounts are described explicitly. Existing legacy engines and projects are preserved.
 
@@ -49,7 +68,7 @@ No private GitHub access is required for these four extensions. Complete legacy 
 
 ## Playable tests and references (4.7)
 
-[Select and watch all 171 new styles](https://magnitudecontact-eng.github.io/beep-video-styles/extensions/) · [240 playable Motion Prompt references](https://magnitudecontact-eng.github.io/beep-video-styles/?collection=motion) · [Download the installable skill](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/tag/v4.7.0)
+[Select and watch all 171 new styles](https://magnitudecontact-eng.github.io/beep-video-styles/extensions/) · [264 playable Motion Prompt references](https://magnitudecontact-eng.github.io/beep-video-styles/?collection=motion) · [Download the installable skill](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/tag/v4.7.0)
 
 150 full-duration native Shotcraft recipes and 21 Stickman samples now have public previews. Every card retains a stable selection ID and labels model references, native compositor studies and source-example replays. The small skill stays below 20 MB. Editable test sources download separately, anonymously, with ZIP and per-file checksums. Original engines and fonts remain available through their existing routes.
 

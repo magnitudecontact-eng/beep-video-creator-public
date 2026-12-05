@@ -8,9 +8,11 @@ p=argparse.ArgumentParser(description=__doc__);p.add_argument('query',nargs='?',
 old=json.loads((ROOT/'references/gallery-catalogue.json').read_text(encoding='utf-8'));new=json.loads((ROOT/'references/integrated-catalogue.json').read_text(encoding='utf-8'))
 rows=[{**r,'id':r['uid'],'role':r.get('production_role','film-direction'),'selection_link':'https://magnitudecontact-eng.github.io/beep-video-styles/?'+urlencode({'view':'selected','ids':r['uid']})} for r in old]
 rows += [{**r,'selection_link':'https://magnitudecontact-eng.github.io/beep-video-styles/extensions/?'+urlencode({'view':'tools' if r['role']=='editing-tool' else 'community' if r['role']=='external-discovery' else 'styles','ids':r['id']})} for r in new['entries']]
+local=ROOT/'references/segment-zero-catalogue.json'
+if local.exists():rows+=json.loads(local.read_text(encoding='utf-8'))
 if a.archived:rows+=new.get('archived_entries',[])
 if a.inventory:
- print(json.dumps({'existing_beep':len(old),'new_active_styles_and_variants':171,'editing_tools':42,'community_projects':564,'archived_compatibility_demos':len(new.get('archived_entries',[])),'total_active_indexed':len(old)+len(new['entries'])},indent=2));raise SystemExit
+ print(json.dumps({'existing_beep':len(old),'new_active_styles_and_variants':171,'editing_tools':42,'community_projects':564,'archived_compatibility_demos':len(new.get('archived_entries',[])),'segment_zero_assets':len(json.loads(local.read_text(encoding='utf-8'))) if local.exists() else 0,'total_active_indexed':len(rows)},indent=2));raise SystemExit
 if not a.community:rows=[r for r in rows if r['role']!='external-discovery']
 if a.source:rows=[r for r in rows if r['source']==a.source]
 terms=set(re.findall(r'\w+',a.query.casefold()))-{'a','the','video','for','from','with','and','create','make'}

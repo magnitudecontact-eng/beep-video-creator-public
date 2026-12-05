@@ -1169,5 +1169,19 @@
     "runtime_key": "whatif",
     "preview_note": "Fresh Linux native test. Short technical sample; use your own project media. People caption timings may be synthetic.",
     "requirements": "Your own footage or brief and the selected production engine"
+  },
+  {
+    "uid": "sample/fresh/segment-zero",
+    "name": "Segment Zero — 30-second Beep demo",
+    "file_name": "Beep-Segment-Zero-30s.mp4",
+    "group": "Fresh machine checks",
+    "media": "https://magnitudecontact-eng.github.io/beep-video-styles/media/segment-zero-beep-30s.mp4",
+    "poster": "https://magnitudecontact-eng.github.io/beep-video-styles/media/segment-zero-beep-30s.jpg",
+    "style_uids": [
+      "segment-zero/story"
+    ],
+    "runtime_key": "segment-zero",
+    "preview_note": "New authored 30-second Beep demo. Native full-quality source render; lighter gallery encode. Local narration and synthesized sound; word timings estimated.",
+    "requirements": "Your own Segment Zero 1.2.0 ZIP; Python 3.11+, Node 20+, Chrome and FFmpeg. No private Beep GitHub access."
   }
 ]
