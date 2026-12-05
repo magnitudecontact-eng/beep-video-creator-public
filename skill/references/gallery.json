@@ -4,7 +4,7 @@
   "gallery_repository": "https://github.com/magnitudecontact-eng/beep-video-styles",
   "private_library_repository": "https://github.com/magnitudecontact-eng/beep-video-creator",
   "publication_status": "verified-live",
-  "version": "4.8.1",
+  "version": "4.8.2",
   "selection_parameter": "ids",
   "indexed_records": 677,
   "verified_at": "2026-11-19T09:24:58.622577+00:00",
@@ -16,8 +16,8 @@
   "fresh_tests_url": "https://magnitudecontact-eng.github.io/beep-video-styles/?view=fresh",
   "repository_free_handoff": true,
   "animated_shorts_looks": 12,
-  "skill_version": "4.8.1",
-  "ui_version": "4.8.1",
+  "skill_version": "4.8.2",
+  "ui_version": "4.8.2",
   "new_style_tests": 171,
   "motion_references": 264,
   "display_language": "en",
@@ -26,5 +26,5 @@
   "segment_zero_style_id": "segment-zero/story",
   "segment_zero_original_files": 462,
   "segment_zero_local_assets": 309,
-  "segment_zero_assets_delivery": "recipient-supplied original ZIP, SHA256 verified"
+  "segment_zero_assets_delivery": "public GitHub release download, archive and 462 file hashes verified"
 }

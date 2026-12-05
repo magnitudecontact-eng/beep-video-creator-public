@@ -2,7 +2,7 @@
 name: beep-video-creator
 description: Create and refine videos with Beep's production engines, style previews and quality standards. Browse the live gallery, compare visual directions, produce project-specific references, use Motion Prompt, and review the encoded film before delivery. Also use to update the Beep gallery UI and its interaction quality.
 metadata:
-  version: "4.8.1"
+  version: "4.8.2"
 ---
 
 # Beep Video Creator
@@ -45,6 +45,6 @@ Use English by default in the gallery, recommendations and recipe explanations. 
 For the English gallery and original-language source distinction, read [english-gallery.md](references/english-gallery.md).
 
 ## Segment Zero native 3D story production
-Segment Zero 1.2.0 is integrated as a complete local companion: all seven skills, every native engine module, catalog preview, look reference, tool, template and notice. Read [the production route](references/segment-zero.md) for setup, complete asset discovery, story, cast, cameras, sound and delivery. Run `python scripts/segment-zero.py status` to locate and hash-check the pack, or `install --archive ORIGINAL.zip` on a new machine. The thin installer contains the integration and inventory; the original pack is required separately on a new machine and is never fetched from the owner's private GitHub. The local full installation includes every pack file under assets/packs/segment-zero. Select this treatment with `python scripts/segment-zero.py select`; its public English gallery and 30-second Beep demo are https://magnitudecontact-eng.github.io/beep-video-styles/?view=selected&ids=segment-zero%2Fstory . On a new installation, supply the original Segment Zero ZIP once; the public skill does not host or redistribute the vendor pack.
+Segment Zero 1.2.0 is integrated as a complete local companion: all seven skills, every native engine module, catalog preview, look reference, tool, template and notice. Read [the production route](references/segment-zero.md) for setup, complete asset discovery, story, cast, cameras, sound and delivery. Run `python scripts/segment-zero.py status` to locate and hash-check the pack, or `install` on a new machine. The thin installer contains the integration and inventory; the complete pack downloads automatically from the public GitHub release with archive and file hash verification. The local full installation includes every pack file under assets/packs/segment-zero. Select this treatment with `python scripts/segment-zero.py select`; its public English gallery and 30-second Beep demo are https://magnitudecontact-eng.github.io/beep-video-styles/?view=selected&ids=segment-zero%2Fstory . On a new installation run `python scripts/segment-zero.py install`; no separately owned ZIP or private repository access is needed. See references/segment-zero-docker.md to install rendering tools inside clean Linux Docker.
 
 Use the native engine and its rig, lighting, post chain and word timeline. Preserve the original production review gates for normal films; a requested diagnostic demo is not evidence of the user's approval of a script, style anchor or final release. Paid providers and publishing require the user's specific authorization. New sessions discover the installed Claude plugin as segment-zero-style, with sz-start, sz-setup, sz-niche, sz-story, sz-visual, sz-sound and sz-publish.

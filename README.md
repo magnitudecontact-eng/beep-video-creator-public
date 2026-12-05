@@ -4,11 +4,11 @@
 
 [Select Segment Zero](https://magnitudecontact-eng.github.io/beep-video-styles/?view=selected&ids=segment-zero%2Fstory) · [English setup/demo guide](https://magnitudecontact-eng.github.io/beep-video-styles/segment-zero/) · [Installable skill](https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.8.1/beep-video-creator-v4.8.1.skill)
 
-The public skill contains Beep's selector, original-archive installer, full file verification and local catalog/API readers. Supply your own Segment Zero 1.2.0 ZIP once. It verifies all 462 files and exposes 104 asset groups, 87 characters, 76 materials and 42 skies from that local pack. Native pack files, source comments, catalog prose and editable copies of that source are not redistributed here. The finished Beep demo and its poster are public.
+The public skill includes the Segment Zero selector, verified public downloader and full local catalog/API readers. Run install without an archive: it anonymously downloads the complete owner-authorized 1.2.0 pack, verifies all 462 files, and exposes all 309 assets. The source ZIP is also stored in bundles/. The editable 30-second demo and Linux Docker reproduction files are public release assets. No separately owned ZIP or private GitHub account is required.
 
 ```
 python skill/scripts/segment-zero.py select
-python skill/scripts/segment-zero.py install --archive /path/to/segment-zero-style-1.2.0.zip
+python skill/scripts/segment-zero.py install
 python skill/scripts/segment-zero.py status
 python skill/scripts/segment-zero.py catalog --query railway
 python skill/scripts/segment-zero.py setup --project /path/to/channel --font --dependencies

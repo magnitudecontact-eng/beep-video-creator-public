@@ -4,17 +4,17 @@ Use this route for story-led vertical 3D films with the pack's flat inked puppet
 
 ## Resolve the files and discover the assets
 
-`python scripts/segment-zero.py status` locates and verifies all 462 original package files. The local full installation stores them under `assets/packs/segment-zero/`; BEEP_SEGMENT_ZERO_ROOT can point to an unchanged unzipped marketplace. Every original file, including notices, is retained byte for byte. `references/segment-zero-manifest.json` records hashes; After the original archive is installed, `segment-zero.py catalog` discovers all 104 preview groups, 87 characters, 76 materials and 42 skies directly from that local pack (309 assets). The public catalogue stores only Beep integration metadata. The inventory includes the seven skills, native engine, tools, setup helpers, templates, reference images and catalog previews. Read CATALOG.md for its visual groups and `segment-zero.py api --query portal` for the local native module headers and APIs. Source headers and native catalog prose are not copied into the public release.
+`python scripts/segment-zero.py status` locates and verifies all 462 original package files. The local full installation stores them under `assets/packs/segment-zero/`; BEEP_SEGMENT_ZERO_ROOT can point to an unchanged unzipped marketplace. Every original file, including notices, is retained byte for byte. `references/segment-zero-manifest.json` records hashes; After the original archive is installed, `segment-zero.py catalog` discovers all 104 preview groups, 87 characters, 76 materials and 42 skies directly from that local pack (309 assets). The public catalogue stores only Beep integration metadata. The inventory includes the seven skills, native engine, tools, setup helpers, templates, reference images and catalog previews. Read CATALOG.md for its visual groups and `segment-zero.py api --query portal` for the local native module headers and APIs. The complete original archive, including native source, is downloadable from the public release.
 
-On another machine, supply the original Segment Zero 1.2.0 ZIP:
+On another machine, download the verified complete public pack:
 
 ```
-python scripts/segment-zero.py install --archive /absolute/path/segment-zero-style-1.2.0.zip
+python scripts/segment-zero.py install
 python scripts/segment-zero.py catalog --query railway
 python scripts/discover.py "Segment Zero snowy railway story"
 ```
 
-The installer verifies the archive and every original file, refuses changed destinations and unsafe ZIP paths, and uses a writable versioned companion cache. It needs no private GitHub repository. The small Beep upload contains the route, helper and full inventory; it does not embed the companion's hundreds of files inside an upload subject to Claude's 200-file limit. Preserve the original pack's one-person terms and third-party notices. No pack source is silently uploaded to a public repository.
+The installer verifies the archive and every original file, refuses changed destinations and unsafe ZIP paths, and uses a writable versioned companion cache. It needs no private GitHub repository. The small Beep upload contains the route, helper and full inventory; it does not embed the companion's hundreds of files inside an upload subject to Claude's 200-file limit. The owner has authorized public distribution of this supplied archive. Original file bytes and third-party component notices are preserved.
 
 For Claude Code, add the unzipped marketplace with `claude plugin marketplace add ABSOLUTE_PACK_FOLDER`, then `claude plugin install segment-zero-style@segment-zero-style`. The equivalent slash commands work inside Claude Code. Restart the session to discover all seven skills. This is a Claude Code plugin; do not assume Claude web's instruction-only uploads provide local GPU execution.
 
@@ -58,4 +58,7 @@ Final picture: same command with `--final`; audio mixing and delivery use the na
 
 ## Public selection and fresh setup
 
-The stable treatment ID is `segment-zero/story`. The English gallery is https://magnitudecontact-eng.github.io/beep-video-styles/?view=selected&ids=segment-zero%2Fstory and the setup/demo guide is https://magnitudecontact-eng.github.io/beep-video-styles/segment-zero/ . `python scripts/segment-zero.py select --project NEW_BRIEF` writes a portable Beep selection record before assets are installed. On a fresh machine, use your original 1.2.0 ZIP with install --archive PATH, then status (462 hashes), catalog (309 local assets), setup --font --dependencies, and doctor. Asset availability is reported explicitly; selecting a preview alone does not install the native pack. No owner GitHub login is used.
+The stable treatment ID is `segment-zero/story`. The English gallery is https://magnitudecontact-eng.github.io/beep-video-styles/?view=selected&ids=segment-zero%2Fstory and the setup/demo guide is https://magnitudecontact-eng.github.io/beep-video-styles/segment-zero/ . `python scripts/segment-zero.py select --project NEW_BRIEF` writes a portable Beep selection record before assets are installed. On a fresh machine, run install to download the verified public pack, then status (462 hashes), catalog (309 local assets), setup --font --dependencies, and doctor. Asset availability is reported explicitly; selecting a preview alone does not install the native pack. No owner GitHub login is used.
+
+## Public companion download (4.8.2)
+The owner has confirmed ownership and authorized public redistribution of the supplied pack. Run `python scripts/segment-zero.py install` to download it without a ZIP or private repository. SHA-256 and all 462 file hashes are checked before use. `--archive` remains available for offline installation. Original package files and third-party notices are preserved. The public editable demo is available in the same release. Docker instructions are in references/segment-zero-docker.md.

@@ -1,9 +1,24 @@
 #!/usr/bin/env python3
 """Locate, verify and prepare the complete personal Segment Zero companion."""
-import argparse,hashlib,json,os,shutil,subprocess,tempfile,zipfile,re
+import argparse,hashlib,json,os,shutil,subprocess,tempfile,zipfile,re,urllib.request
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 MAN=json.loads((ROOT/'references/segment-zero-manifest.json').read_text())
+
+PUBLIC_ARCHIVE_URL='https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.8.2/segment-zero-style-1.2.0.zip'
+
+def download_install(dest):
+ dest.parent.mkdir(parents=True,exist_ok=True)
+ with tempfile.TemporaryDirectory(dir=dest.parent) as tmp:
+  archive=Path(tmp)/'segment-zero.zip'
+  req=urllib.request.Request(PUBLIC_ARCHIVE_URL,headers={'User-Agent':'Beep-Video-Creator/4.8.2'})
+  with urllib.request.urlopen(req,timeout=120) as response,archive.open('wb') as out:
+   total=0
+   while chunk:=response.read(1024*1024):
+    total+=len(chunk)
+    if total>25_000_000:raise RuntimeError('Archive exceeds download budget')
+    out.write(chunk)
+  return install(archive,dest)
 
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def verify(root):
@@ -22,7 +37,7 @@ def locate():
    bad=verify(r)
    if bad:raise RuntimeError('Pack changed; preserving existing files: '+str(r)+' '+str(bad[:5]))
    return r
- raise RuntimeError('Complete companion not found. Run install --archive PATH_TO_ORIGINAL_ZIP, or set BEEP_SEGMENT_ZERO_ROOT to the unzipped marketplace folder.')
+ raise RuntimeError('Complete companion not found. Run install to download the public verified pack, or set BEEP_SEGMENT_ZERO_ROOT to the unzipped marketplace folder.')
 def install(archive,dest):
  if digest(archive)!=MAN['archive_sha256']:raise RuntimeError('Archive hash does not match supplied Segment Zero 1.2.0')
  if dest.exists():
@@ -65,7 +80,7 @@ def selection(project=None):
  ready=False;asset_error=None
  try:root=locate();ready=True
  except RuntimeError as e:asset_error=str(e)
- record={'style_id':'segment-zero/story','name':'Segment Zero — 3D story films','gallery_url':'https://magnitudecontact-eng.github.io/beep-video-styles/?view=selected&ids=segment-zero%2Fstory','guide_url':'https://magnitudecontact-eng.github.io/beep-video-styles/segment-zero/','asset_status':'verified' if ready else 'original archive required','verified_files':462 if ready else 0,'private_github_required':False,'next_step':'setup --project CHANNEL --font --dependencies' if ready else 'install --archive PATH_TO_ORIGINAL_SEGMENT_ZERO_1.2.0_ZIP'}
+ record={'style_id':'segment-zero/story','name':'Segment Zero — 3D story films','gallery_url':'https://magnitudecontact-eng.github.io/beep-video-styles/?view=selected&ids=segment-zero%2Fstory','guide_url':'https://magnitudecontact-eng.github.io/beep-video-styles/segment-zero/','asset_status':'verified' if ready else 'public download available','verified_files':462 if ready else 0,'private_github_required':False,'next_step':'setup --project CHANNEL --font --dependencies' if ready else 'install'}
  if asset_error:record['asset_detail']=asset_error
  if project:
   folder=project.expanduser().resolve();target=folder/'beep-selection.json'
@@ -90,8 +105,9 @@ def main():
     rows.append({'module':module.relative_to(root/'plugin/skills/sz-visual/engine').as_posix(),'header':'\n'.join(header),'exports':re.findall(r'^export\s+(?:async\s+)?(?:function|const|class)\s+(\w+)',text,re.M)})
   print(json.dumps([r for r in rows if all(q in json.dumps(r).lower() for q in terms)],ensure_ascii=False,indent=2));return
  if a.command=='install':
-  if not a.archive:p.error('install needs --archive')
-  r=install(a.archive.expanduser().resolve(),a.destination.expanduser().resolve());print(r);return
+  dest=a.destination.expanduser().resolve()
+  r=install(a.archive.expanduser().resolve(),dest) if a.archive else download_install(dest)
+  print(r);return
  r=locate()
  if a.command=='status':print(json.dumps({'passed':True,'version':MAN['version'],'pack_root':str(r),'verified_files':len(MAN['files']),'private_github_required':False},indent=2));return
  if not a.project:p.error(a.command+' needs --project')
