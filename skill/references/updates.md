@@ -20,5 +20,7 @@ Updates live under ~/.cache/beep-video-creator/skill-updates/versions/; BEEP_UPD
 
 The checksum protects integrity relative to the trusted public GitHub release; it is not a separate cryptographic publisher signature. Automatic checks do not run imported hooks or change accounts, provider permissions, or system settings.
 
+If the host has no Python, use the public Docker setup route: its image installs Python and checks/downloads the latest skill inside Linux. That route requires Docker on the host, not a separate host Python installation.
+
 ## Full-quality Docker evidence
 Use the public Segment Zero guide and its verification report for the actual tested quality. Full quality is `s=2&mb=6&mbmax=32&sh=.7`, with a 2160×3840 internal scene and 1080×1920 delivery. A reduced diagnostic preset is not full-quality evidence. The full-quality runner preserves per-frame metadata and can resume its 900-frame sequence. Only call that route verified after the complete native sequence and encoded-file checks pass; setup/proof frames alone do not establish that result.
