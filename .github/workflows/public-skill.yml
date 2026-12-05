@@ -9,6 +9,8 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
@@ -20,6 +22,7 @@ jobs:
       - run: python skill/scripts/style-test.py list
       - run: python skill/scripts/style-test.py show stickman:B7
       - run: python skill/scripts/segment-zero.py select
+      - run: python scripts/verify-segment-zero.py
       - run: python skill/scripts/gallery.py --ids segment-zero/story
   fresh-linux-docker:
     runs-on: ubuntu-24.04
