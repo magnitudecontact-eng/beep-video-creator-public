@@ -88,3 +88,5 @@ All 264 current Motion Prompt examples across eleven packs are included, with En
 ## Upload-compatible runtime
 
 Run `python skill/scripts/beep_runtime.py prepare` to obtain the complete public production files in a writable cache. Both archive and file hashes are checked; existing complete installations are reused. The repository retains the deferred source trees in runtime-assets/. The uploaded skill contains no nested archives. All 264 Motion Prompt examples and eleven kits are available through automatic verified runtime setup.
+
+When piping Segment Zero catalogue/API JSON on Windows, use `python -X utf8 skill/scripts/segment-zero.py catalog` (or `api`) so both producer and reader use UTF-8. The cross-platform verifier uses that explicit mode. Docker uses its own UTF-8 Linux environment.
